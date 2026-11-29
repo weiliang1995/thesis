@@ -16,11 +16,15 @@
 
 - [ ] 在正文首次完整介绍两组条件时同步已确认的定义。分别说明两组共享的开发场景、CLI 和模型，以及 Trade-Harness 条件的隔离要求。具体配置见 TA-006。
 
+处理记录（2026-11-29）：两组条件的定义已在[词汇表](../.agents/docs/glossary.md#study-conditions)确认；正文同步待处理。共享资源及 sandbox 的具体配置仍需结合 TA-006 确认。
+
 ### TA-002 Lead time 的终点不一致
 
 **重大 · 已确认。** 摘要将 `QA staging` 写为终点，§2.2.3 和 §4.2.1 将终点定义为 Jira 的 `Development Complete`，并排除该状态之后的 QA 与部署。两种写法会让读者理解为不同的测量时段。[摘要，第 11 行](../front-matter.md) · [§2.2.3，第 5 行](../chapters/ch02-literature-review/2.2.3-research-gap-and-evaluation-rationale.md) · [§4.2.1，第 3–7 行](../chapters/ch03-research-methodology/4.2.1-delivery-efficiency-metrics.md)
 
 - [ ] 按现有方法统一用 `development lead time` 表示从 `In Progress` 到 `Development Complete` 的经过时间。将 `delivery efficiency` 用作研究维度，统一摘要、RQ1、文献综述与方法中的指标名称和终点。
+
+处理记录（2026-11-29）：研究者确认沿用[现有方法定义](../chapters/ch03-research-methodology/4.2.1-delivery-efficiency-metrics.md)，以 `In Progress` 至 `Development Complete` 为测量时段，统一称为 `development lead time`；正文同步待处理。
 
 ### TA-003 RQ3 的计量单位与主要分析不一致
 
@@ -28,11 +32,15 @@
 
 - [ ] 确认 tokens per issue 是正式结果指标还是补充描述指标，再同步 RO3、RQ3、文献综述、方法和摘要。采用 `changed production LOC per million tokens` 描述基于最终 diff 的指标，并保留 token 数量和 USD 费用各自的单位。
 
+处理记录（2026-11-29）：研究者确认以每个 resolved issue 的美元费用作为正式结果指标，token 数量作为补充描述指标；后确认基于最终 diff 的比率使用 changed LOC，称为 `changed LOC per million tokens`。均已记录于[词汇表](../.agents/docs/glossary.md#computational-resource-cost)。正文同步待处理。
+
 ### TA-004 纳入分析的任务范围不一致
 
 **重大 · 已确认。** 摘要、§4.1.2 和实验流程将 bug fixes 与 refactoring 列入研究所述任务或筛选范围。§4.2.5 使用 `eligible feature-development task` 界定分析单位，§4.3.3 明确将独立 bug fixes 和 refactoring 排除在结果所代表的范围之外。不同写法会影响读者对纳入样本的理解。[摘要，第 11 行](../front-matter.md) · [§4.1.2，第 3 行](../chapters/ch03-research-methodology/4.1.2-task-selection-classification-and-developer-assignment.md) · [§4.1.4，第 5 行](../chapters/ch03-research-methodology/4.1.4-experimental-procedure.md) · [§4.2.5，第 3 行](../chapters/ch03-research-methodology/4.2.5-data-preparation-and-analysis.md) · [§4.3.3，第 3 行](../chapters/ch03-research-methodology/4.3.3-external-validity.md)
 
 - [ ] 确认团队的候选任务范围、最终纳入分析的任务类型，以及随新功能一并完成的修复或重构如何归类。确定后统一摘要、筛选标准、实验流程和有效性说明。
+
+处理记录（2026-11-29）：研究者确认以 Jira issue 为分析单位，研究覆盖研究期间参与开发者在 Baseline 或 Trade-Harness 条件下处理的 Jira issues；不按任务类型排除，包括独立 bug fix 和 refactoring；issue 内完成的活动属于该 issue。已记录于[词汇表](../.agents/docs/glossary.md#jira-issue)。其他可能的纳入标准待明确，正文同步待处理。
 
 ### TA-005 质量指标名称与方法定义不一致
 
@@ -40,11 +48,15 @@
 
 - [ ] 统一指标全称为 `final end-to-end (E2E) test pass rate`，保留最终报告与适用用例的口径。核对标题和正文研究维度采用的质量术语。
 
+处理记录（2026-11-29）：研究者确认名称为 `end-to-end (E2E) testing pass rate`，按 Jira issue 计算，以全部适用用例为分母、最终测试报告中通过的适用用例为分子。质量维度暂统一使用 `code quality`，后续可再讨论；其概念范围尚未定案。两项均记录于[词汇表](../.agents/docs/glossary.md#quality-metric)，正文同步待处理。
+
 ### TA-006 Sandbox 的技术边界待补
 
 **重大 · 操作定义待补。** 词汇表已确认 `fully isolated sandbox`。方法的条件比较表和实施步骤尚未说明隔离对象、仍共享的资源，以及 Baseline 的运行配置。这些信息关系到实验条件能否复现。[词汇表](../.agents/docs/glossary.md#trade-harness-experimental-condition) · [条件比较表，§4.1.3 第 9–19 行](../chapters/ch03-research-methodology/4.1.3-research-variables.md) · [实施步骤，§4.1.4 第 7 行](../chapters/ch03-research-methodology/4.1.4-experimental-procedure.md)
 
 - [ ] 按 TA-001 补入已确认的条件定义，并根据研究实际使用的配置确认技术细节。把可复现的配置说明写进方法章。
+
+处理记录（2026-11-29）：研究者确认 Trade-Harness 的 sandbox 运行在独立容器中，已记录于[词汇表](../.agents/docs/glossary.md#trade-harness-experimental-condition)。研究者认为不需要特别描述工作环境，暂不进一步展开容器、仓库及共享资源的技术细节；正文中已确认的条件定义仍待同步。Baseline 具体运行配置未确认。
 
 ### TA-007 研究条件的名称和大小写
 
@@ -52,11 +64,15 @@
 
 - [ ] 将研究分组名称统一为 `Baseline` 和 `Trade-Harness`。在说明工作方式时可用 `conventional prompt-based workflow` 描述 Baseline。引用其他研究时保留其各自的 baseline 含义。
 
+处理记录（2026-11-29）：研究条件名称已在[词汇表](../.agents/docs/glossary.md#study-conditions)确认；正文统一名称和大小写待同步。
+
 ### TA-008 Agent、harness、workflow 和研究条件的指称
 
 **轻微 · 用法可能含糊。** §2.1.4 说明 Claude Code 已有原生 harness，并用六层结构介绍 Trade-Harness。§1.1.3 则使用另一组标签介绍通用编排机制。读者可能难以看出何处在描述一般概念，何处在描述本研究的具体实现。[§1.1.3，第 3–18 行](../chapters/ch01-introduction/1.1.3-trade-harness-as-an-agent-orchestration-workflow.md) · [§2.1.4，第 5、23–37 行](../chapters/ch02-literature-review/2.1.4-harness-engineering.md)
 
 - [ ] 用 `Claude Code CLI` 指底层工具，用 `Trade-Harness` 指本项目配置或相应实验条件，用 `structured agent orchestration workflow` 指工作组织方式。在通用机制与 Trade-Harness 六层结构之间增加交叉引用。
+
+处理记录（2026-11-29）：研究者确认 `Claude Code CLI` 指底层工具，`Trade-Harness` 指本项目配置或相应实验条件；已记录于[词汇表](../.agents/docs/glossary.md#study-conditions)。研究者认为无需引入 `structured agent orchestration workflow` 作为专门术语，以免混淆；交叉引用不列为必改项，正文同步时视上下文需要判断。正文同步待处理。
 
 ## 术语表候选
 
@@ -68,6 +84,10 @@
 | Changed LOC | 任务最终生产代码 diff 的新增行数加删除行数的绝对值。统计范围排除测试代码和生成文件。[指标定义，§4.2.2 第 17–23 行](../chapters/ch03-research-methodology/4.2.2-code-quality-metrics.md) · [GitLab 记录，§4.2.4.2 第 3 行](../chapters/ch03-research-methodology/4.2.4.2-repository-and-agentic-workflow-analytics.md) |
 | E2E test-script correction loop | E2E 运行失败后，诊断生成的测试脚本错误、修改脚本并重新运行，计为一次。首次运行和业务代码修复属于其他步骤。[指标定义，§4.2.2 第 27–31 行](../chapters/ch03-research-methodology/4.2.2-code-quality-metrics.md) · [测试记录，§4.2.4.3 第 5 行](../chapters/ch03-research-methodology/4.2.4.3-e2e-testing-records.md) |
 | Task complexity | 技术负责人在实施前按估计开发工作量分组。Simple 为不超过 1 个工作日，Medium 为超过 1 至 4 个工作日，Complex 为超过 4 个工作日。[任务分类，§4.1.2 第 5–15 行](../chapters/ch03-research-methodology/4.1.2-task-selection-classification-and-developer-assignment.md) |
+
+处理记录（2026-11-29）：研究者确认 changed LOC 按最终 diff 的新增及删除行数统计，defect density 与 TA-003 中的 token 比率均使用该 changed LOC。研究者还确认用 `E2E test execution loop` 指整个执行与必要重试的过程，用 `attempt` 计数，每次执行包括首次运行都计一次；该过程不修复业务代码。均已记录于[词汇表](../.agents/docs/glossary.md#quality-metric)。这些口径与报告及原方法的相应描述不同，正文同步待处理。
+
+Task complexity 处理记录（2026-11-29）：研究者确认由 lead 在分配 workflow 前依据影响范围、跨模块或系统依赖及不确定性评估复杂度，而非按预计人日分组，并确认 Simple、Medium、Complex 的定性描述；已记录于[词汇表](../.agents/docs/glossary.md#task-complexity)。正文同步待处理。
 
 ## 修改顺序建议
 

@@ -30,11 +30,15 @@
 
 - [ ] 对齐条件首次定义、条件表和执行步骤。根据研究配置区分共享工具和资源、隔离范围及实际对照条件。对应 [TA-001、TA-006](terminology-review.md#ta-001-实验条件描述缺少-sandbox)。
 
+处理记录（2026-11-29）：两组定义已在[词汇表](../.agents/docs/glossary.md#study-conditions)确认；研究者决定暂不特别展开工作环境的技术细节，详见 [TA-006](terminology-review.md#ta-006-sandbox-的技术边界待补)。正文同步待处理。
+
 ### AL-002 纳入标准和分析样本的对象不一致
 
 **重大 · 已确认。** 任务筛选列出功能、修复和重构，数据准备以 `eligible feature-development task` 为单位，外部效度明确排除独立修复和重构。这会改变哪些 Jira issues 进入样本和各组的分母。[§4.1.2，第 3 行](../chapters/ch03-research-methodology/4.1.2-task-selection-classification-and-developer-assignment.md) · [§4.1.4，第 5 行](../chapters/ch03-research-methodology/4.1.4-experimental-procedure.md) · [§4.2.5，第 3–11 行](../chapters/ch03-research-methodology/4.2.5-data-preparation-and-analysis.md) · [§4.3.3，第 3 行](../chapters/ch03-research-methodology/4.3.3-external-validity.md)
 
 - [ ] 确认候选池、实际分配任务、最终分析样本和分指标有效样本之间的关系。明确随功能交付的修复或重构如何归类，再同步摘要与方法。对应 [TA-004](terminology-review.md#ta-004-纳入分析的任务范围不一致)。
+
+处理记录（2026-11-29）：研究者确认以研究期间参与开发者在两组条件下处理的 Jira issue 为分析单位，不按任务类型排除；研究结束时尚未达到 `Development Complete` 的 issue 不纳入，研究者要求正文不必特别强调此排除情形。已纳入的 issue 若缺少某指标所需数据，只在该指标分析中不计，其他所需数据可用的指标仍可使用该 issue。详见[词汇表](../.agents/docs/glossary.md#jira-issue)。正文同步待处理。
 
 ### AL-003 摘要的 RQ1 终点与计划分析不一致
 
@@ -42,11 +46,15 @@
 
 - [ ] 以现有方法定义对齐摘要、RQ1 和指标名称。对应 [TA-002](terminology-review.md#ta-002-lead-time-的终点不一致)。
 
+处理记录（2026-11-29）：研究者已确认 development lead time 从 `In Progress` 至 `Development Complete`；见 [TA-002](terminology-review.md#ta-002-lead-time-的终点不一致)。正文同步待处理。
+
 ### AL-004 RQ3 与正式比较的结果指标不一致
 
 **重大 · 已确认。** RQ3 问 tokens/issue，方法主要比较 USD/issue。摘要的生成行数与方法的变更生产代码行数也不一致。§2.5 列出 token cost，遗漏变更行数比率。现有计划可能给出多个资源指标，却没有直接回答一个明确写出的 RQ3 子问题。[摘要，第 11 行](../front-matter.md) · [RQ3，第 9 行](../chapters/ch01-introduction/1.4-research-questions.md) · [§2.5，第 7 行](../chapters/ch02-literature-review/2.5-literature-synthesis.md) · [§4.2.3](../chapters/ch03-research-methodology/4.2.3-computational-resource-cost-metrics.md) · [§4.2.5，第 23 行](../chapters/ch03-research-methodology/4.2.5-data-preparation-and-analysis.md)
 
 - [ ] 先决定 tokens/issue 和 USD/issue 各自是否作为正式比较。在统一的指标清单中明确每项的单位、分母和正式或补充用途，然后同步标题、摘要、RO3、RQ3、§2.5 和分析计划。对应 [TA-003](terminology-review.md#ta-003-rq3-的计量单位与主要分析不一致)。
+
+处理记录（2026-11-29）：研究者已确认每个 resolved issue 的 USD 费用为正式结果指标、token 数量为补充描述指标，并确认 changed LOC per million tokens 的口径；见[词汇表](../.agents/docs/glossary.md#computational-resource-cost)。正文同步待处理。
 
 ### AL-005 RQ2 的摘要指标与解释超出实际观测
 
@@ -54,17 +62,23 @@
 
 - [ ] 统一采用最终 E2E 用例通过率，解释限于最终报告中的适用用例记录。以关联缺陷密度补充解释，保留标题所承诺的质量维度与实际测量范围的对应。关联 [TA-005](terminology-review.md#ta-005-质量指标名称与方法定义不一致) 与 [CE-004](evidence-review.md#ce-004-e2e-报告与满足需求之间还隔着脚本有效性)。
 
+处理记录（2026-11-29）：研究者确认 E2E testing pass rate 的名称与计算口径，并暂以 code quality 为质量维度名称；亦同意将通过率解释限定为最终报告中的结果，并说明测试脚本正确性和覆盖范围的限制，不预设实际发生 false positive。见[词汇表](../.agents/docs/glossary.md#quality-metric)。正文同步待处理。
+
 ### AL-006 研究进度在摘要与方法章中使用了不同状态
 
 **重大 · 文字差异已确认，实际进度待核。** 摘要说研究 `will be conducted`，实验流程说实验 `was embedded` 且任务 `was completed`。当前仓库无现行结果章，无法单凭行文确认数据是否已经收集和锁定。[摘要，第 11 行](../front-matter.md) · [§4.1.4，第 3–10 行](../chapters/ch03-research-methodology/4.1.4-experimental-procedure.md) · [章节地图](../.agents/docs/architecture.md#manuscript)
 
 - [ ] 根据实际研究阶段统一摘要、方法和预期或已观察结果的时态。保留计划规则和观测执行情况的可追溯关系。
 
+处理记录（2026-11-29）：研究者说明摘要写于 proposal 阶段，决定暂不处理此项；当前实际数据收集阶段未作确认。
+
 ### AL-007 两位开发者的选择与研究者角色仍需说明
 
 **重大 · 文稿缺项已确认，实际角色待核。** §4.1.2 交代两位开发者的经验与技术负责人的分配职责，§4.3.1 说明样本和参与者预期的局限。方法尚未明确为何选择这两位，以及研究者是否参与条件分配、执行、缺陷确认或数据整理。这对应项目中的评审反馈。[§4.1.2，第 17–19 行](../chapters/ch03-research-methodology/4.1.2-task-selection-classification-and-developer-assignment.md) · [§4.3.1，第 3–9 行](../chapters/ch03-research-methodology/4.3.1-internal-validity.md) · [评审反馈，第 5–6 行](assessor-feedback.md)
 
 - [ ] 按实际职责补充样本选择依据、相关角色与偏差控制，随后在结果中交代每位开发者与各组、各复杂度的有效任务数。
+
+处理记录（2026-11-29）：研究者表示参与者选择问题待下周与导师讨论，暂不决定；相关角色、偏差控制和结果报告仍待确认。
 
 ## 建议处理顺序
 
