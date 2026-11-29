@@ -8,6 +8,8 @@ Use these study-specific definitions when writing or reviewing the workflow comp
 
 For this study, `Claude Code CLI` refers to the underlying tool; `Trade-Harness` refers to this project's configuration or, when the context is the comparison, its experimental condition. This distinction was confirmed by the researcher on 2026-11-29; see [terminology review TA-008](../../research/terminology-review.md#ta-008-agentharnessworkflow-和研究条件的指称).
 
+**Usage clarification — confirmed by the researcher on 2026-11-29:** Trade-Harness provides an `orchestration layer` on top of the native Claude Code CLI. A `development workflow` is the organisation and execution of development activities supported by the configured tools and mechanisms. The study evaluates the effectiveness of the orchestration layer provided by Trade-Harness through a comparison of development workflows under the defined study conditions. This comparison assesses the overall configured condition; it does not isolate the contribution of each orchestration mechanism. See the [Introduction](../../chapters/ch01-introduction/1-introduction.md) and [Research Variables](../../chapters/ch03-research-methodology/4.1.3-research-variables.md). These phrases describe distinct aspects of the study rather than interchangeable names for Trade-Harness.
+
 ### Baseline
 
 **Status** — Confirmed by the researcher.

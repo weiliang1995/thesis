@@ -74,6 +74,8 @@
 
 处理记录（2026-11-29）：研究者确认 `Claude Code CLI` 指底层工具，`Trade-Harness` 指本项目配置或相应实验条件；已记录于[词汇表](../.agents/docs/glossary.md#study-conditions)。研究者认为无需引入 `structured agent orchestration workflow` 作为专门术语，以免混淆；交叉引用不列为必改项，正文同步时视上下文需要判断。正文同步待处理。
 
+补充确认（2026-11-29，Introduction 写作讨论）：研究者明确 Trade-Harness 不应等同于一个 workflow，并确认通过具体的 development workflow 比较，评估 Trade-Harness 所提供的 orchestration layer 的有效性。已在[词汇表](../.agents/docs/glossary.md#study-conditions)补充两者的用法区别及整体比较的解释边界；[Introduction](../chapters/ch01-introduction/1-introduction.md)已采用该表述。此说明不把整体比较解释为对每项编排机制的独立验证，也不另立 `structured agent orchestration workflow` 为专门术语。其他正文段落尚未在本次讨论中逐项核对。
+
 ## 术语表候选
 
 下列术语在方法定义、数据来源和分析中的核心用法一致，可用 `research-terminology` 逐项确认后加入[项目词汇表](../.agents/docs/glossary.md)。
