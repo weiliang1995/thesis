@@ -22,3 +22,14 @@ The version here tracks the **thesis manuscript**, not a release of the Trade-Ha
 ## Repository layout
 
 See the [thesis structure](.agents/docs/architecture.md) for chapter locations, manuscript numbering and literature materials. [AGENTS.md](AGENTS.md) indexes standards, research records and skills.
+
+## Word draft export
+
+Use [build-thesis](.agents/skills/build-thesis/SKILL.md) to assemble the active manuscript with Pandoc CLI. Python and a virtual environment are not required.
+
+```sh
+sh .agents/skills/build-thesis/scripts/build-thesis.sh --check
+sh .agents/skills/build-thesis/scripts/build-thesis.sh
+```
+
+The explicit order is in [thesis-files.txt](thesis-files.txt); Word options are in [thesis-docx.yaml](thesis-docx.yaml). Output goes to `build/thesis-draft.docx`, with a companion build report. See the skill's [formatting and pending materials](.agents/skills/build-thesis/references/formatting.md) before treating an export as submission-ready.

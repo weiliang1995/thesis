@@ -1,0 +1,17 @@
+# Run through .agents/skills/build-thesis/scripts/build-thesis.sh from any cwd.
+# Manual heading numbers and author-year citations are preserved.
+from: markdown+tex_math_dollars-raw_tex
+to: docx
+standalone: true
+table-of-contents: true
+toc-depth: 3
+number-sections: false
+filters:
+  - .agents/skills/build-thesis/scripts/thesis-docx.lua
+metadata:
+  toc-title: Contents
+  lang: en-GB
+  thesis-structural-headings:
+    "2": "2. Literature Review"
+    "2.1": "2.1 Evolution of AI Agent Engineering"
+    "2.2": "2.2 Delivery Efficiency"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Thesis"
+  short_description: "Assemble active thesis Markdown into a Word draft"
+  default_prompt: "Use $build-thesis to export the current manuscript to DOCX and report missing submission materials."

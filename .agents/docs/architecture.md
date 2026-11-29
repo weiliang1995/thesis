@@ -4,11 +4,11 @@
 
 | Location | Role |
 | --- | --- |
-| [Front matter](../../front-matter.md) | Title, abstract and contents. |
+| `front-matter.md` (pending) | Active title, abstract and required preliminary pages are not yet supplied. The [historical front matter](../../deprecated/front-matter.md) is excluded from exports. |
 | [Chapter 1](../../chapters/ch01-introduction/) | Research problems, objectives, questions, scope and limitations. |
 | [Chapter 2](../../chapters/ch02-literature-review/) | Literature, research gaps and rationale for the study. |
-| [Chapter 3](../../chapters/ch03-research-methodology/) | Workflow conditions, task allocation, measures, analysis and threats to validity. Files and headings retain the original proposal's Section 4 numbering. |
-| [Original proposal](../../proposal/) | Historical version of the research plan. |
+| [Chapter 3](../../chapters/ch03-research-methodology/) | Workflow conditions, task allocation, measures, analysis and threats to validity. Files, headings, section references, and figure/table labels use Chapter 3 numbering. |
+| [Original proposal](../../deprecated/proposal/) | Historical version of the research plan. |
 | [Deprecated material](../../deprecated/) | Superseded drafts, including an earlier results draft. |
 
 The original DOCX is available separately in the ChatGPT conversation migration archive.
@@ -16,7 +16,7 @@ The original DOCX is available separately in the ChatGPT conversation migration 
 ## Cross-chapter navigation
 
 - When a problem statement or research question changes, use the [research mapping](research-mapping.md) to trace its literature rationale, method, measures and expected or available results. The mapping is a work in progress.
-- For the workflow comparison, read the definitions in the [glossary](glossary.md#study-conditions) alongside the [research variables](../../chapters/ch03-research-methodology/4.1.3-research-variables.md) and [experimental procedure](../../chapters/ch03-research-methodology/4.1.4-experimental-procedure.md).
+- For the workflow comparison, read the definitions in the [glossary](glossary.md#study-conditions) alongside the [research variables](../../chapters/ch03-research-methodology/3.1.3-research-variables.md) and [experimental procedure](../../chapters/ch03-research-methodology/3.1.4-experimental-procedure.md).
 - Consult the [decision records](decisions/README.md) for the rationale behind confirmed research design choices.
 
 ## Chapter 2 outline (working structure)
@@ -75,3 +75,7 @@ references/
 ```
 
 Research gaps are synthesized from the evidence within each problem rather than treated as a separate source type. Section 2.5 may contain synthesis notes or cross-topic comparative material.
+
+## Word export
+
+[thesis-files.txt](../../thesis-files.txt) defines the explicit active-manuscript export order. [thesis-docx.yaml](../../thesis-docx.yaml) defines draft Word options and output-only missing parent headings. Use [build-thesis](../skills/build-thesis/SKILL.md) for CLI assembly and [formatting requirements](../skills/build-thesis/references/formatting.md) for pending author inputs. Historical front matter and results are excluded.
