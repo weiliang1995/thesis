@@ -1,5 +1,55 @@
 # Changelog
 
+## 2026-11-30 — Introduce ship and distill and plan their method descriptions
+
+The researcher described ship and distill as mechanisms included at each stage of Trade-Harness to support learning, approved their placement across Chapters 1–3, and requested the additions.
+
+- Added brief rationales for learning from execution and reusing experience in Sections 1.2.1 and 1.2.2, including possible time costs and the importance of relevance and correctness.
+- Introduced the mechanism names and intended learning role after the Memory and State discussion in Section 2.1.4, separately from cited authors' accounts. No improvement is claimed.
+- Recorded the agreed writing locations and outstanding details in the structure map. Added author TODOs in Sections 2.1.4, 3.1.3, and 3.1.4 for definitions, study-version inclusion, execution, storage, reuse, and the corresponding Baseline configuration.
+
+The mechanisms' individual functions and operational details remain pending. No new execution procedure, model update, measurement, empirical result, or claim that Baseline lacks learning or memory was added.
+
+## 2026-11-30 — Clarify the harness comparison in Sections 1.2.1 and 1.2.2
+
+The researcher approved the proposed replacement for paragraphs 2–3 of Section 1.2.2, then clarified that Section 1.2.1 also needed to explain the differences between the harness arrangements, independently of context and memory. These are author-approved, AI-assisted revisions; both sections retain their opening paragraphs and headings.
+
+- Section 1.2.1 now contrasts developer coordination through Claude Code's native harness with Trade-Harness's stages and execution rules. It preserves agent autonomy in both conditions and explains possible reductions in manual redirection alongside the time required for added planning and checks. The Otten citation remains attached to its reported prompting and task difficulties.
+- Section 1.2.2 now connects memory retention to context continuity, illustrates how an earlier dependency finding can matter during both implementation and validation, and compares the conditions' arrangements for task state and context transfer. The existing Packer and Liu citations support the information-retention discussion. The quality measures remain defect density and E2E testing pass rate.
+
+The comparison remains between the overall study conditions; no independent effect of a harness mechanism is established or assumed. Study conditions, research questions, and measurements are unchanged.
+
+## 2026-11-30 — Rename delivery efficiency to development efficiency
+
+The researcher renamed the thesis dimension to "development efficiency". Recorded the name in the glossary, synchronized the Chapter 2 export heading and structure map, updated the section-title reference in the candidate literature list, replaced the remaining old label in Section 2.2.3, and corrected capitalization in the edited headings and metric descriptions. Development lead time retains its existing formula, elapsed-day unit, and Jira measurement boundary from `In Progress` to `Development Complete`. File paths and historical records retain their existing names and wording.
+
+## 2026-11-30 — Remove unnecessary modifiers
+
+The researcher asked not to emphasize "project-specific" and noted that repeated modifiers before nouns felt deliberate. Removed that qualifier from harness descriptions, simplified nearby phrases such as "overall configured conditions", and retained the comparison of conditions as a whole where it defines the interpretation. "Project requirements" and "project constraints" retain their original referents without the extra qualifier. Recorded the preference in the thesis writing standards. Citations, measurements, study conditions, and interpretation limits are unchanged.
+
+## 2026-11-30 — Cross-chapter harness, workflow, and study-condition terminology
+
+The researcher approved terminology findings TA-H01–TA-H04 and the related title changes from the conversation. These are author-approved, AI-assisted local revisions across Chapters 1–3.
+
+- Distinguished agent harness mechanisms, the Trade-Harness implementation, the Baseline and Trade-Harness study conditions, and development workflows. Replaced the ambiguous condition label "structured agent orchestration workflow" while retaining workflow terminology for stages, rules, controls, and development activities.
+- Recorded development configuration as the study-specific name of the categorical independent variable, with the existing Baseline and Trade-Harness conditions. Synchronized Section 3.1.3, Table 3.2, assignment and analysis descriptions, Figure 3.1's allocation label, and interpretation limits.
+- Revised the problem statements, RQ1 and its literature-review restatement, scope descriptions, literature synthesis, and methodology introduction to identify the compared conditions consistently. Completed the unfinished comparison sentence in Section 1.2.
+- Renamed Section 1.5.2 to "Definition of the Study Conditions" and Section 2.2.1 to "Workflow Coordination and Delivery Efficiency" without changing file paths.
+- Kept the existing Packer and Liu citations with context and memory mechanisms in Section 1.2.2; separated the subsequent statement about validation arrangements from that citation.
+
+The comparison still evaluates the overall configured conditions, including the execution environment. No assignment procedure, condition configuration, outcome definition, numerical result, equation, or cited empirical finding was changed. The specific sandbox isolation boundaries and shared resources remain pending clarification.
+
+## 2026-11-30 — Section 1.1.3 focus on agent harnesses
+
+The researcher approved the proposed revision to focus Section 1.1.3 on harnesses and explain workflow organisation as one aspect of harness design. This is an author-approved, AI-assisted revision.
+
+- Replaced the workflow-centred opening with a definition of an agent harness and an example of environment, progress-record, and testing support across sessions.
+- Retained Table 1.1's six functional groups, revised its title and three descriptions, and preserved the qualification that it is not a standard six-layer architecture.
+- Added a transition to Trade-Harness and the evaluation of the overall configured condition through development workflows, consistent with the confirmed study conditions.
+- Recorded the approved conceptual distinction in the glossary. Added verified Trivedy and Young bibliography entries; Trivedy's 2026a/2026b labels follow the existing Chapter 2 usage.
+
+The research design and measurements are unchanged. Acharya and Xia remain in the bibliography; their citations in this section were replaced to match the revised claims.
+
 ## 2026-11-29 — Approved Chapter 2 writing refinements
 
 The researcher approved suggestions 3, 4, 5, 6, 7, and 9 from the academic-writing-refinement review of Chapter 2 in this conversation ("approve 3,4,5,6,7,9"). These are author-approved, AI-assisted local revisions.

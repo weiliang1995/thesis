@@ -3,6 +3,7 @@
 ## Writing and editing
 
 - Preserve the author's natural academic English and keep the title, problem statements, objectives, research questions, literature review, methodology and outcomes consistent.
+- Prefer direct nouns and verbs. Add modifiers only when they make a necessary distinction or limit a claim; avoid repeatedly qualifying nouns with phrases such as "project-specific" when the context already supplies that meaning. Confirmed by the researcher on 2026-11-30.
 - Before large edits, outline the proposed changes and keep the edit focused on the requested scope.
 - Use diffs for review. Check equations, merged cells and table layouts against the original DOCX before final submission.
 

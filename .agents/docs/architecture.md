@@ -24,7 +24,7 @@ The original DOCX is available separately in the ChatGPT conversation migration 
 | Section | Purpose |
 | --- | --- |
 | 2.1 Evolution of AI Agent Engineering | Introduce the LLM-based agent execution model, then prompt engineering, context engineering and harness engineering, their scope and relationships. These are complementary approaches, not necessarily successive replacements. |
-| 2.2 Delivery Efficiency | Examine workflow coordination, planning, human intervention and rework; consider delivery lead time as an outcome. |
+| 2.2 Development Efficiency | Examine workflow coordination, planning, human intervention and rework; consider development lead time as an outcome. |
 | 2.3 Context Continuity, Memory Retention, and the Quality of Agent-Assisted Code | Examine context and memory continuity, their possible relationships to code output, and the evidence for retrieval and memory techniques; interpret defect density and E2E pass rate within their measurement limits. |
 | 2.4 Computational Cost | Examine context redundancy, repeated execution and orchestration overhead; consider token consumption and trade-offs. |
 | 2.5 Literature Synthesis | Integrate the gaps, design implications, outcome measures and rationale for evaluating Trade-Harness. |
@@ -38,6 +38,20 @@ The 2.3 heading is agreed; the wording of the other problem-oriented headings re
 - 2.1.3 Context Engineering: task-relevant information management.
 - 2.1.4 Harness Engineering: execution environment and orchestration.
 - 2.1.5 Summary: relate the approaches and transition to the three problem-oriented sections without assuming performance improvements.
+
+## Ship and distill: agreed writing locations
+
+On 2026-11-30, the researcher described ship and distill as mechanisms included at each stage of Trade-Harness to support learning, and approved the writing locations below. Their individual functions, inputs, outputs, triggers, storage, and later use have not yet been defined. Whether they were enabled in the configuration used for the study also needs to be documented. This records the writing plan, not an implementation specification or evidence of improved outcomes.
+
+| Location | Intended coverage |
+| --- | --- |
+| 1.2.1 | Explain why learning from execution and reusing experience might reduce repeated investigation and correction, while requiring additional time. Keep the development lead-time comparison open. |
+| 1.2.2 | Explain how lessons from earlier work may contribute to context continuity alongside information retained for an ongoing task. Do not assume that retained information is correct or useful. |
+| 2.1.4 | Introduce ship and distill under Memory and State and relate their intended learning role to feedback. Define each mechanism once its operation is established. |
+| 3.1.3 | Document their presence in the study configuration, actual operation, and the corresponding Baseline capabilities and settings. |
+| 3.1.4 | Document execution timing and later use, including the scope of any experience carried across stages or tasks. |
+
+These mechanisms do not add an outcome measure or establish a separate causal test. Baseline may retain project instructions and native memory capabilities; their actual configuration must be described rather than assumed absent. Use "learning from execution" as a description of the intended role, without assigning a formal learning method or assuming model updates from the mechanism names.
 
 ## Literature materials
 

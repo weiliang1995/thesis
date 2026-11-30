@@ -10,6 +10,15 @@ For this study, `Claude Code CLI` refers to the underlying tool; `Trade-Harness`
 
 **Usage clarification — confirmed by the researcher on 2026-11-29:** Trade-Harness provides an `orchestration layer` on top of the native Claude Code CLI. A `development workflow` is the organisation and execution of development activities supported by the configured tools and mechanisms. The study evaluates the effectiveness of the orchestration layer provided by Trade-Harness through a comparison of development workflows under the defined study conditions. This comparison assesses the overall configured condition; it does not isolate the contribution of each orchestration mechanism. See the [Introduction](../../chapters/ch01-introduction/1-introduction.md) and [Research Variables](../../chapters/ch03-research-methodology/3.1.3-research-variables.md). These phrases describe distinct aspects of the study rather than interchangeable names for Trade-Harness.
 
+### Development configuration (study condition)
+
+- **Status:** Confirmed by the researcher on 2026-11-30 through approval of terminology findings TA-H01–TA-H04 in the conversation.
+- **Conceptual definition:** The overall configuration under which developers use Claude Code to complete development tasks. This study-specific term names the independent variable, encompassing the configured tools, context and state handling, execution controls, validation arrangements, and execution environment.
+- **Operational definition:** A categorical independent variable with two conditions, [Baseline](#baseline) and [Trade-Harness](#trade-harness-experimental-condition), as defined below. Each eligible Jira issue is completed once under its assigned condition; outcomes are compared between conditions. The sandbox's specific isolation boundaries and shared resources remain pending as noted below.
+- **Distinctions / aliases:** Use `Baseline` and `Trade-Harness` to identify the study conditions. Use `agent harness` for the general system mechanisms and `Trade-Harness` for the implementation or its experimental condition. Use `development workflow` for how activities are organised and carried out within a condition, and `execution orchestration` for the harness function that coordinates execution. Do not use `structured agent orchestration workflow` as an alternative name for Trade-Harness. Earlier references to `workflow conditions` refer to these same study conditions.
+- **Source:** Researcher approval of the cross-chapter terminology revision on 2026-11-30; [Research Variables](../../chapters/ch03-research-methodology/3.1.3-research-variables.md) and [Definition of the Study Conditions](../../chapters/ch01-introduction/1.5.2-definition-of-the-orchestrated-workflow.md).
+- **Usage notes:** This clarification changes the description of the independent variable, not the allocation, configurations, measurements, or analysis. The comparison evaluates the overall configured conditions; it does not isolate any harness mechanism or the sandbox's contribution. Baseline retains Claude Code's native harness capabilities.
+
 ### Baseline
 
 **Status** — Confirmed by the researcher.
@@ -23,6 +32,26 @@ Developers use the native Claude Code CLI directly.
 Developers use Trade-Harness, which is configured on top of the native Claude Code CLI within a fully isolated sandbox.
 
 The sandbox runs in a separate container, confirmed by the researcher on 2026-11-29. Its specific isolation boundaries and shared resources remain to be clarified. See [terminology review TA-006](../../research/terminology-review.md#ta-006-sandbox-的技术边界待补).
+
+## Agent execution terminology
+
+### Agent harness
+
+- **Status:** Confirmed by the researcher on 2026-11-30 through approval of the Section 1.1.3 revision.
+- **Conceptual definition:** Following Trivedy's broad usage, the code, configuration, tools, and execution logic surrounding a model that support its interaction with an environment, including context management, state persistence, feedback, and execution constraints.
+- **Operational definition:** N/A; this is a conceptual term, not a measured construct.
+- **Distinctions / aliases:** Workflow organisation is one aspect of harness design. A development workflow describes how development activities are organised and carried out; the logic supporting that organisation is part of the harness. Trade-Harness provides an orchestration layer on top of the native Claude Code CLI, as defined under [study conditions](#study-conditions).
+- **Source:** Trivedy (2026a), [The Anatomy of an Agent Harness](https://www.langchain.com/blog/the-anatomy-of-an-agent-harness), “Can Someone Please Define a Harness?”; [Section 1.1.3](../../chapters/ch01-introduction/1.1.3-trade-harness-as-an-agent-orchestration-workflow.md) and [Section 2.1.4](../../chapters/ch02-literature-review/2.1.4-harness-engineering.md).
+- **Usage notes:** This is an adopted conceptual definition from industry engineering guidance, not a universal architecture or evidence of effectiveness. It does not change the confirmed study conditions or imply that the native CLI lacks a harness.
+
+## Development efficiency
+
+- **Status:** Confirmed by the researcher on 2026-11-30 as the replacement for the thesis label `delivery efficiency`.
+- **Conceptual definition:** The name of the study's efficiency dimension for development work. The terminology change does not broaden the dimension to cover all aspects of developer productivity.
+- **Operational definition:** Assessed using development lead time for each eligible Jira issue, measured in elapsed days from `In Progress` to `Development Complete`. This includes work and waiting within that interval and excludes subsequent QA and deployment activities. Group summaries and comparisons follow the [analysis method](../../chapters/ch03-research-methodology/3.2.5-data-preparation-and-analysis.md).
+- **Distinctions / aliases:** Use `development efficiency` for the dimension and `development lead time` for its measured indicator. `Delivery efficiency` is the former thesis label; its occurrence in historical records does not establish a second construct.
+- **Source:** Researcher confirmation on 2026-11-30; [RO1](../../chapters/ch01-introduction/1.3-research-objectives.md), [RQ1](../../chapters/ch01-introduction/1.4-research-questions.md), and [efficiency metrics](../../chapters/ch03-research-methodology/3.2.1-delivery-efficiency-metrics.md).
+- **Usage notes:** Lead time describes elapsed time, not active coding time alone. The renaming does not change the indicator, measurement interval, unit, or comparison conditions.
 
 ## Computational resource cost
 
@@ -59,8 +88,8 @@ The sandbox runs in a separate container, confirmed by the researcher on 2026-11
 
 - **Status:** Confirmed by the researcher on 2026-11-29.
 - **Conceptual definition:** A pre-implementation classification of a task's complexity based on its anticipated technical characteristics.
-- **Operational definition:** Before assigning the workflow, the lead assesses impact scope, cross-module or system dependencies, and uncertainty. Simple tasks have a clear scope, localized changes, and relatively low dependencies and uncertainty. Medium tasks involve multiple related changes or some dependency handling. Complex tasks involve coordination across multiple modules or systems, or high uncertainty.
-- **Distinctions / aliases:** Assessment occurs before workflow assignment; elapsed Jira time is a separate observed measure. Task type alone does not determine complexity.
+- **Operational definition:** Before assigning the study condition, the lead assesses impact scope, cross-module or system dependencies, and uncertainty. Simple tasks have a clear scope, localized changes, and relatively low dependencies and uncertainty. Medium tasks involve multiple related changes or some dependency handling. Complex tasks involve coordination across multiple modules or systems, or high uncertainty.
+- **Distinctions / aliases:** Assessment occurs before study-condition assignment; elapsed Jira time is a separate observed measure. Task type alone does not determine complexity.
 - **Source:** Researcher confirmation and [terminology review glossary candidates](../../research/terminology-review.md#术语表候选).
 
 ## Quality metric

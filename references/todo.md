@@ -7,7 +7,7 @@ These are **candidate sources and evidence checks**, not approved additions to t
 ### A1. Nam et al. (2025) — NEW candidate
 
 - **Reference:** Nam et al. (2025). *Prompting LLMs for Code Editing: Struggles and Remedies*. https://arxiv.org/abs/2504.20196
-- **Suggested use:** 1.2.1 (Workflow Coordination and Delivery Efficiency), 2.1 (Autonomy/Orchestration and Human-in-the-Loop).
+- **Suggested use:** 1.2.1 (Workflow Coordination and Development Efficiency), 2.1 (Autonomy/Orchestration and Human-in-the-Loop).
 - **Possible evidence:** Repeated prompting and missing information in developer prompts during AI-assisted code editing.
 - **Limitation:** The observed IDE code-transform workflow is not equivalent to the study's Claude Code CLI baseline; it cannot demonstrate that Trade-Harness improves delivery time.
 - [ ] Read original study and decide whether to cite.
