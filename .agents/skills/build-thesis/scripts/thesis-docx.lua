@@ -90,7 +90,7 @@ function Pandoc(doc)
     end)
     pandoc.mediabag.insert(name, 'image/png', png)
     return pandoc.Para({pandoc.Image({pandoc.Str('Experimental procedure flowchart')},
-      name, '', pandoc.Attr('', {}, {width='6in'}))})
+      name, '', pandoc.Attr('', {}, {height='8in'}))})
   end
   return doc:walk({
     Header = transform_header,

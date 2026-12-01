@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-01 — Synchronize chapter filenames and assemble the current draft
+
+The researcher requested an assembly of the latest manuscript after synchronizing changed chapter titles, with a date or version hash in the output filename.
+
+- Renamed 14 active chapter files to match their existing section headings; synchronized the explicit export manifest and navigation links in project documents and saved review reports. Preserved all chapter contents, numbering, citations, and historical review wording.
+- Updated the Chapter 2 structure-map labels to match the current manuscript. Retained the configured output-only Chapter 2, Section 2.1, and Section 2.2 headings.
+- Constrained the exported Mermaid flowchart to 8 inches high with its aspect ratio preserved after inspection found the previous 30-inch height exceeded a draft page. The source diagram is unchanged; readability still needs a rendered-page check.
+- Export filenames include the build date and a short SHA-256 of the ordered manuscript sources, Pandoc configuration, and Lua filter. The build report records the full hash and validation results. No Git version tag or commit is created.
+
 ## 2026-11-30 — Introduce ship and distill and plan their method descriptions
 
 The researcher described ship and distill as mechanisms included at each stage of Trade-Harness to support learning, approved their placement across Chapters 1–3, and requested the additions.

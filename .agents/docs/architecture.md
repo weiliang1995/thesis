@@ -25,8 +25,8 @@ The original DOCX is available separately in the ChatGPT conversation migration 
 | --- | --- |
 | 2.1 Evolution of AI Agent Engineering | Introduce the LLM-based agent execution model, then prompt engineering, context engineering and harness engineering, their scope and relationships. These are complementary approaches, not necessarily successive replacements. |
 | 2.2 Development Efficiency | Examine workflow coordination, planning, human intervention and rework; consider development lead time as an outcome. |
-| 2.3 Context Continuity, Memory Retention, and the Quality of Agent-Assisted Code | Examine context and memory continuity, their possible relationships to code output, and the evidence for retrieval and memory techniques; interpret defect density and E2E pass rate within their measurement limits. |
-| 2.4 Computational Cost | Examine context redundancy, repeated execution and orchestration overhead; consider token consumption and trade-offs. |
+| 2.3 Context Continuity, Memory Retention, and the Quality of Agent Generated Code | Examine context and memory continuity, their possible relationships to code output, and the evidence for retrieval and memory techniques; interpret defect density and E2E pass rate within their measurement limits. |
+| 2.4 Token Consumption and Computational Efficiency | Examine context redundancy, repeated execution and orchestration overhead; consider token consumption and trade-offs. |
 | 2.5 Literature Synthesis | Integrate the gaps, design implications, outcome measures and rationale for evaluating Trade-Harness. |
 
 The 2.3 heading is agreed; the wording of the other problem-oriented headings remains subject to review.

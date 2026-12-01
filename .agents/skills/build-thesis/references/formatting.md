@@ -4,7 +4,7 @@
 
 - `pandoc` supplies Markdown parsing, Word generation, and the embedded Lua filter runtime. No standalone Lua installation is needed.
 - `rsvg-convert` is needed for the manuscript's SVG figures. The filter creates PNG copies in memory; original figures are preserved.
-- `mmdc` (Mermaid CLI) and its working browser runtime are needed for the methodology flowchart. The filter renders a temporary PNG and embeds it. Do not pass raw Mermaid source into a formal document as a substitute for the figure.
+- `mmdc` (Mermaid CLI) and its working browser runtime are needed for the methodology flowchart. The filter renders a temporary PNG and embeds it at 8 inches high with its aspect ratio preserved so the long flowchart fits a draft page. Check the resulting text size in Word; page fitting alone does not establish readability. Do not pass raw Mermaid source into a formal document as a substitute for the figure.
 - `sh`, `awk`, `find`, `grep`, `mktemp`, and `unzip` are used by the build helper. These are normally available on macOS/Linux.
 
 The helper reports missing commands and does not install software. On a Homebrew-equipped Mac, Pandoc and librsvg can be installed with `brew install pandoc librsvg`. Mermaid CLI is distributed as `@mermaid-js/mermaid-cli`; follow its official installation instructions, including browser setup. Obtain any required installation approval before installing.

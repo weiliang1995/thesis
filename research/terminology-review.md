@@ -14,7 +14,7 @@
 
 ### TA-001 实验条件描述缺少 sandbox
 
-**重大 · 已确认。** Baseline 的定义是开发者直接使用原生 Claude Code CLI。Trade-Harness 的定义是在 `fully isolated sandbox` 中使用基于原生 Claude Code CLI 配置的 Trade-Harness。§1.5.2 和 §4.1.3 在描述两组条件时省略了 sandbox。§1.5.2 和 §4.1.1 的 `same development environment` 也可能让读者理解为两组运行配置相同。[词汇表](../.agents/docs/glossary.md#study-conditions) · [§1.5.2，第 3–9 行](../chapters/ch01-introduction/1.5.2-definition-of-the-orchestrated-workflow.md) · [§4.1.1，第 3 行](../chapters/ch03-research-methodology/3.1.1-quasi-experimental-design.md) · [§4.1.3，第 5–19 行](../chapters/ch03-research-methodology/3.1.3-research-variables.md)
+**重大 · 已确认。** Baseline 的定义是开发者直接使用原生 Claude Code CLI。Trade-Harness 的定义是在 `fully isolated sandbox` 中使用基于原生 Claude Code CLI 配置的 Trade-Harness。§1.5.2 和 §4.1.3 在描述两组条件时省略了 sandbox。§1.5.2 和 §4.1.1 的 `same development environment` 也可能让读者理解为两组运行配置相同。[词汇表](../.agents/docs/glossary.md#study-conditions) · [§1.5.2，第 3–9 行](../chapters/ch01-introduction/1.5.2-definition-of-the-study-conditions.md) · [§4.1.1，第 3 行](../chapters/ch03-research-methodology/3.1.1-quasi-experimental-design.md) · [§4.1.3，第 5–19 行](../chapters/ch03-research-methodology/3.1.3-research-variables.md)
 
 - [ ] 在正文首次完整介绍两组条件时同步已确认的定义。分别说明两组共享的开发场景、CLI 和模型，以及 Trade-Harness 条件的隔离要求。具体配置见 TA-006。
 
@@ -22,15 +22,15 @@
 
 ### TA-002 Lead time 的终点不一致
 
-**重大 · 已确认。** 摘要将 `QA staging` 写为终点，§2.2.3 和 §4.2.1 将终点定义为 Jira 的 `Development Complete`，并排除该状态之后的 QA 与部署。两种写法会让读者理解为不同的测量时段。[摘要，第 11 行](../front-matter.md) · [§2.2.3，第 5 行](../chapters/ch02-literature-review/2.2.3-research-gap-and-evaluation-rationale.md) · [§4.2.1，第 3–7 行](../chapters/ch03-research-methodology/3.2.1-delivery-efficiency-metrics.md)
+**重大 · 已确认。** 摘要将 `QA staging` 写为终点，§2.2.3 和 §4.2.1 将终点定义为 Jira 的 `Development Complete`，并排除该状态之后的 QA 与部署。两种写法会让读者理解为不同的测量时段。[摘要，第 11 行](../front-matter.md) · [§2.2.3，第 5 行](../chapters/ch02-literature-review/2.2.3-research-gap-and-evaluation-rationale.md) · [§4.2.1，第 3–7 行](../chapters/ch03-research-methodology/3.2.1-development-efficiency-metrics.md)
 
 - [ ] 按现有方法统一用 `development lead time` 表示从 `In Progress` 到 `Development Complete` 的经过时间。将 `delivery efficiency` 用作研究维度，统一摘要、RQ1、文献综述与方法中的指标名称和终点。
 
-处理记录（2026-11-29）：研究者确认沿用[现有方法定义](../chapters/ch03-research-methodology/3.2.1-delivery-efficiency-metrics.md)，以 `In Progress` 至 `Development Complete` 为测量时段，统一称为 `development lead time`；正文同步待处理。
+处理记录（2026-11-29）：研究者确认沿用[现有方法定义](../chapters/ch03-research-methodology/3.2.1-development-efficiency-metrics.md)，以 `In Progress` 至 `Development Complete` 为测量时段，统一称为 `development lead time`；正文同步待处理。
 
 ### TA-003 RQ3 的计量单位与主要分析不一致
 
-**重大 · 已确认。** RQ3 写 `token consumption per issue`，§4.2.5 的主要分析写 `LLM token cost per resolved issue`。前者以 tokens 计量，后者以 USD 计量。摘要还将另一项指标写为 `lines of code generated per million tokens`。方法使用最终生产代码 diff 中新增行数加删除行数的绝对值，再按已记录的 input 和 output tokens 合计计算比率。[摘要，第 11 行](../front-matter.md) · [RQ3，第 9 行](../chapters/ch01-introduction/1.4-research-questions.md) · [§2.4.3，第 5–9 行](../chapters/ch02-literature-review/2.4.3-research-gap-and-evaluation-rationale.md) · [§4.2.3，第 5–27 行](../chapters/ch03-research-methodology/3.2.3-computational-resource-cost-metrics.md) · [§4.2.5，第 23 行](../chapters/ch03-research-methodology/3.2.5-data-preparation-and-analysis.md)
+**重大 · 已确认。** RQ3 写 `token consumption per issue`，§4.2.5 的主要分析写 `LLM token cost per resolved issue`。前者以 tokens 计量，后者以 USD 计量。摘要还将另一项指标写为 `lines of code generated per million tokens`。方法使用最终生产代码 diff 中新增行数加删除行数的绝对值，再按已记录的 input 和 output tokens 合计计算比率。[摘要，第 11 行](../front-matter.md) · [RQ3，第 9 行](../chapters/ch01-introduction/1.4-research-questions.md) · [§2.4.3，第 5–9 行](../chapters/ch02-literature-review/2.4.3-research-gap-and-evaluation-rationale.md) · [§4.2.3，第 5–27 行](../chapters/ch03-research-methodology/3.2.3-computational-resource-efficiency-and-cost-metrics.md) · [§4.2.5，第 23 行](../chapters/ch03-research-methodology/3.2.5-data-preparation-and-analysis.md)
 
 - [ ] 确认 tokens per issue 是正式结果指标还是补充描述指标，再同步 RO3、RQ3、文献综述、方法和摘要。采用 `changed production LOC per million tokens` 描述基于最终 diff 的指标，并保留 token 数量和 USD 费用各自的单位。
 
@@ -70,7 +70,7 @@
 
 ### TA-008 Agent、harness、workflow 和研究条件的指称
 
-**轻微 · 用法可能含糊。** §2.1.4 说明 Claude Code 已有原生 harness，并用六层结构介绍 Trade-Harness。§1.1.3 则使用另一组标签介绍通用编排机制。读者可能难以看出何处在描述一般概念，何处在描述本研究的具体实现。[§1.1.3，第 3–18 行](../chapters/ch01-introduction/1.1.3-trade-harness-as-an-agent-orchestration-workflow.md) · [§2.1.4，第 5、23–37 行](../chapters/ch02-literature-review/2.1.4-harness-engineering.md)
+**轻微 · 用法可能含糊。** §2.1.4 说明 Claude Code 已有原生 harness，并用六层结构介绍 Trade-Harness。§1.1.3 则使用另一组标签介绍通用编排机制。读者可能难以看出何处在描述一般概念，何处在描述本研究的具体实现。[§1.1.3，第 3–18 行](../chapters/ch01-introduction/1.1.3-agent-harness-in-software-engineering.md) · [§2.1.4，第 5、23–37 行](../chapters/ch02-literature-review/2.1.4-harness-engineering.md)
 
 - [ ] 用 `Claude Code CLI` 指底层工具，用 `Trade-Harness` 指本项目配置或相应实验条件，用 `structured agent orchestration workflow` 指工作组织方式。在通用机制与 Trade-Harness 六层结构之间增加交叉引用。
 
@@ -85,7 +85,7 @@
 | 术语 | 正文口径与出处 |
 | --- | --- |
 | Defect density | 每千行变更生产代码对应的已确认关联缺陷数。按任务计算，分析中也可报告单独标明的分组合并值。[指标定义，§4.2.2 第 15–25 行](../chapters/ch03-research-methodology/3.2.2-code-quality-metrics.md) · [分析，§4.2.5 第 19 行](../chapters/ch03-research-methodology/3.2.5-data-preparation-and-analysis.md) |
-| Changed LOC | 任务最终生产代码 diff 的新增行数加删除行数的绝对值。统计范围排除测试代码和生成文件。[指标定义，§4.2.2 第 17–23 行](../chapters/ch03-research-methodology/3.2.2-code-quality-metrics.md) · [GitLab 记录，§4.2.4.2 第 3 行](../chapters/ch03-research-methodology/3.2.4.2-repository-and-agentic-workflow-analytics.md) |
+| Changed LOC | 任务最终生产代码 diff 的新增行数加删除行数的绝对值。统计范围排除测试代码和生成文件。[指标定义，§4.2.2 第 17–23 行](../chapters/ch03-research-methodology/3.2.2-code-quality-metrics.md) · [GitLab 记录，§4.2.4.2 第 3 行](../chapters/ch03-research-methodology/3.2.4.2-gitlab-repository-records.md) |
 | E2E test-script correction loop | E2E 运行失败后，诊断生成的测试脚本错误、修改脚本并重新运行，计为一次。首次运行和业务代码修复属于其他步骤。[指标定义，§4.2.2 第 27–31 行](../chapters/ch03-research-methodology/3.2.2-code-quality-metrics.md) · [测试记录，§4.2.4.3 第 5 行](../chapters/ch03-research-methodology/3.2.4.3-e2e-testing-records.md) |
 | Task complexity | 技术负责人在实施前按估计开发工作量分组。Simple 为不超过 1 个工作日，Medium 为超过 1 至 4 个工作日，Complex 为超过 4 个工作日。[任务分类，§4.1.2 第 5–15 行](../chapters/ch03-research-methodology/3.1.2-task-selection-classification-and-developer-assignment.md) |
 

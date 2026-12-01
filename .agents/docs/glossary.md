@@ -16,7 +16,7 @@ For this study, `Claude Code CLI` refers to the underlying tool; `Trade-Harness`
 - **Conceptual definition:** The overall configuration under which developers use Claude Code to complete development tasks. This study-specific term names the independent variable, encompassing the configured tools, context and state handling, execution controls, validation arrangements, and execution environment.
 - **Operational definition:** A categorical independent variable with two conditions, [Baseline](#baseline) and [Trade-Harness](#trade-harness-experimental-condition), as defined below. Each eligible Jira issue is completed once under its assigned condition; outcomes are compared between conditions. The sandbox's specific isolation boundaries and shared resources remain pending as noted below.
 - **Distinctions / aliases:** Use `Baseline` and `Trade-Harness` to identify the study conditions. Use `agent harness` for the general system mechanisms and `Trade-Harness` for the implementation or its experimental condition. Use `development workflow` for how activities are organised and carried out within a condition, and `execution orchestration` for the harness function that coordinates execution. Do not use `structured agent orchestration workflow` as an alternative name for Trade-Harness. Earlier references to `workflow conditions` refer to these same study conditions.
-- **Source:** Researcher approval of the cross-chapter terminology revision on 2026-11-30; [Research Variables](../../chapters/ch03-research-methodology/3.1.3-research-variables.md) and [Definition of the Study Conditions](../../chapters/ch01-introduction/1.5.2-definition-of-the-orchestrated-workflow.md).
+- **Source:** Researcher approval of the cross-chapter terminology revision on 2026-11-30; [Research Variables](../../chapters/ch03-research-methodology/3.1.3-research-variables.md) and [Definition of the Study Conditions](../../chapters/ch01-introduction/1.5.2-definition-of-the-study-conditions.md).
 - **Usage notes:** This clarification changes the description of the independent variable, not the allocation, configurations, measurements, or analysis. The comparison evaluates the overall configured conditions; it does not isolate any harness mechanism or the sandbox's contribution. Baseline retains Claude Code's native harness capabilities.
 
 ### Baseline
@@ -41,7 +41,7 @@ The sandbox runs in a separate container, confirmed by the researcher on 2026-11
 - **Conceptual definition:** Following Trivedy's broad usage, the code, configuration, tools, and execution logic surrounding a model that support its interaction with an environment, including context management, state persistence, feedback, and execution constraints.
 - **Operational definition:** N/A; this is a conceptual term, not a measured construct.
 - **Distinctions / aliases:** Workflow organisation is one aspect of harness design. A development workflow describes how development activities are organised and carried out; the logic supporting that organisation is part of the harness. Trade-Harness provides an orchestration layer on top of the native Claude Code CLI, as defined under [study conditions](#study-conditions).
-- **Source:** Trivedy (2026a), [The Anatomy of an Agent Harness](https://www.langchain.com/blog/the-anatomy-of-an-agent-harness), “Can Someone Please Define a Harness?”; [Section 1.1.3](../../chapters/ch01-introduction/1.1.3-trade-harness-as-an-agent-orchestration-workflow.md) and [Section 2.1.4](../../chapters/ch02-literature-review/2.1.4-harness-engineering.md).
+- **Source:** Trivedy (2026a), [The Anatomy of an Agent Harness](https://www.langchain.com/blog/the-anatomy-of-an-agent-harness), “Can Someone Please Define a Harness?”; [Section 1.1.3](../../chapters/ch01-introduction/1.1.3-agent-harness-in-software-engineering.md) and [Section 2.1.4](../../chapters/ch02-literature-review/2.1.4-harness-engineering.md).
 - **Usage notes:** This is an adopted conceptual definition from industry engineering guidance, not a universal architecture or evidence of effectiveness. It does not change the confirmed study conditions or imply that the native CLI lacks a harness.
 
 ## Development efficiency
@@ -50,7 +50,7 @@ The sandbox runs in a separate container, confirmed by the researcher on 2026-11
 - **Conceptual definition:** The name of the study's efficiency dimension for development work. The terminology change does not broaden the dimension to cover all aspects of developer productivity.
 - **Operational definition:** Assessed using development lead time for each eligible Jira issue, measured in elapsed days from `In Progress` to `Development Complete`. This includes work and waiting within that interval and excludes subsequent QA and deployment activities. Group summaries and comparisons follow the [analysis method](../../chapters/ch03-research-methodology/3.2.5-data-preparation-and-analysis.md).
 - **Distinctions / aliases:** Use `development efficiency` for the dimension and `development lead time` for its measured indicator. `Delivery efficiency` is the former thesis label; its occurrence in historical records does not establish a second construct.
-- **Source:** Researcher confirmation on 2026-11-30; [RO1](../../chapters/ch01-introduction/1.3-research-objectives.md), [RQ1](../../chapters/ch01-introduction/1.4-research-questions.md), and [efficiency metrics](../../chapters/ch03-research-methodology/3.2.1-delivery-efficiency-metrics.md).
+- **Source:** Researcher confirmation on 2026-11-30; [RO1](../../chapters/ch01-introduction/1.3-research-objectives.md), [RQ1](../../chapters/ch01-introduction/1.4-research-questions.md), and [efficiency metrics](../../chapters/ch03-research-methodology/3.2.1-development-efficiency-metrics.md).
 - **Usage notes:** Lead time describes elapsed time, not active coding time alone. The renaming does not change the indicator, measurement interval, unit, or comparison conditions.
 
 ## Computational resource cost
@@ -59,7 +59,7 @@ The sandbox runs in a separate container, confirmed by the researcher on 2026-11
 
 - **Status:** Confirmed by the researcher on 2026-11-29.
 - **Conceptual definition:** The study's formal outcome metric for LLM token cost.
-- **Operational definition:** Cost per resolved issue, expressed in USD; the existing calculation is described in the [computational resource cost metrics](../../chapters/ch03-research-methodology/3.2.3-computational-resource-cost-metrics.md) and [analysis method](../../chapters/ch03-research-methodology/3.2.5-data-preparation-and-analysis.md).
+- **Operational definition:** Cost per resolved issue, expressed in USD; the existing calculation is described in the [computational resource cost metrics](../../chapters/ch03-research-methodology/3.2.3-computational-resource-efficiency-and-cost-metrics.md) and [analysis method](../../chapters/ch03-research-methodology/3.2.5-data-preparation-and-analysis.md).
 - **Distinctions / aliases:** Token counts are supplementary descriptive information and have a different unit from USD cost. Their specific descriptive summaries remain to be specified.
 - **Source:** Researcher confirmation and [terminology review TA-003](../../research/terminology-review.md#ta-003-rq3-的计量单位与主要分析不一致).
 - **Usage notes:** This choice does not establish a result or change the existing cost calculation.
@@ -68,7 +68,7 @@ The sandbox runs in a separate container, confirmed by the researcher on 2026-11
 
 - **Status:** Confirmed by the researcher on 2026-11-29.
 - **Conceptual definition:** A study-specific ratio of changed lines of code to recorded token usage.
-- **Operational definition:** [Changed LOC](#changed-loc) divided by recorded input and output tokens combined, expressed per million tokens. The existing [metric definition](../../chapters/ch03-research-methodology/3.2.3-computational-resource-cost-metrics.md) requires synchronization with the confirmed scope.
+- **Operational definition:** [Changed LOC](#changed-loc) divided by recorded input and output tokens combined, expressed per million tokens. The existing [metric definition](../../chapters/ch03-research-methodology/3.2.3-computational-resource-efficiency-and-cost-metrics.md) requires synchronization with the confirmed scope.
 - **Distinctions / aliases:** Changed LOC is not the same as lines of code generated.
 - **Source:** Researcher confirmation and [terminology review TA-003](../../research/terminology-review.md#ta-003-rq3-的计量单位与主要分析不一致).
 - **Usage notes:** The ratio describes changed lines relative to token use; it does not by itself establish code quality or productivity.
