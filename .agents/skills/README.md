@@ -9,6 +9,7 @@ These Markdown skills support the thesis workflow. The original research and rev
 | [research-terminology](research-terminology/SKILL.md) | Establish and maintain confirmed definitions | User/model-invoked |
 | [apply-review](apply-review/SKILL.md) | Review one finding per round and record decisions as they are made | User-invoked |
 | [sync-thesis](sync-thesis/SKILL.md) | Update the manuscript from confirmed project documents | User-invoked |
+| [build-thesis](build-thesis/SKILL.md) | Assemble active Markdown into a Word draft using Pandoc CLI | User/model-invoked |
 
 Examples (natural language or slash commands if supported by the runtime):
 
@@ -21,6 +22,7 @@ Examples (natural language or slash commands if supported by the runtime):
 - `/research-terminology <term>`: establish or revise a definition.
 - `apply-review alignment-review.md` starts a decision session on the saved alignment report.
 - `sync-thesis .agents/docs/glossary.md` synchronizes the active thesis with the confirmed glossary entries.
+- `build-thesis` exports the active manuscript to DOCX and reports missing author materials.
 
 If the agent cannot discover repository skills automatically, explicitly ask it to read the corresponding SKILL.md and follow its referenced instructions. Independent reviewers depend on runtime support; the review must disclose when only separate passes were possible.
 

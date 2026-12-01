@@ -120,6 +120,10 @@ Tang, N., Chen, C., Xu, G., Shi, Y., Huang, Y., McMillan, C., Dong, T., & Li, T.
 
 Treude, C., & Gerosa, M. A. (2025). How developers interact with AI: A taxonomy of human-AI collaboration in software engineering. In 2025 IEEE/ACM Second International Conference on AI Foundation Models and Software Engineering (Forge) (pp. 236–240). IEEE.
 
+Trivedy, V. (2026a, March 10). *The anatomy of an agent harness*. LangChain. https://www.langchain.com/blog/the-anatomy-of-an-agent-harness
+
+Trivedy, V. (2026b, February 17). *Improving Deep Agents with harness engineering*. LangChain. https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering
+
 Twist, L., Harman, M., Yannakoudakis, H., & Zhang, J. M. (2026). Library hallucinations in LLM-generated code: A risk analysis grounded in developer queries. In *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing*. https://aclanthology.org/2026.emnlp-main.78/
 
 Vaithilingam, P., Zhang, T., & Glassman, E. L. (2022). Expectation vs. experience: Evaluating the usability of code generation tools powered by large language models. In *CHI Conference on Human Factors in Computing Systems Extended Abstracts* (Article 332, pp. 1–7). Association for Computing Machinery. <https://doi.org/10.1145/3491101.3519665>
@@ -141,6 +145,8 @@ Yang, J., Jimenez, C. E., Wettig, A., Lieret, K., Yao, S., Narasimhan, K., & Pre
 Yang, Z., Dong, M., Xue, Q., Zhang, C., Zheng, X., Wang, X., Ruan, H., Niu, X., Song, G., Zhang, W., Han, W., & Bai, B. (2026). Context has a price: Adding and removing context for LLM coding agents under prefix caching. *arXiv preprint arXiv:2611.22238*. https://arxiv.org/abs/2611.22238
 
 Yao, S., Zhao, J., Yu, D., Du, N., Shafran, I., Narasimhan, K., & Cao, Y. (2023). ReAct: Synergizing reasoning and acting in language models. In *International Conference on Learning Representations*. https://openreview.net/forum?id=WE_vluYUL-X
+
+Young, J. (2025, November 26). *Effective harnesses for long-running agents*. Anthropic. https://www.anthropic.com/research/effective-harnesses-for-long-running-agents
 
 Z. Chkirbene, R. Hamila, A. Gouissem and U. Devrim, "Large Language Models (LLM) in Industry: A Survey of Applications, Challenges, and Trends," 2024 IEEE 21st International Conference on Smart Communities: Improving Quality of Life using AI, Robotics and IoT (HONET), Doha, Qatar, 2024, pp. 229-234, doi: 10.1109/HONET63146.2024.10822885
 
