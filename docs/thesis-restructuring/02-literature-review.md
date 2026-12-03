@@ -19,7 +19,7 @@ Align Chapter 2 with the [research foundation](00-research-foundation.md), [Chap
 | --- | --- | --- |
 | 2.1.1 | Agent Harness | Introduce the harness directly, its role, architecture, runtime interaction mechanism and representative engineering practices; locate context management and memory retention within it. |
 | 2.1.2 | Prompt and Context Engineering | Explain why additional harness engineering may be warranted beyond prompt design and context provision within a native harness; review their roles, evidence, limitations and relationships without presuming superiority. |
-| 2.1.3 | Coding Agent Execution Model | Explain the relevant model-level and agent execution principles behind these concerns, referring back to the sequence diagram in 2.1.1 rather than repeating the runtime explanation; transition to the two focal mechanisms. |
+| 2.1.3 | Information Retrieval Mechanisms in Coding Agents (working title) | Address the supervisor's questions through native retrieval, instruction-based guidance, enforcement and information utilisation; transition to context management. |
 
 Avoid presenting these engineering approaches as mutually exclusive or as a hierarchy of guaranteed improvements. Do not repeat Chapter 1's introductory definitions at length. Replace the extended email example with concise development examples where useful. Detailed paragraph plans and visuals remain subject to subsection review.
 
@@ -92,7 +92,7 @@ sequenceDiagram
     H-->>U: Return result
 ```
 
-Treat all figure titles and numbers as provisional. The researcher confirmed that both the static environment diagram and the dynamic sequence diagram belong together in 2.1.1. This supersedes the earlier provisional placement in 2.1.3. Section 2.1.3 should refer back to these figures and explain underlying principles only as needed; it must not repeat the runtime walkthrough. Do not omit the six-layer architecture figure or the representative practices comparison table. The figure plan is agreed; production drawings and manuscript changes are deferred until the writing phase. Paragraph numbering is a planning guide, not a rigid manuscript requirement; keep the runtime explanation concise.
+Treat all figure titles and numbers as provisional. The researcher confirmed that both the static environment diagram and the dynamic sequence diagram belong together in 2.1.1. This supersedes the earlier provisional placement in 2.1.3. Section 2.1.3 should refer back to these figures where needed to explain retrieval behaviour; it must not repeat the runtime walkthrough. Do not omit the six-layer architecture figure or the representative practices comparison table. The figure plan is agreed; production drawings and manuscript changes are deferred until the writing phase. Paragraph numbering is a planning guide, not a rigid manuscript requirement; keep the runtime explanation concise.
 
 ### 2.1.2 Prompt and Context Engineering — narrative and paragraph plan agreed in principle, 3 December 2026
 
@@ -135,7 +135,40 @@ Candidate evidence for further review:
 - [OpenAI harness engineering](https://openai.com/index/harness-engineering/): structured knowledge entry point and progressive disclosure as an engineering precedent, not controlled evidence of the proposed treatment's effectiveness.
 - Gloaguen et al. (2026), [Evaluating AGENTS.md, v3](https://arxiv.org/html/2602.11988v3), particularly Sections 4.2–4.3 and Figure 4: generally followed instructions do not establish improved task resolution or faster relevant-file discovery; repository overviews did not meaningfully improve the relevant-file discovery proxy in the evaluated settings. Preserve this counterevidence and distinguish the actual treatment from a static overview only if implementation evidence warrants it.
 
-Placement and structure of 2.1.3 remain open; avoid unrelated model architecture, Transformer or attention-mechanism exposition. Discuss how to allocate the evidence and design rationale between 2.1 and the focal mechanism sections before finalising the outline.
+The researcher subsequently proposed the retrieval-focused narrative below for 2.1.3. Avoid unrelated model architecture or repeated runtime exposition.
+
+### 2.1.3 Information Retrieval Mechanisms in Coding Agents — researcher's proposed narrative, 3 December 2026
+
+Working title, pending final wording. The researcher proposes that this subsection directly address the supervisor's questions about the limitations of native information retrieval, the rationale for structured reference guidance, and whether agents actually follow and use the supplied references. Build an evidence-led argument rather than repeating the agent loop or introducing unrelated LLM internals.
+
+| Paragraph | Focus | Content direction |
+| --- | --- | --- |
+| P1 | Native information retrieval | Explain how an existing coding agent discovers information without additional project-specific indexing or guidance: for example, agent-directed keyword search (grep), file discovery, source inspection and log reading. Do not equate the absence of added guidance with the absence of a native harness or claim that native retrieval is always unguided. Verify the tools and behaviour of the relevant agent version. |
+| P2 | Instruction-based guidance | Explain provider recommendations for repository instruction files (CLAUDE.md, AGENTS.md where supported), reference pointers and concise project-specific knowledge. Use Anthropic's distinction between contextual guidance and enforced configuration. Check support and loading behaviour for the version used in the study; distinguish Anthropic's recommendations from those of other providers. |
+| P3–P4 | Guidance: evidence, non-adherence and consequences | First establish empirical evidence that instruction files can influence agent behaviour, then examine evidence of incomplete adherence, the circumstances or instruction categories associated with lower compliance, and observed consequences. Distinguish not following a reference, following incorrect or redundant guidance, failing to locate relevant files, and following guidance without a downstream benefit. Do not infer causation or concrete defects from adherence measurements alone. |
+| P5 | Enforcement | Review existing work on externally controlled retrieval, context loading, tool restrictions and execution gates where relevant to information retrieval. Explain the intervention, measured outcomes, findings and limitations. Distinguish deterministic execution/loading from model-directed retrieval and from natural-language prohibitions. A prescribed retrieval procedure is not proof of accurate retrieval, and a loaded file is not proof of correct utilisation. |
+| P6 | Utilisation | Review empirical work on whether supplied information is correctly used, including relevance, distractors and long-context limitations. Explain how existing work measures utilisation or downstream performance, and its limitations. Distinguish direct utilisation evidence from indirect task outcomes; do not claim that our study measures utilisation. |
+| P7 | Synthesis and transition | Summarise evidence across guidance, enforcement and utilisation; establish the rationale for investigating context management, while leaving the efficacy of the actual treatment open. Transition to 2.2. |
+
+Guidance, enforcement and utilisation are analytical perspectives, not a universally recognised taxonomy or a mandatory progression. Guidance and enforcement concern how behaviour or information availability can be influenced or controlled; utilisation concerns how the model uses the information. Do not imply all treatment mechanisms are enforced before inspecting the actual implementation. Keep this section focused on the foundation of the design rationale; detailed context management approaches and memory retention remain for later sections.
+
+#### Candidate evidence and verification notes
+
+- [Claude Code documentation: How Claude remembers your project](https://code.claude.com/docs/en/memory), especially "Write effective instructions": CLAUDE.md is context rather than enforced configuration; long or conflicting instructions may reduce reliable adherence. Provider documentation is not independent empirical evidence. Verify the historical version/configuration actually used.
+- Gloaguen et al. (2026), [Evaluating AGENTS.md, v3](https://arxiv.org/html/2602.11988v3), Sections 4.2–4.3 and Figures 4–5: tool-use recommendations influence observed behaviour, but context files did not significantly improve resolution rates and did not meaningfully reduce the relevant-file discovery proxy in the evaluated settings. Appendix B reports a different pattern when other documentation is removed. Use balanced findings; adherence is not equivalent to utility.
+- Voria et al. (2026), [Do They Do as They Are Told? Investigating Coding Agents' Adherence to Explicit Instructions in Context Files](https://arxiv.org/html/2611.13709v1), preprint, Section 4.3: across 2,053 evaluated instructions, mean per-instruction compliance was 59.8%; 54.4% were followed in all observed applicable commits and 37.3% in none. Testing instructions showed lower compliance than implementation-detail instructions, including sensitivity analysis; the development-process gap was not robust to stricter applicability thresholds. Many instructions have few applicable commits, and commit-level observable compliance does not measure reference-reading behaviour or directly establish defects. Verify methodology and publication status before citing.
+- [Claude Code hooks guide](https://code.claude.com/docs/en/hooks-guide): event-driven programmatic execution and rule enforcement are implementation examples, not independent evidence of effectiveness. Verify relevant version and applicability.
+- Xia et al. (2025), [Demystifying LLM-based Software Engineering Agents](https://conf.researchr.org/details/fse-2025/fse-2025-research-papers/85/Demystifying-LLM-based-Software-Engineering-Agents): Agentless is a candidate study of externally structured localisation, repair and validation. It does not establish enforced adherence to reference files or isolate the effect of retrieval alone.
+- Zhang et al. (2023), [RepoCoder](https://aclanthology.org/2023.emnlp-main.151/): candidate empirical work on programmatically organised iterative retrieval and generation in repository-level completion. Distinguish completion from autonomous task execution.
+- Retain Liu et al. (2024) and Shi et al. (2023) from the supervisor-question record for utilisation; seek direct coding-agent evidence and relevant enforcement studies. Do not treat generic retrieval benchmarks as evidence of strict instruction enforcement.
+
+#### Planned visuals (proposed, to confirm)
+
+- Figure near P1–P2: contrast agent-directed repository exploration with index-guided retrieval, showing that the model may choose to follow or bypass a pointer. Do not portray either as the actual trace of a study condition.
+- Table near P3–P6: representative empirical studies by analytical perspective (guidance, enforcement, utilisation), mechanism, measured outcome, finding and limitation. Include adverse and null findings. Consider a small chart of verified instruction adherence results if it adds interpretive value; preserve denominators and measurement caveats.
+- A brief synthesis diagram is optional only if it adds clarity beyond the comparison table and preceding figures. Avoid depicting guidance → enforcement → utilisation as guaranteed improvements.
+
+The researcher has supplied the narrative; the exact title, paragraph granularity, visual selection and evidence coverage remain working decisions until confirmed. No manuscript changes.
 
 ## Remaining chapter structure — provisional
 
