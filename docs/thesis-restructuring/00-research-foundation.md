@@ -107,12 +107,32 @@ The two-condition comparison does not estimate separate effects for context mana
 
 These are design decisions and proposed controls, not a claim that all conditions have already been verified. Operational definitions, test and defect observation timing, and the feasibility of controlling other mechanisms remain to be established.
 
+## 0.5 Research Boundary
+
+### Confirmed terminology — 3 December 2026
+
+Use **production frontend development** to describe the research scope. Avoid "enterprise frontend development" and unnecessary references to enterprise settings. The actual study setting is frontend development for a production trading system; the trading domain describes the experimental context rather than the general research topic.
+
+| Level | Description |
+| --- | --- |
+| Research domain | Coding agent |
+| Research scope | Production frontend development |
+| Experimental context | Frontend development for a production trading system |
+
+### Scope boundaries
+
+The focal treatment is context management and memory retention, evaluated using E2E test pass rate and defect density. Delivery efficiency, token consumption, independent effects of other harness mechanisms, comparisons across models or coding agents, and unmeasured code quality attributes are outside the primary research scope. The two treatment components are not evaluated independently. Other mechanisms may be described when needed to explain the implementation or validity of the comparison.
+
+The participant sample, experimental duration, task complexity classification and generalizability limits remain subject to the methodology review. Findings from the actual study setting should not be generalized to all production frontend development without supporting evidence.
+
 ## Proposed direction
 
 | Element | Working position | Status |
 | --- | --- | --- |
 | Research domain | Coding agent | Working terminology |
 | Engineering approach | Agent harness engineering | Confirmed role |
+| Research scope | Production frontend development | Confirmed terminology |
+| Experimental context | Frontend development for a production trading system | Study setting |
 | Research focus | Context management and memory retention | Confirmed scope |
 | Outcome measures | E2E test pass rate and defect density | Confirmed measures; operational definitions pending |
 | Research design | Quasi-experimental | Retained provisionally |
