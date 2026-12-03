@@ -38,6 +38,24 @@ Based on the researcher's account of the supervisor discussion on 2 December 202
 
 A two-condition comparison can evaluate the combined treatment, but cannot isolate the independent effects of its two mechanisms. Final claims must match the actual design.
 
+## 0.2 Context Management and Memory Retention
+
+### Agreed working definitions — 3 December 2026
+
+- **Context management:** Managing the information available to a coding agent during task execution.
+- **Memory retention:** Preserving information for subsequent use by a coding agent.
+
+Context management concerns the availability of information for current execution (selection, organization, loading and updating). Memory retention concerns the continuity of information over time (recording, preservation, persistence and recovery). Retained information can serve as an input to context management; the mechanisms can overlap when information is recovered and loaded into the current context.
+
+### Relationship to RAG
+
+- Retrieval-augmented generation (RAG) is a possible implementation technique, not a synonym for memory retention.
+- RAG can retrieve existing knowledge or previously retained information and supply it to the model for generation.
+- Memory retention can also be implemented through explicit files, structured task state or checkpoints without semantic retrieval or a vector database.
+- A RAM/persistent-storage analogy may aid informal explanation, but it is not a technical equivalence or a claim about access speed.
+
+The working definitions are conceptual, not yet literature-backed operational definitions. Do not restrict memory retention to a particular session boundary or implementation technique at this stage. The actual intra-session, cross-session and cross-task coverage must be established from the experimental implementation. Chapter 2 should substantiate the definitions with literature and Chapter 4 should describe the actual mechanisms.
+
 ## Proposed direction
 
 | Element | Working position | Status |
@@ -68,7 +86,7 @@ A two-condition comparison can evaluate the combined treatment, but cannot isola
 
 ## Open questions
 
-1. How should context management and memory retention be defined and distinguished operationally?
+1. What are the operational definitions and actual implementation boundaries of context management and memory retention? The conceptual working definitions are agreed in Section 0.2.
 2. How should the treatment configuration isolate the two focal mechanisms, and which other mechanisms must be held constant?
 3. Are the two mechanisms evaluated jointly or independently? A two-condition comparison alone cannot identify their separate effects.
 4. How should the baseline and experimental environments be isolated while keeping other conditions comparable?
