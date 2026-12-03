@@ -1,6 +1,6 @@
 # Phase 0 — Research Foundation
 
-Status: In discussion
+Status: Phase 0 aligned; detailed methodology and chapter-level decisions remain open
 
 ## Purpose
 
@@ -10,7 +10,7 @@ Agree on the research boundary and core terminology before reviewing individual 
 
 Based on the researcher's account of the supervisor discussion on 2 December 2026:
 
-- Narrow the scope of agent harness engineering to context management and memory retention.
+- Limit the study to context management and memory retention in an agent harness. Agent harness engineering is a broader field, not the scope or label of this study.
 - Evaluate code quality using E2E test pass rate and defect density.
 - Remove delivery efficiency and token consumption from the primary research outcomes.
 - Prioritize central research arguments before secondary technical background.
@@ -31,7 +31,7 @@ Based on the researcher's account of the supervisor discussion on 2 December 202
 | Element | Working position |
 | --- | --- |
 | Research domain | Coding agent |
-| Engineering approach | Agent harness engineering |
+| Implementation environment | Agent harness |
 | Research focus | Context management and memory retention |
 | Evaluation focus | Code quality |
 | Measurements | E2E test pass rate and defect density |
@@ -125,7 +125,34 @@ The focal treatment is context management and memory retention, evaluated using 
 
 The participant sample, experimental duration, task complexity classification and generalizability limits remain subject to the methodology review. Findings from the actual study setting should not be generalized to all production frontend development without supporting evidence.
 
-## Proposed direction
+## 0.6 Terminology
+
+### Agreed terminology and writing constraints — 3 December 2026
+
+Use simple, consistent terminology. In particular, **agent harness engineering** refers to a broad engineering field and may be used when discussing that field in background or literature review. Do not use it to label, define, or characterize the scope, objectives, questions, treatment, contribution, or title of this study. Describe the actual research directly as context management and memory retention in an agent harness. An agent harness is the implementation environment, not the entire object of evaluation. Do not claim that the study evaluates or advances agent harness engineering as a whole.
+
+| Preferred term | Intended use |
+| --- | --- |
+| Coding agent | Agent under study and research domain |
+| Agent harness | Execution environment |
+| Agent harness engineering | Broader field only; use cautiously when necessary |
+| Native agent harness | Control condition |
+| Treatment agent harness | Experimental condition; working label pending final wording |
+| Context management | Focal mechanism |
+| Memory retention | Focal mechanism |
+| Production frontend development | Research scope |
+| Development workflow | Shared five-stage development process |
+| Code quality | Evaluation focus, limited to selected measures |
+| E2E test pass rate | Outcome measure |
+| Defect density | Outcome measure |
+| Changed LOC | Denominator basis for defect density |
+| Task complexity | Stratification/analysis dimension |
+| Control group / experimental group | Study conditions, subject to accurate description of participant assignment |
+| Quasi-experimental design | Provisional research design pending detailed justification |
+
+Avoid unnecessary compound terms (e.g. harness-based context management, LLM-powered coding agent), enterprise frontend development when referring to this study, software quality as a substitute for code quality, and positive modifiers such as enhanced or improved when not supported by evidence. Use more specific qualifiers when a technical distinction actually requires them.
+
+## Consolidated direction
 
 | Element | Working position | Status |
 | --- | --- | --- |
@@ -163,9 +190,9 @@ The participant sample, experimental duration, task complexity classification an
 2. How should the treatment configuration isolate the two focal mechanisms, and which other mechanisms must be held constant?
 3. How will the combined treatment be operationalized and its attribution justified? The two mechanisms are evaluated jointly, not independently.
 4. How should the baseline and experimental environments be isolated while keeping other conditions comparable?
-5. What title, problem statement, objectives and research questions best match the actual design?
+5. What title, problem statement, objectives and research questions best match the actual design? Resolve in Chapter 1.
 6. How should task complexity be classified and analyzed, and what is the final participant sample?
 7. How should both outcome measures be operationalized and analyzed?
 8. Does the supervisor intend Chapter 4 to cover experimental implementation and execution separately from methodology and results? Confirm programme requirements.
 
-No final decisions on these open questions are implied by this record. No manuscript changes or experimental findings are asserted here.
+Phase 0 discussion is aligned. Open implementation, measurement, and methodological questions are carried forward to the relevant chapter reviews; no final decisions on them are implied. No manuscript changes or experimental findings are asserted here.
