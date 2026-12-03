@@ -138,10 +138,26 @@ Distinguish two problem dimensions: the availability of relevant information and
 
 For each candidate, establish the relevant native mechanism, specific limitation, concrete frontend scenario, supporting literature or verified observation, and relationship to the actual treatment. Keep only substantiated problems relevant to the research scope. Different development stages may require different context; illustrate with a stage-specific example. Do not attribute every incorrect output to context management, infer native Claude Code limitations from general LLM studies alone, or claim that this treatment directly measures or resolves context utilization. The classification is agreed as a working direction; individual claims and their evidence are not yet confirmed.
 
+### 1.2.2 Memory Retention Limitations — agreed direction, 3 December 2026
+
+Focus on information continuity during development. Context management concerns the information made available during execution, while memory retention concerns preservation of information for subsequent use. Recovering retained information and loading it into the current context may involve both mechanisms. Distinguish actual information loss from failure to use information that remains available.
+
+| Candidate problem | Potential limitation to investigate |
+| --- | --- |
+| Information loss | Previously acquired relevant information is lost or not retained. |
+| Incomplete retention | Important details are omitted from retained information. |
+| Information persistence | Relevant information does not persist across sessions when required. |
+| Information recovery | Previously retained information is not recovered when needed. |
+| Information consistency | Retained information becomes inconsistent with current requirements or decisions. |
+
+Discuss three potentially overlapping scenarios within a task: long-running sessions (including context compaction where applicable), transitions between the five development stages, and continuation across sessions. Emphasize continuity across development stages, while establishing whether the actual treatment covers each scenario. Cross-task memory is not a primary discussion direction unless supported by the implementation; its final scope remains open.
+
+Follow the agreed four-paragraph structure: state the concrete problems, briefly explain relevant native Claude Code capabilities and evidenced limitations, illustrate the development scenarios, and establish the potential relevance to code quality using literature. Verify the actual version/configuration and distinguish general LLM evidence from Claude Code-specific evidence. These categories are an agreed working framework, not established defects or confirmed treatment capabilities.
+
 ### Planned figures and tables
 
 - 1.2.1: conceptual information acquisition and use diagram, distinguishing retrieval/selection/loading from utilization. Do not represent it as a verified Claude Code internal pipeline.
-- 1.2.2: candidate diagram or table of information retention and recovery issues across stages, subject to confirmation of specific problems.
+- 1.2.2: figure showing information continuity within/across sessions and development stages; table mapping substantiated memory retention limitations to potential code quality implications. Verify the scenarios and avoid duplicating Section 1.1.3.
 - 1.2.3: concise representative-study comparison table covering mechanisms, study setting and quality measures; reserve comprehensive literature synthesis for Chapter 2.
 
 ### Terminology decision — 3 December 2026
