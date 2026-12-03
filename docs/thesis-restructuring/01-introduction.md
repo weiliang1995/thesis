@@ -1,6 +1,6 @@
 # Phase 1 — Introduction
 
-Status: In discussion
+Status: Structure aligned; evidence, format and cross-chapter verification pending
 
 ## Purpose
 
@@ -8,11 +8,13 @@ Align the title and each section of Chapter 1 with the agreed [research foundati
 
 ## Confirmed decisions
 
+- Apply British English consistently, including -ise/-isation spellings, following the [thesis-wide language standard](README.md#thesis-wide-language-standard).
+
 - The study focuses on context management and memory retention in an agent harness, not agent harness engineering as a whole.
 - Use production frontend development as the research scope.
 - Code quality is evaluated using E2E test pass rate and defect density.
 - Use direct and consistent terminology. Agent harness engineering may be discussed as a broader field, but must not label the study.
-- Prioritize the main research argument over secondary background.
+- Prioritise the main research argument over secondary background.
 - Apply the [thesis-wide figure and table requirements](README.md#thesis-wide-figure-and-table-requirements). Identify and include useful figures and tables in each subsection, with supporting explanatory prose.
 
 ## Review sequence (proposed)
@@ -48,7 +50,7 @@ The exact section numbering will be reconciled with the existing manuscript befo
 | 1.1.2 | Agent Harness | Introduce the harness as the external execution environment of a coding agent and briefly present the six-layer architecture. |
 | 1.1.3 | Context Management and Memory Retention | Narrow the discussion from the overall harness to the two focal mechanisms, explain their roles and relevance to code quality, and lead into the problem statement. |
 
-Introduce the overall harness before discussing the two mechanisms so that readers understand where they fit. Keep the architecture overview concise; other layers are background, not additional research objectives. Do not present the six-layer architecture as a universal or standardized model without a source or an explicit qualification. Verify the original layer names, their relationships to the focal mechanisms, and the source of the framework before drafting. Detailed architecture and actual treatment implementation belong in the appropriate later chapters.
+Introduce the overall harness before discussing the two mechanisms so that readers understand where they fit. Keep the architecture overview concise; other layers are background, not additional research objectives. Do not present the six-layer architecture as a universal or standardised model without a source or an explicit qualification. Verify the original layer names, their relationships to the focal mechanisms, and the source of the framework before drafting. Detailed architecture and actual treatment implementation belong in the appropriate later chapters.
 
 The section order is agreed. Paragraph-level content, evidence and exact headings remain subject to discussion.
 
@@ -59,7 +61,7 @@ Agreed paragraph-level direction — 3 December 2026:
 | Paragraph | Main content | Boundary |
 | --- | --- | --- |
 | P1 | Briefly introduce coding agent adoption, supported by relevant usage or frequency data where available. Move directly to frontend development stages and what coding agents can do at each stage. | Distinguish coding agent adoption from general AI tool adoption. Do not present the five-stage development workflow as a universal or exhaustive frontend SDLC. |
-| P2 | Narrow from the general industry context to the team's actual use of coding agents in production frontend development, including the relevant development activities. | Keep the setting anonymized as appropriate. Use verified team facts only; do not invent adoption rates, benefits, or observed problems. Detailed participants and experimental procedures belong in later chapters. |
+| P2 | Narrow from the general industry context to the team's actual use of coding agents in production frontend development, including the relevant development activities. | Keep the setting anonymised as appropriate. Use verified team facts only; do not invent adoption rates, benefits, or observed problems. Detailed participants and experimental procedures belong in later chapters. |
 | P3 | Briefly explain the basic working mechanism of a coding agent: receiving instructions and context, reasoning about the task, using tools, observing results and continuing execution. | Keep the explanation at a conceptual level. Cite relevant sources; leave detailed agent mechanisms to Chapter 2. |
 | P4 | Briefly introduce the agent harness as the external environment supporting agent execution and transition to Section 1.1.2. | No detailed harness architecture or extended historical discussion here. |
 
@@ -85,7 +87,7 @@ Agreed paragraph-level direction — 3 December 2026:
 
 | Paragraph | Main content | Boundary |
 | --- | --- | --- |
-| P1 | Define context management; explain selection, organization, loading and updating of information such as requirements, codebase, API documentation and coding standards. Explain how information needs can vary by development stage. | Use a concise coding example; support substantive claims with literature. |
+| P1 | Define context management; explain selection, organisation, loading and updating of information such as requirements, codebase, API documentation and coding standards. Explain how information needs can vary by development stage. | Use a concise coding example; support substantive claims with literature. |
 | P2 | Define memory retention; explain preservation and recovery of information acquired during development, such as decisions, task progress and requirement clarifications, for subsequent use. | Leave detailed techniques such as RAG, vector databases, context compaction and persistence implementations to Chapter 2. |
 | P3 | Explain the relationship between the two mechanisms: retained information may become an input to context management, and relevant information is supplied to the coding agent during execution. | Include a conceptual information-flow figure; do not present it as the actual treatment architecture or evidence of an effect. |
 | P4 | Explain the potential relevance of the mechanisms to code quality, using concrete examples of incomplete context or unretained decisions and their possible consequences. Lead into the problem statement. | Support claims with evidence, avoid assuming causation or improvement, and leave formal problem justification and research gaps to later sections. |
@@ -110,11 +112,11 @@ All visual items are planned, not yet drawn or populated with verified data. Ret
 
 | Section | Working title | Purpose |
 | --- | --- | --- |
-| 1.2.1 | Context Management Limitations | Establish the specific engineering problems in acquiring, selecting, organizing and using context. |
+| 1.2.1 | Context Management Limitations | Establish the specific engineering problems in acquiring, selecting, organising and using context. |
 | 1.2.2 | Memory Retention Limitations | Establish the specific engineering problems in preserving and recovering information. |
 | 1.2.3 | Empirical Research Gap | Establish the need for empirical evaluation of the combined context management and memory retention treatment on code quality in production frontend development. |
 
-The researcher raised the question of where to discuss native Claude Code context retrieval. Agreed placement: briefly identify the relevant native mechanism and concrete limitation in 1.2.1, and follow the same principle for memory in 1.2.2. Reserve detailed native mechanisms, literature comparisons and technical explanations for Chapter 2; reserve actual study configuration and version-specific treatment implementation for the experiment chapter. Section 1.2.3 should synthesize evidence and establish the research gap rather than repeat the technical mechanisms. Verify actual Claude Code behavior and version/configuration before making claims. Do not equate the absence of evidence with evidence of a limitation, or claim native Claude Code has no context or memory capabilities.
+The researcher raised the question of where to discuss native Claude Code context retrieval. Agreed placement: briefly identify the relevant native mechanism and concrete limitation in 1.2.1, and follow the same principle for memory in 1.2.2. Reserve detailed native mechanisms, literature comparisons and technical explanations for Chapter 2; reserve actual study configuration and version-specific treatment implementation for the experiment chapter. Section 1.2.3 should synthesize evidence and establish the research gap rather than repeat the technical mechanisms. Verify actual Claude Code behaviour and version/configuration before making claims. Do not equate the absence of evidence with evidence of a limitation, or claim native Claude Code has no context or memory capabilities.
 
 ### Agreed paragraph-level direction — 3 December 2026
 
@@ -126,17 +128,17 @@ The researcher raised the question of where to discuss native Claude Code contex
 
 ### 1.2.1 Context Management Limitations — agreed direction, 3 December 2026
 
-Distinguish two problem dimensions: the availability of relevant information and the use of information already available. Discuss the latter as a problem evidenced in prior research or native agent behavior, not as a measured variable or the objective of this study.
+Distinguish two problem dimensions: the availability of relevant information and the use of information already available. Discuss the latter as a problem evidenced in prior research or native agent behaviour, not as a measured variable or the objective of this study.
 
 | Candidate problem | Potential limitation to investigate |
 | --- | --- |
 | Context retrieval | Relevant information is not retrieved. |
 | Context selection | Required information is omitted or irrelevant information is included. |
 | Context loading | Relevant information is not made available at the appropriate development stage. |
-| Context organization | Information is structured or positioned in ways that may hinder its use. |
-| Use of available context (context utilization in relevant literature) | The agent does not correctly apply information that is already available. |
+| Context organisation | Information is structured or positioned in ways that may hinder its use. |
+| Use of available context (context utilisation in relevant literature) | The agent does not correctly apply information that is already available. |
 
-For each candidate, establish the relevant native mechanism, specific limitation, concrete frontend scenario, supporting literature or verified observation, and relationship to the actual treatment. Keep only substantiated problems relevant to the research scope. Different development stages may require different context; illustrate with a stage-specific example. Do not attribute every incorrect output to context management, infer native Claude Code limitations from general LLM studies alone, or claim that this treatment directly measures or resolves context utilization. The classification is agreed as a working direction; individual claims and their evidence are not yet confirmed.
+For each candidate, establish the relevant native mechanism, specific limitation, concrete frontend scenario, supporting literature or verified observation, and relationship to the actual treatment. Keep only substantiated problems relevant to the research scope. Different development stages may require different context; illustrate with a stage-specific example. Do not attribute every incorrect output to context management, infer native Claude Code limitations from general LLM studies alone, or claim that this treatment directly measures or resolves context utilisation. The classification is agreed as a working direction; individual claims and their evidence are not yet confirmed.
 
 ### 1.2.2 Memory Retention Limitations — agreed direction, 3 December 2026
 
@@ -164,24 +166,24 @@ The narrative agreed in [Research Gap Investigation](research-gap-investigation.
 | --- | --- | --- |
 | P1 — Existing empirical findings | Acknowledge substantial prior research and present representative positive, null, negative or mixed findings. Establish why the benefits of context management and memory retention cannot be assumed. | R01/R03 and R04/R06/R07 are candidate contrasts. R08/R09/R10 show that combined or overlapping approaches already exist. Different interventions, baselines, tasks and outcomes prevent direct comparison of effect sizes or claims of strict contradiction. |
 | P2 — Practical applicability | Compare selected approaches against the actual engineering requirements: external intervention without modifying the underlying LLM, ongoing production frontend work, the common development workflow, and relevant code quality outcomes. Consider technical feasibility, study setting, sample and measurement. | R08/R09/R10/R11 for mechanisms and practical precedents; R12–R15 for frontend, web and real development settings; R13/R16–R20 for functional and defect-related measurements. Acknowledge precedents; do not dismiss other approaches or claim that our metrics are novel or universally superior. Use a selective table, not an exhaustive review. |
-| P3 — Domain-specific motivation and empirical need | Describe the actual production trading frontend: precise order parameters, product-specific rules, real-time state and risk-related information. Explain how frontend defects may affect user-facing behavior and, in some circumstances, have financial consequences. Connect these requirements to the need for context-specific empirical code quality evidence. | Examples such as incorrect order input, misleading margin or position displays and stale market information are illustrative, not verified incidents. Support domain claims with credible sources or verified anonymized system facts. Do not claim financial loss or trading safety is measured, or that no comparable study exists. |
+| P3 — Domain-specific motivation and empirical need | Describe the actual production trading frontend: precise order parameters, product-specific rules, real-time state and risk-related information. Explain how frontend defects may affect user-facing behaviour and, in some circumstances, have financial consequences. Connect these requirements to the need for context-specific empirical code quality evidence. | Examples such as incorrect order input, misleading margin or position displays and stale market information are illustrative, not verified incidents. Support domain claims with credible sources or verified anonymised system facts. Do not claim financial loss or trading safety is measured, or that no comparable study exists. |
 | P4 — Research direction | Introduce the empirical comparison of the native agent harness and the agent harness with the combined context management and memory retention treatment. Evaluate code quality using E2E test pass rate and defect density under the shared five-stage development workflow. Transition to research objectives. | No prediction of improvement or attribution of independent effects to either mechanism. Final interpretation must match the quasi-experimental design, comparable conditions and actual measures. |
 
 **Research gap to substantiate during drafting:** existing findings across different approaches, settings and evaluation conditions do not automatically establish the practical effects of the selected joint treatment in the present development environment. The study seeks context-specific empirical evidence, not a claim of absence of prior research. The targeted investigation is not a systematic review and does not establish research scarcity or universal disagreement.
 
 **Planned visuals:** include a selective table comparing representative studies with present application requirements (mechanisms, implementation constraints, setting/sample, measures, applicability). Use a concise conceptual figure linking production trading frontend characteristics to code quality concerns, the selected intervention and empirical evaluation, if it adds clarity. Accompany both with explanatory prose and cite verified sources. Reserve comprehensive literature synthesis for Chapter 2.
 
-**Handoff and verification:** The investigation and narrative alignment are complete for structural planning. Exact paper metadata, full-text methods, numerical findings, domain-risk evidence and manuscript wording remain pending. In particular, verify R18/R19 measurement definitions and distinguish E2E case pass rate from task resolution and defects per changed KLOC from differently normalized defect measures. R03/R06/R07/R11/R14 may also support 1.2.1/1.2.2 after verification; do not infer native Claude Code-specific limitations from general LLM evidence alone. The reference index is a candidate reading list, not a final bibliography. No change to the title, research variables, study scope or other confirmed decisions is required by this handoff.
+**Handoff and verification:** The investigation and narrative alignment are complete for structural planning. Exact paper metadata, full-text methods, numerical findings, domain-risk evidence and manuscript wording remain pending. In particular, verify R18/R19 measurement definitions and distinguish E2E case pass rate from task resolution and defects per changed KLOC from differently normalised defect measures. R03/R06/R07/R11/R14 may also support 1.2.1/1.2.2 after verification; do not infer native Claude Code-specific limitations from general LLM evidence alone. The reference index is a candidate reading list, not a final bibliography. No change to the title, research variables, study scope or other confirmed decisions is required by this handoff.
 
 ### Planned figures and tables
 
-- 1.2.1: conceptual information acquisition and use diagram, distinguishing retrieval/selection/loading from utilization. Do not represent it as a verified Claude Code internal pipeline.
+- 1.2.1: conceptual information acquisition and use diagram, distinguishing retrieval/selection/loading from utilisation. Do not represent it as a verified Claude Code internal pipeline.
 - 1.2.2: figure showing information continuity within/across sessions and development stages; table mapping substantiated memory retention limitations to potential code quality implications. Verify the scenarios and avoid duplicating Section 1.1.3.
 - 1.2.3: selective representative-study versus application-requirements table covering mechanisms, feasibility, study setting/sample and quality measures; conceptual research-motivation figure if useful. Reserve comprehensive literature synthesis for Chapter 2.
 
 ### Terminology decision — 3 December 2026
 
-Retain context management as the focal research term and keep the title and independent variable unchanged. The researcher clarified that the intervention constructs the external execution environment in which the coding agent operates, rather than modifying the underlying LLM. Context management concerns how information is selected, organized and made available; context utilization concerns how the agent uses the available information. Context utilization may be influenced by external context design without modifying model internals, and terminology overlaps in the literature. Avoid framing the present study, title, objectives, questions, treatment or measurements in terms of context utilization, because this could suggest that the study measures utilization. The term is not banned: use it accurately when citing prior studies and explaining evidence of limitations in how native coding agents use available context. Distinguish missing or poorly managed information from failure to use information already available. In interpreting results, discuss utilization only when necessary as a literature-supported possible explanation, not as a demonstrated mechanism or measured outcome. Code quality outcomes alone cannot establish improved utilization or attribute a failure to it without direct evidence of information availability and use. Verify specific treatment operations against the actual implementation.
+Retain context management as the focal research term and keep the title and independent variable unchanged. The researcher clarified that the intervention constructs the external execution environment in which the coding agent operates, rather than modifying the underlying LLM. Context management concerns how information is selected, organised and made available; context utilisation concerns how the agent uses the available information. Context utilisation may be influenced by external context design without modifying model internals, and terminology overlaps in the literature. Avoid framing the present study, title, objectives, questions, treatment or measurements in terms of context utilisation, because this could suggest that the study measures utilisation. The term is not banned: use it accurately when citing prior studies and explaining evidence of limitations in how native coding agents use available context. Distinguish missing or poorly managed information from failure to use information already available. In interpreting results, discuss utilisation only when necessary as a literature-supported possible explanation, not as a demonstrated mechanism or measured outcome. Code quality outcomes alone cannot establish improved utilisation or attribute a failure to it without direct evidence of information availability and use. Verify specific treatment operations against the actual implementation.
 
 Candidate readings for Chapter 2 (not yet a full literature review):
 - Anthropic, Effective context engineering for AI agents (https://www.anthropic.com/research/effective-context-engineering-for-ai-agents).
@@ -189,7 +191,7 @@ Candidate readings for Chapter 2 (not yet a full literature review):
 - Wang et al., Towards an Understanding of Context Utilization in Code Intelligence (https://arxiv.org/abs/2504.08734).
 - Liu et al., Context as a Tool: Context Management for Long-Horizon SWE-Agents (https://arxiv.org/abs/2512.22087).
 
-Specific problem claims, actual native behavior and supporting evidence still require review.
+Specific problem claims, actual native behaviour and supporting evidence still require review.
 
 ## 1.3 Research Objectives — comparison-oriented wording agreed (working decision)
 
@@ -213,7 +215,7 @@ Agreed working wording — 3 December 2026:
 - RQ1: How does the E2E test pass rate compare between the native and treatment agent harnesses in production frontend development?
 - RQ2: How does defect density compare between the native and treatment agent harnesses in production frontend development?
 
-Maintain a one-to-one correspondence between objectives and questions. Use direct, natural wording; "compare" is neutral and does not presuppose a difference or establish causation. Do not add separate questions about implementation, context utilization, individual mechanism effects or task complexity. Task complexity remains a stratified analysis dimension.
+Maintain a one-to-one correspondence between objectives and questions. Use direct, natural wording; "compare" is neutral and does not presuppose a difference or establish causation. Do not add separate questions about implementation, context utilisation, individual mechanism effects or task complexity. Task complexity remains a stratified analysis dimension.
 
 | Objective | Research question | Outcome measure | Analysis dimension |
 | --- | --- | --- | --- |
@@ -237,7 +239,7 @@ Section numbering will be reconciled with the existing manuscript. Apply the sup
 | Does the study modify model architecture, training or fine-tuning? | No |
 | Does the study compare the native and treatment agent harnesses, with the combined context management and memory retention intervention? | Yes |
 | Can the study establish effects of either mechanism independently, evaluate the entire harness, or compare unrelated harness implementations? | No |
-| Does the study directly measure context utilization? | No |
+| Does the study directly measure context utilisation? | No |
 | Does the study concern frontend development for the actual production trading system, selected developers and tasks? | Yes |
 | Can results directly establish applicability to other products, teams, technology stacks, non-trading frontend systems, backend, mobile or full-stack development? | No |
 | Does the study cover the five agreed development stages? | Yes |
@@ -252,9 +254,9 @@ Actual participant sample, study period, technology stack, task eligibility, mod
 
 | Paragraph | Focus | Required boundary |
 | --- | --- | --- |
-| P1 | Development environment | Define the production trading frontend, actual technology stack, participating team/developers, study period and eligible development tasks. Do not generalize directly to other products, teams or domains. |
+| P1 | Development environment | Define the production trading frontend, actual technology stack, participating team/developers, study period and eligible development tasks. Do not generalise directly to other products, teams or domains. |
 | P2 | Coding agent | Limit the study to Claude Code CLI and the model configuration used; exclude other coding agents and models, and changes to model internals. |
-| P3 | Agent harness | Define the native and treatment conditions and the joint context management and memory retention intervention; exclude independent component effects, entire-harness evaluation, other harness comparisons and direct context utilization measurement. |
+| P3 | Agent harness | Define the native and treatment conditions and the joint context management and memory retention intervention; exclude independent component effects, entire-harness evaluation, other harness comparisons and direct context utilisation measurement. |
 | P4 | Development workflow | Limit the study to requirement understanding, technical document writing, implementation, testing and code review. Do not imply coverage of the full SDLC or comparison of workflows. |
 | P5 | Code quality measurement | Limit evaluation to E2E test pass rate and defect density (per changed KLOC). Exclude other unmeasured quality attributes, delivery efficiency, token consumption and financial outcomes. |
 
@@ -270,26 +272,50 @@ Keep this section focused on four primary limitations, one paragraph each.
 | --- | --- | --- |
 | P1 | Experimental control | The active production development environment limits the extent to which experimental conditions and external factors can be controlled. Explain actual constraints without claiming that no controls are possible. |
 | P2 | Task comparability | Development tasks may differ in complexity, business logic, code dependencies and requirement clarity. Classification by complexity improves comparability but does not establish equivalence. |
-| P3 | Agent non-determinism | Coding agent behavior and outputs may vary even with similar model configuration, instructions and context. Avoid unsupported claims about the extent or direction of this variation. |
+| P3 | Agent non-determinism | Coding agent behaviour and outputs may vary even with similar model configuration, instructions and context. Avoid unsupported claims about the extent or direction of this variation. |
 | P4 | Developer variability | Developers may differ in technical experience, domain knowledge, codebase familiarity, agent familiarity, development practices and human intervention. These differences may influence code quality and the comparison between conditions. |
 
-The researcher explicitly chose not to include treatment attribution, measurement coverage or generalizability as additional limitations or a closing summary in this section. Their boundaries are already established in Research Scope; retain their implications for validity and interpretation in the relevant methodology and discussion sections. This omission from Chapter 1 is not a claim that the underlying limitations are absent.
+The researcher explicitly chose not to include treatment attribution, measurement coverage or generalisability as additional limitations or a closing summary in this section. Their boundaries are already established in Research Scope; retain their implications for validity and interpretation in the relevant methodology and discussion sections. This omission from Chapter 1 is not a claim that the underlying limitations are absent.
 
 Use concise academic prose; no additional figure or table is needed because the four limitations are readily explained in text. Reserve detailed threats, mitigation strategies and remaining risks for Chapter 3. Verify actual study procedures before stating which controls or mitigation measures were applied.
 
 ## Research Significance and Research Contribution — proposed omission as standalone sections
 
-The researcher prefers not to include standalone Research Significance or Research Contribution sections in Chapter 1. Their essential functions are already addressed in Section 1.2.3 (domain-specific motivation, practical applicability, empirical need and intended empirical contribution) and Section 1.3 (research objectives). Avoid duplicating these arguments. Summarize the actual contributions in the conclusion based on the study results, rather than claiming an achieved contribution in the introduction.
+The researcher prefers not to include standalone Research Significance or Research Contribution sections in Chapter 1. Their essential functions are already addressed in Section 1.2.3 (domain-specific motivation, practical applicability, empirical need and intended empirical contribution) and Section 1.3 (research objectives). Avoid duplicating these arguments. Summarise the actual contributions in the conclusion based on the study results, rather than claiming an achieved contribution in the introduction.
 
 This is a structural preference, subject to checking the applicable programme/thesis format and the existing manuscript structure. If a dedicated section is mandatory, retain only the minimum necessary content and avoid duplication. No change to the research foundation, title or manuscript is implied.
 
+## Thesis Organisation — agreed omission as a standalone section
+
+The researcher decided not to include a standalone Thesis Organisation section. The conventional chapter structure and table of contents provide sufficient orientation. Verify whether the applicable MSE coursework dissertation format mandates this or either of the previously omitted sections; if required, add only the necessary concise material.
+
+## Agreed Chapter 1 structure
+
+| Section | Title |
+| --- | --- |
+| 1.1 | Research Background |
+| 1.1.1 | Coding Agents in Production Frontend Development |
+| 1.1.2 | Agent Harness |
+| 1.1.3 | Context Management and Memory Retention |
+| 1.2 | Problem Statement |
+| 1.2.1 | Context Management Limitations |
+| 1.2.2 | Memory Retention Limitations |
+| 1.2.3 | Empirical Research Gap |
+| 1.3 | Research Objectives |
+| 1.4 | Research Questions |
+| 1.5 | Research Scope and Limitations |
+| 1.5.1 | Research Scope |
+| 1.5.2 | Research Limitations |
+
+The structural plan is aligned, with numbering subject to format verification. Proceed to Chapter 2 planning; revisit Chapter 1 during cross-chapter review. Do not rewrite the manuscript yet.
+
 ## Section-level requirements
 
-Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Sections 1.3 and 1.4 are aligned with comparison-oriented objectives and questions as a working decision. The cause-and-effect wording question remains open. Research Scope and Research Limitations are aligned. Standalone significance and contribution sections are proposed for omission, subject to format requirements. Thesis organization and cross-section alignment remain to be reviewed.
+Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Sections 1.3 and 1.4 are aligned with comparison-oriented objectives and questions as a working decision. The cause-and-effect wording question remains open. Research Scope and Research Limitations are aligned. Standalone significance, contribution and thesis organisation sections are omitted by agreement, subject to programme format requirements. Cross-section alignment, final causal wording and evidence verification remain open.
 
 ## Changes required
 
-Pending section-by-section review.
+Implement the agreed structure during the later manuscript rewriting phase; apply British English consistently.
 
 ## Evidence required
 
@@ -297,4 +323,6 @@ Pending section-by-section review.
 
 ## Open questions
 
-- How should the current introduction structure be revised?
+- Verify applicable MSE dissertation format requirements and section numbering.
+- Resolve the cause-and-effect wording question after reviewing the actual research design.
+- Verify source claims, trading-domain evidence and experimental details before drafting.
