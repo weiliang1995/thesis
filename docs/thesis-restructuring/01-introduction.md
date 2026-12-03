@@ -191,6 +191,21 @@ Candidate readings for Chapter 2 (not yet a full literature review):
 
 Specific problem claims, actual native behavior and supporting evidence still require review.
 
+## 1.3 Research Objectives — structure agreed; wording pending
+
+Adopt option A: two empirical objectives, one for E2E test pass rate and one for defect density. Implementation of the treatment is an experimental means, not a separate research objective. Task complexity remains a stratified analysis dimension rather than an additional objective.
+
+The researcher raised a methodological wording question about "evaluate the effect". Effect-oriented wording does not presuppose a positive result and is not inherently incompatible with quasi-experimental design; however, causal attribution depends on the actual assignment procedure, comparability, confounding and analysis. Do not claim that the design establishes causality merely because it is called quasi-experimental. Candidate methodology reference: [Quasi-Experimental Designs for Causal Inference](https://pmc.ncbi.nlm.nih.gov/articles/PMC6086368/).
+
+Proposed conservative working wording (not yet approved):
+
+- RO1: To compare the E2E test pass rate between the native and treatment agent harnesses in production frontend development.
+- RO2: To compare the defect density between the native and treatment agent harnesses in production frontend development.
+
+Define the treatment agent harness as the environment with the combined context management and memory retention intervention. Neither objective estimates independent mechanism effects. The alternative effect-oriented wording remains under discussion. Revisit the final RO/RQ wording and the confirmed title's use of "Effects" after checking the actual design in Chapter 3; do not change the title at this stage.
+
+Planned alignment table: objective, research question, treatment comparison, outcome measure and analysis dimension. Finalize jointly with Section 1.4 to avoid duplication.
+
 ## Section-level requirements
 
 Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Remaining introduction sections are pending discussion.
