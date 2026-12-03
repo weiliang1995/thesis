@@ -15,11 +15,35 @@ Based on the researcher's account of the supervisor discussion on 2 December 202
 - Remove delivery efficiency and token consumption from the primary research outcomes.
 - Prioritize central research arguments before secondary technical background.
 
+## 0.1 Research Positioning
+
+### Confirmed decision — 3 December 2026
+
+- Adopt option B: context management and memory retention are the focal research mechanisms; the agent harness is the engineering means of implementing them.
+- Do not frame the research as an evaluation of the entire harness.
+- Use direct, consistent terminology and avoid unnecessary modifiers and compound labels. Prefer "coding agent" when referring to the agent itself, "agent harness", "context management", "memory retention", and "code quality". Distinguish the agent from the software development activity when necessary.
+- Experimental conditions must support the intended attribution. The actual treatment configuration and control of other mechanisms remain to be established.
+
+### Working formulation (wording not yet confirmed)
+
+> This study investigates the effects of context management and memory retention in an agent harness on code quality.
+
+| Element | Working position |
+| --- | --- |
+| Research domain | Coding agent |
+| Engineering approach | Agent harness engineering |
+| Research focus | Context management and memory retention |
+| Evaluation focus | Code quality |
+| Measurements | E2E test pass rate and defect density |
+
+A two-condition comparison can evaluate the combined treatment, but cannot isolate the independent effects of its two mechanisms. Final claims must match the actual design.
+
 ## Proposed direction
 
 | Element | Working position | Status |
 | --- | --- | --- |
-| Research domain | Agent harness engineering | Working terminology |
+| Research domain | Coding agent | Working terminology |
+| Engineering approach | Agent harness engineering | Confirmed role |
 | Research focus | Context management and memory retention | Confirmed scope |
 | Outcome measures | E2E test pass rate and defect density | Confirmed measures; operational definitions pending |
 | Research design | Quasi-experimental | Retained provisionally |
@@ -45,7 +69,7 @@ Based on the researcher's account of the supervisor discussion on 2 December 202
 ## Open questions
 
 1. How should context management and memory retention be defined and distinguished operationally?
-2. Is the treatment a complete harness or a configuration that adds only the two focal mechanisms? Which other mechanisms must be held constant?
+2. How should the treatment configuration isolate the two focal mechanisms, and which other mechanisms must be held constant?
 3. Are the two mechanisms evaluated jointly or independently? A two-condition comparison alone cannot identify their separate effects.
 4. How should the baseline and experimental environments be isolated while keeping other conditions comparable?
 5. What title, problem statement, objectives and research questions best match the actual design?
