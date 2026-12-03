@@ -277,9 +277,15 @@ The researcher explicitly chose not to include treatment attribution, measuremen
 
 Use concise academic prose; no additional figure or table is needed because the four limitations are readily explained in text. Reserve detailed threats, mitigation strategies and remaining risks for Chapter 3. Verify actual study procedures before stating which controls or mitigation measures were applied.
 
+## Research Significance and Research Contribution — proposed omission as standalone sections
+
+The researcher prefers not to include standalone Research Significance or Research Contribution sections in Chapter 1. Their essential functions are already addressed in Section 1.2.3 (domain-specific motivation, practical applicability, empirical need and intended empirical contribution) and Section 1.3 (research objectives). Avoid duplicating these arguments. Summarize the actual contributions in the conclusion based on the study results, rather than claiming an achieved contribution in the introduction.
+
+This is a structural preference, subject to checking the applicable programme/thesis format and the existing manuscript structure. If a dedicated section is mandatory, retain only the minimum necessary content and avoid duplication. No change to the research foundation, title or manuscript is implied.
+
 ## Section-level requirements
 
-Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Sections 1.3 and 1.4 are aligned with comparison-oriented objectives and questions as a working decision. The cause-and-effect wording question remains open. Research Scope and Research Limitations are aligned. Subsequent introduction sections and cross-section alignment remain to be reviewed.
+Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Sections 1.3 and 1.4 are aligned with comparison-oriented objectives and questions as a working decision. The cause-and-effect wording question remains open. Research Scope and Research Limitations are aligned. Standalone significance and contribution sections are proposed for omission, subject to format requirements. Thesis organization and cross-section alignment remain to be reviewed.
 
 ## Changes required
 
