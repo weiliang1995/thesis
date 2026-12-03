@@ -224,9 +224,47 @@ Both rows compare the native agent harness with the treatment agent harness impl
 
 Retain the current title and research foundation. The causal wording question remains open in [01 — Cause and Effect](../questions/01-cause-and-effect.md); reconcile the title, objectives and questions after reviewing the actual design and clarifying the assessor feedback.
 
+## Research Scope — agreed direction, 3 December 2026
+
+Section numbering will be reconciled with the existing manuscript. Apply the supervisor's boundary-setting approach: ask whether the actual study design and evidence can directly support conclusions for each object, setting or outcome. If uncertain, treat the extension as outside the scope until supported. The Yes/No exercise is an internal planning and review technique, not the manuscript presentation format. Outside scope does not mean that findings cannot inform future studies; it means direct applicability has not been established.
+
+### Internal boundary checklist (not a manuscript table)
+
+| Boundary question | Decision |
+| --- | --- |
+| Is the study limited to Claude Code CLI and the underlying LLM configuration actually used? | Yes |
+| Can results directly establish effects or differences for Codex, Gemini CLI, other coding agents or other LLMs? | No |
+| Does the study modify model architecture, training or fine-tuning? | No |
+| Does the study compare the native and treatment agent harnesses, with the combined context management and memory retention intervention? | Yes |
+| Can the study establish effects of either mechanism independently, evaluate the entire harness, or compare unrelated harness implementations? | No |
+| Does the study directly measure context utilization? | No |
+| Does the study concern frontend development for the actual production trading system, selected developers and tasks? | Yes |
+| Can results directly establish applicability to other products, teams, technology stacks, non-trading frontend systems, backend, mobile or full-stack development? | No |
+| Does the study cover the five agreed development stages? | Yes |
+| Does the study cover the entire SDLC, compare different workflows, or estimate independent effects of development stages? | No |
+| Does the study evaluate selected aspects of code quality through E2E test pass rate and defect density? | Yes |
+| Does it measure delivery efficiency, token consumption, all code quality attributes, financial loss or trading safety? | No |
+| Is task complexity a stratified analysis dimension rather than a separate intervention? | Yes |
+
+Actual participant sample, study period, technology stack, task eligibility, model configuration and treatment operations must be confirmed during the methodology and experiment reviews. Do not introduce unverified factual restrictions (such as excluding greenfield tasks) before inspecting the actual study.
+
+### Agreed manuscript content plan
+
+| Paragraph | Focus | Required boundary |
+| --- | --- | --- |
+| P1 | Development environment | Define the production trading frontend, actual technology stack, participating team/developers, study period and eligible development tasks. Do not generalize directly to other products, teams or domains. |
+| P2 | Coding agent | Limit the study to Claude Code CLI and the model configuration used; exclude other coding agents and models, and changes to model internals. |
+| P3 | Agent harness | Define the native and treatment conditions and the joint context management and memory retention intervention; exclude independent component effects, entire-harness evaluation, other harness comparisons and direct context utilization measurement. |
+| P4 | Development workflow | Limit the study to requirement understanding, technical document writing, implementation, testing and code review. Do not imply coverage of the full SDLC or comparison of workflows. |
+| P5 | Code quality measurement | Limit evaluation to E2E test pass rate and defect density (per changed KLOC). Exclude other unmeasured quality attributes, delivery efficiency, token consumption and financial outcomes. |
+
+Write the confirmed scope as clear academic prose, not a Yes/No questionnaire. State exclusions in concise categories rather than listing every alternative product or technique. The researcher explicitly decided that a scope diagram is unnecessary: the prose can communicate these boundaries clearly without redundant visuals. The internal checklist and paragraph planning table are planning aids, not mandatory manuscript tables. This is consistent with the thesis-wide requirement to use figures and tables where they materially improve understanding.
+
+Research Limitations remain to be discussed separately. Distinguish deliberate scope boundaries from constraints on interpretation and generalizability, and reserve detailed threats to validity and mitigation for Chapter 3.
+
 ## Section-level requirements
 
-Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Sections 1.3 and 1.4 are aligned with comparison-oriented objectives and questions as a working decision. The cause-and-effect wording question remains open. Subsequent introduction sections remain to be reviewed.
+Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Sections 1.3 and 1.4 are aligned with comparison-oriented objectives and questions as a working decision. The cause-and-effect wording question remains open. The Research Scope boundaries and prose plan are aligned; Research Limitations and subsequent introduction sections remain to be reviewed.
 
 ## Changes required
 
