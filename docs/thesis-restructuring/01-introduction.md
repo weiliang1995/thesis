@@ -260,11 +260,26 @@ Actual participant sample, study period, technology stack, task eligibility, mod
 
 Write the confirmed scope as clear academic prose, not a Yes/No questionnaire. State exclusions in concise categories rather than listing every alternative product or technique. The researcher explicitly decided that a scope diagram is unnecessary: the prose can communicate these boundaries clearly without redundant visuals. The internal checklist and paragraph planning table are planning aids, not mandatory manuscript tables. This is consistent with the thesis-wide requirement to use figures and tables where they materially improve understanding.
 
-Research Limitations remain to be discussed separately. Distinguish deliberate scope boundaries from constraints on interpretation and generalizability, and reserve detailed threats to validity and mitigation for Chapter 3.
+Distinguish deliberate scope boundaries from constraints on interpretation; reserve detailed threats to validity and mitigation for Chapter 3.
+
+## Research Limitations — agreed direction, 3 December 2026
+
+Keep this section focused on four primary limitations, one paragraph each.
+
+| Paragraph | Limitation | Content direction |
+| --- | --- | --- |
+| P1 | Experimental control | The active production development environment limits the extent to which experimental conditions and external factors can be controlled. Explain actual constraints without claiming that no controls are possible. |
+| P2 | Task comparability | Development tasks may differ in complexity, business logic, code dependencies and requirement clarity. Classification by complexity improves comparability but does not establish equivalence. |
+| P3 | Agent non-determinism | Coding agent behavior and outputs may vary even with similar model configuration, instructions and context. Avoid unsupported claims about the extent or direction of this variation. |
+| P4 | Developer variability | Developers may differ in technical experience, domain knowledge, codebase familiarity, agent familiarity, development practices and human intervention. These differences may influence code quality and the comparison between conditions. |
+
+The researcher explicitly chose not to include treatment attribution, measurement coverage or generalizability as additional limitations or a closing summary in this section. Their boundaries are already established in Research Scope; retain their implications for validity and interpretation in the relevant methodology and discussion sections. This omission from Chapter 1 is not a claim that the underlying limitations are absent.
+
+Use concise academic prose; no additional figure or table is needed because the four limitations are readily explained in text. Reserve detailed threats, mitigation strategies and remaining risks for Chapter 3. Verify actual study procedures before stating which controls or mitigation measures were applied.
 
 ## Section-level requirements
 
-Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Sections 1.3 and 1.4 are aligned with comparison-oriented objectives and questions as a working decision. The cause-and-effect wording question remains open. The Research Scope boundaries and prose plan are aligned; Research Limitations and subsequent introduction sections remain to be reviewed.
+Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Sections 1.3 and 1.4 are aligned with comparison-oriented objectives and questions as a working decision. The cause-and-effect wording question remains open. Research Scope and Research Limitations are aligned. Subsequent introduction sections and cross-section alignment remain to be reviewed.
 
 ## Changes required
 
