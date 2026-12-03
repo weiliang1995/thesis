@@ -195,9 +195,18 @@ Candidate evidence already available in the repository: research gap reference i
 
 Proposed visuals: a table linking evidenced context/memory problems to observed code consequences with citations and evidence limitations; a comparison table of prior studies' measured constructs, metrics, tools/protocols, settings and limitations; and a concise table of the selected measures, what they capture, why they fit this project and what they do not establish. Consider an evidence-qualified conceptual figure only if it improves understanding over the tables. Retain explanatory prose. Final visual requirements will be confirmed during drafting, following the thesis-wide figure and table requirements.
 
-## Remaining chapter structure — provisional
+## Agreed overall chapter structure — 3 December 2026
 
-Review each section sequentially. The overall direction of Section 2.2 is agreed: link context-related consequences to code quality evaluation. The remaining structure, including the placement of dedicated context management and memory retention evidence and literature synthesis, is not yet agreed. Delivery efficiency and token consumption are no longer primary research outcomes.
+The researcher accepted the four-section division of responsibilities. Sections 2.1 and 2.2 retain their agreed plans; Sections 2.3 and 2.4 are agreed at section level only, with detailed subsection structure and content still to be reviewed.
+
+| Section | Title | Distinct responsibility |
+| --- | --- | --- |
+| 2.1 | Agent Harness Engineering | Explain the harness, its working mechanism, the rationale for engineering it and observed information retrieval, adherence, enforcement and utilisation phenomena. |
+| 2.2 | Code Quality in Coding Agent-assisted Development | Examine context-related consequences, their importance in the study setting, existing evaluation methods and the rationale and boundaries of the selected measures. |
+| 2.3 | Existing Approaches to Context Management and Memory Retention | Review concrete approaches, empirical evidence, limitations and applicability to the actual production frontend development setting. Cover both focal mechanisms and approaches that combine them. Do not repeat the mechanism-level background in 2.1.3 or the measurement rationale in 2.2. |
+| 2.4 | Literature Synthesis | Integrate findings, reconcile the empirical research gap and explain the rationale for the study's comparison and selected outcomes, leading into Chapter 3 without claiming effectiveness in advance. |
+
+Delivery efficiency and token consumption are not primary research outcomes. Discuss other reported outcomes only when needed to interpret prior evidence. Neither the new chapter structure nor the literature review changes the agreed joint-treatment scope or introduces additional research objectives.
 
 ## Evidence required
 
@@ -208,4 +217,4 @@ Use existing Chapter 2 sources and the [candidate reference index](research-gap-
 - Section 2.1.3 is retained with the retrieval-focused narrative; verify the evidence and final visual selection.
 - Section 2.2 overall direction is accepted; verify detailed evidence, visual selection and the placement of remaining memory retention evidence during subsequent review.
 - Verify the evidence and final visual requirements for 2.1.2 during drafting.
-- Confirm the remaining subsections and their content boundaries sequentially.
+- Confirm the subsection structure, evidence and visual plan for 2.3, then the synthesis plan for 2.4.
