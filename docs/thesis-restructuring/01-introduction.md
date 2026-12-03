@@ -130,9 +130,9 @@ The researcher raised the question of where to discuss native Claude Code contex
 - 1.2.2: candidate diagram or table of information retention and recovery issues across stages, subject to confirmation of specific problems.
 - 1.2.3: concise representative-study comparison table covering mechanisms, study setting and quality measures; reserve comprehensive literature synthesis for Chapter 2.
 
-### Terminology question under review
+### Terminology decision — 3 December 2026
 
-The researcher asked whether context utilization would better describe the study than context management. Keep the current title and variable labels unchanged until the distinction is confirmed. A proposed operational distinction is that context management concerns how information is selected, organized and made available; context utilization concerns how the agent uses the available information. Terminology overlaps in the literature. Code quality outcomes alone cannot establish improved context utilization or attribute a failure to it without direct evidence of information availability and use.
+Retain context management as the focal research term and keep the title and independent variable unchanged. The researcher clarified that the intervention constructs the external execution environment in which the coding agent operates, rather than modifying the underlying LLM. Context management concerns how information is selected, organized and made available; context utilization concerns how the agent uses the available information. Context utilization may be influenced by external context design without modifying model internals, and terminology overlaps in the literature. Discuss utilization as a potential explanatory mechanism, not a separate treatment or directly measured outcome. Code quality outcomes alone cannot establish improved utilization or attribute a failure to it without direct evidence of information availability and use. Verify specific treatment operations against the actual implementation.
 
 Candidate readings for Chapter 2 (not yet a full literature review):
 - Anthropic, Effective context engineering for AI agents (https://www.anthropic.com/research/effective-context-engineering-for-ai-agents).
@@ -144,7 +144,7 @@ Specific problem claims, actual native behavior and supporting evidence still re
 
 ## Section-level requirements
 
-Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned; specific problem claims, terminology and evidence remain under discussion. Remaining introduction sections are pending discussion.
+Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned; specific problem claims and evidence remain under discussion. Remaining introduction sections are pending discussion.
 
 ## Changes required
 
