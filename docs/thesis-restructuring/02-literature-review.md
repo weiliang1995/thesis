@@ -38,11 +38,59 @@ Keep this subsection concise and literature-led. The six-layer framework is the 
 
 | Placement | Type | Content and purpose |
 | --- | --- | --- |
-| P1 | Figure | **Relationship between an LLM, an agent harness and a coding agent.** Show the LLM and external harness as components of the agent (conceptually, Agent = LLM + Harness), distinguishing model inference from the surrounding execution environment. Treat this as a simplified architectural illustration, not a universal formal definition. Cite or adapt an appropriate verified source. |
+| P1 | Figure | **Conceptual relationship between a coding agent, its harness and the LLM.** Static environment diagram: show the harness as an enclosing execution environment around the LLM, with representative functional components. Do not use arrows, workflow lines or a middleware-style pipeline. |
 | P2–P3 | Table | **Representative agent harness engineering practices.** Compare source, engineering focus, mechanisms, reported evidence and limitations. Populate with verified original-source evidence. |
 | P4–P5 | Figure | **Six-layer agent harness architecture.** Display all six named layers and highlight the primary relationships of context management to Information Boundary and memory retention to Memory and State. Avoid implying an exclusive one-to-one mapping or a sequential execution pipeline. Identify the framework's provenance and retain concise explanatory prose. |
 
-Both figures are required and serve different purposes: the first explains the system boundary; the second explains the harness's internal functional responsibilities. Use a consistent conceptual representation with Chapter 1 and avoid duplicating lengthy explanations. Figure numbering, source attribution and final drawings are pending the writing phase.
+Both figures remain required: the conceptual environment diagram establishes the system boundary and the six-layer architecture diagram explains internal functional responsibilities. An additional sequence diagram is required for the runtime explanation, as agreed below. Use a consistent conceptual representation with Chapter 1 and avoid duplicating lengthy explanations. Figure numbering, source attribution and final drawings are pending the writing phase.
+
+#### Confirmed visual design decision — static environment versus runtime interaction (3 December 2026)
+
+The researcher explicitly rejected depicting the agent harness as a single middleware node between the user and LLM. Separate the static architecture from the dynamic interaction sequence. The two diagrams must have distinct explanatory roles and be consistent with each other; retain the previously agreed six-layer architecture figure as well.
+
+**Figure A — Conceptual relationship between the coding agent, agent harness and LLM (2.1.1).**
+
+- Use an enclosing environment representation rather than a linear pipeline or side-by-side independent modules. The coding agent comprises the LLM and its harness; depict the LLM centrally, surrounded by the harness's representative capabilities, with a clear system boundary.
+- Include context/instructions, memory/state, tools or tool interfaces, execution control and validation as representative capabilities. Keep detailed functional decomposition for the separate six-layer architecture figure.
+- Do not draw interaction arrows or workflow lines in this figure. Its sole purpose is to explain composition and logical boundaries. The enclosing representation does not imply physical co-location or local model deployment.
+- Distinguish the LLM from harness code, storage and execution capabilities. Only relevant instructions, selected context, tool specifications and retrieved information may enter the model input; the actual execution logic, tools, permission checks and persistence services are not themselves inserted into the prompt.
+- Ground the conceptual representation in the broad model-plus-harness framing discussed in Vivek Trivedy's [The Anatomy of an Agent Harness](https://www.langchain.com/blog/the-anatomy-of-an-agent-harness). Verify the source and attribution before finalising the figure. Do not represent the illustration as the exact internal architecture of Claude Code.
+
+**Figure B — Representative execution sequence of a coding agent within an agent harness (provisionally 2.1.3).**
+
+- Use a UML-style sequence diagram, not a static architecture diagram or a fixed linear flowchart. Time progresses downwards, with a loop fragment for repeated model/tool interaction and an alternative or exit fragment for task completion.
+- Participants: User, Agent Harness (runtime/orchestration), LLM, and Tools/Development Environment. Memory Store may be represented by a separate lifeline if this improves clarity, otherwise show persistence and retrieval as harness operations.
+- The harness lifeline represents runtime coordination within the environment depicted in Figure A, not an independent middleware architectural layer. Its system boundaries must be compatible with Figure A.
+- Use the illustrative coding task "Fix the login issue". Begin with the user's task and the construction of an initial model request using applicable instructions, available tool definitions, relevant context and prior state where applicable.
+- Illustrate repeated interactions: the model requests an action; the harness handles the request and executes an appropriate tool; the tool returns observations; the harness updates or reconstructs the model input and relevant state; the model receives a new request. Include representative actions such as searching the codebase, reading authentication-related source files, inspecting error logs, identifying affected code paths, modifying code and running regression tests.
+- Indicate where context management selects, organises and supplies information to successive calls, and where memory retention preserves and retrieves relevant task findings, decisions or validation state when applicable. Do not imply that all retained information is loaded on every call or that all observations are persisted.
+- End with a final response after completion, or show further iteration if necessary. The example is illustrative: neither the order of investigation actions nor the iteration count is prescribed, and the model may request no tool, one tool or multiple tools per response.
+- Use [Unrolling the Codex agent loop](https://openai.com/index/unrolling-the-codex-agent-loop/) as a candidate source for the model/tool feedback cycle and verify it before drafting. Use the example to explain generic execution, not to assert Claude Code-specific internals. Acknowledge implementation-dependent details.
+- Proposed caption: "Illustrative execution sequence of a coding agent within an agent harness. The exact sequence and number of iterations may vary by implementation and task."
+
+Illustrative interaction specification for the later drawing phase (not a verified trace or a required algorithm):
+
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant H as Harness runtime
+    participant M as LLM
+    participant T as Tools / Development Environment
+    U->>H: Fix the login issue
+    H->>H: Assemble initial context and available tool definitions
+    H->>M: Model request
+    loop While further action is required
+        M-->>H: Tool request (e.g. search, read, edit, test)
+        H->>T: Execute permitted action
+        T-->>H: Observations and results
+        H->>H: Select relevant context and retain state where applicable
+        H->>M: Updated model request
+    end
+    M-->>H: Final response
+    H-->>U: Return result
+```
+
+Treat all figure titles and numbers as provisional. The sequence diagram is provisionally assigned to 2.1.3 to distinguish the system definition in 2.1.1 from the execution-model explanation; confirm its exact placement during the subsection review. Do not omit the six-layer architecture figure or the representative practices comparison table. The figure plan is agreed; production drawings and manuscript changes are deferred until the writing phase.
 
 ## Remaining chapter structure — provisional
 
