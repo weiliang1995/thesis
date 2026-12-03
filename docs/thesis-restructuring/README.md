@@ -17,8 +17,8 @@ Following the supervisor discussion on 2 December 2026, narrow the research scop
 
 | Phase | Topic | Record | Status |
 | --- | --- | --- | --- |
-| 0 | Research Foundation | [00-research-foundation.md](00-research-foundation.md) | In discussion |
-| 1 | Introduction | 01-introduction.md | Pending |
+| 0 | Research Foundation | [00-research-foundation.md](00-research-foundation.md) | Aligned |
+| 1 | Introduction | [01-introduction.md](01-introduction.md) | In discussion |
 | 2 | Literature Review | 02-literature-review.md | Pending |
 | 3 | Research Methodology | 03-research-methodology.md | Pending |
 | 4 | Experiment | 04-experiment.md | Pending |
