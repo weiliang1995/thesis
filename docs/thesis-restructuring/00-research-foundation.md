@@ -13,7 +13,7 @@ Based on the researcher's account of the supervisor discussion on 2 December 202
 - Limit the study to context management and memory retention in an agent harness. Agent harness engineering is a broader field, not the scope or label of this study.
 - Evaluate code quality using E2E test pass rate and defect density.
 - Remove delivery efficiency and token consumption from the primary research outcomes.
-- Prioritize central research arguments before secondary technical background.
+- Prioritise central research arguments before secondary technical background.
 - Use figures and tables extensively across all chapters wherever they clarify substantive content, as required by the supervisor. Plan them at subsection level, retain explanatory prose, and follow the [thesis-wide visual requirements](README.md#thesis-wide-figure-and-table-requirements).
 
 ## 0.1 Research Positioning
@@ -46,7 +46,7 @@ A two-condition comparison can evaluate the combined treatment, but cannot isola
 - **Context management:** Managing the information available to a coding agent during task execution.
 - **Memory retention:** Preserving information for subsequent use by a coding agent.
 
-Context management concerns the availability of information for current execution (selection, organization, loading and updating). Memory retention concerns the continuity of information over time (recording, preservation, persistence and recovery). Retained information can serve as an input to context management; the mechanisms can overlap when information is recovered and loaded into the current context.
+Context management concerns the availability of information for current execution (selection, organisation, loading and updating). Memory retention concerns the continuity of information over time (recording, preservation, persistence and recovery). Retained information can serve as an input to context management; the mechanisms can overlap when information is recovered and loaded into the current context.
 
 ### Relationship to RAG
 
@@ -57,9 +57,9 @@ Context management concerns the availability of information for current executio
 
 The working definitions are conceptual, not yet literature-backed operational definitions. Do not restrict memory retention to a particular session boundary or implementation technique at this stage. The actual intra-session, cross-session and cross-task coverage must be established from the experimental implementation. Chapter 2 should substantiate the definitions with literature and Chapter 4 should describe the actual mechanisms.
 
-### Context management versus context utilization — 3 December 2026
+### Context management versus context utilisation — 3 December 2026
 
-Retain context management as the research term. The treatment operates at the external agent harness level, managing the information available during execution and its retention for subsequent use, without modifying the underlying LLM. Context utilization concerns how the agent uses the supplied information; external context design may influence utilization without changing model internals. Do not frame the present study, its objectives, research questions, treatment, outcome measures or contribution in terms of context utilization; this could imply that utilization is directly measured. The term is not prohibited: retain it when accurately discussing prior literature or evidence of how native coding agents use available context. In discussion of results, refer to utilization only when necessary, as a literature-supported possible explanation rather than a measured outcome or established mechanism. Do not infer improved utilization from E2E test pass rate or defect density alone. Confirm specific treatment operations against the actual implementation.
+Retain context management as the research term. The treatment operates at the external agent harness level, managing the information available during execution and its retention for subsequent use, without modifying the underlying LLM. Context utilisation concerns how the agent uses the supplied information; external context design may influence utilisation without changing model internals. Do not frame the present study, its objectives, research questions, treatment, outcome measures or contribution in terms of context utilisation; this could imply that utilisation is directly measured. The term is not prohibited: retain it when accurately discussing prior literature or evidence of how native coding agents use available context. In discussion of results, refer to utilisation only when necessary, as a literature-supported possible explanation rather than a measured outcome or established mechanism. Do not infer improved utilisation from E2E test pass rate or defect density alone. Confirm specific treatment operations against the actual implementation.
 
 ## 0.3 Baseline and Experimental Environment
 
@@ -128,13 +128,15 @@ Use **production frontend development** to describe the research scope. Avoid "e
 
 The focal treatment is context management and memory retention, evaluated using E2E test pass rate and defect density. Delivery efficiency, token consumption, independent effects of other harness mechanisms, comparisons across models or coding agents, and unmeasured code quality attributes are outside the primary research scope. The two treatment components are not evaluated independently. Other mechanisms may be described when needed to explain the implementation or validity of the comparison.
 
-The participant sample, experimental duration, task complexity classification and generalizability limits remain subject to the methodology review. Findings from the actual study setting should not be generalized to all production frontend development without supporting evidence.
+The participant sample, experimental duration, task complexity classification and generalisability limits remain subject to the methodology review. Findings from the actual study setting should not be generalised to all production frontend development without supporting evidence.
 
 ## 0.6 Terminology
 
 ### Agreed terminology and writing constraints — 3 December 2026
 
-Use simple, consistent terminology. In particular, **agent harness engineering** refers to a broad engineering field and may be used when discussing that field in background or literature review. Do not use it to label, define, or characterize the scope, objectives, questions, treatment, contribution, or title of this study. Describe the actual research directly as context management and memory retention in an agent harness. An agent harness is the implementation environment, not the entire object of evaluation. Do not claim that the study evaluates or advances agent harness engineering as a whole.
+Use British English throughout the thesis, following the [thesis-wide language standard](README.md#thesis-wide-language-standard). Prefer -ise/-isation spelling and preserve original spelling in quoted material, source titles, names and code.
+
+Use simple, consistent terminology. In particular, **agent harness engineering** refers to a broad engineering field and may be used when discussing that field in background or literature review. Do not use it to label, define, or characterise the scope, objectives, questions, treatment, contribution, or title of this study. Describe the actual research directly as context management and memory retention in an agent harness. An agent harness is the implementation environment, not the entire object of evaluation. Do not claim that the study evaluates or advances agent harness engineering as a whole.
 
 | Preferred term | Intended use |
 | --- | --- |
@@ -144,7 +146,7 @@ Use simple, consistent terminology. In particular, **agent harness engineering**
 | Native agent harness | Control condition |
 | Treatment agent harness | Experimental condition; working label pending final wording |
 | Context management | Focal mechanism; preferred term when describing the present study |
-| Context utilization | Use when discussing relevant literature or native agent behavior; not a label for the present study, treatment or measured outcome |
+| Context utilisation | Use when discussing relevant literature or native agent behaviour; not a label for the present study, treatment or measured outcome |
 | Memory retention | Focal mechanism |
 | Production frontend development | Research scope |
 | Development workflow | Shared five-stage development process |
@@ -195,11 +197,11 @@ Avoid unnecessary compound terms (e.g. harness-based context management, LLM-pow
 
 1. What are the operational definitions and actual implementation boundaries of context management and memory retention? The conceptual working definitions are agreed in Section 0.2.
 2. How should the treatment configuration isolate the two focal mechanisms, and which other mechanisms must be held constant?
-3. How will the combined treatment be operationalized and its attribution justified? The two mechanisms are evaluated jointly, not independently.
+3. How will the combined treatment be operationalised and its attribution justified? The two mechanisms are evaluated jointly, not independently.
 4. How should the baseline and experimental environments be isolated while keeping other conditions comparable?
 5. What title, problem statement, objectives and research questions best match the actual design? Resolve in Chapter 1.
-6. How should task complexity be classified and analyzed, and what is the final participant sample?
-7. How should both outcome measures be operationalized and analyzed?
+6. How should task complexity be classified and analysed, and what is the final participant sample?
+7. How should both outcome measures be operationalised and analysed?
 8. Does the supervisor intend Chapter 4 to cover experimental implementation and execution separately from methodology and results? Confirm programme requirements.
 
 Phase 0 discussion is aligned. Open implementation, measurement, and methodological questions are carried forward to the relevant chapter reviews; no final decisions on them are implied. No manuscript changes or experimental findings are asserted here.
