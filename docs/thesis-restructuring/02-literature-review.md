@@ -170,9 +170,9 @@ Guidance, enforcement and utilisation are analytical perspectives, not a univers
 
 The researcher confirmed the retrieval-focused narrative and working title, with a further explicit boundary: Section 2.1.3 focuses on observed phenomena and mechanisms (retrieval, adherence, enforcement and utilisation). Do not develop the downstream code quality consequences in this subsection; reserve those for Section 2.2. Retain empirical outcomes only as necessary to interpret mechanism-level studies, and cross-refer rather than duplicate evidence. The proposed visuals remain in the plan, subject to source verification and final selection. No manuscript changes.
 
-## 2.2 Code Quality in Coding Agent-assisted Development — researcher's proposed direction, 3 December 2026
+## 2.2 Code Quality in Coding Agent-assisted Development — overall direction agreed, 3 December 2026
 
-The researcher proposed a consequence-to-measurement narrative rather than the earlier provisional separation into a standalone context management section and a later code quality evaluation section. The working direction is to establish the potential consequences of context-related problems (including loss of retained information), explain the importance of code quality in the production trading frontend setting, review existing evaluation methods, justify the two selected measures, and delimit what the measured outcomes establish. Exact subsection titles, paragraph plans, figure/table selection and the placement of any remaining dedicated memory retention literature are to be discussed. Do not infer that the agreed two-mechanism research scope has changed.
+The researcher proposed a consequence-to-measurement narrative rather than the earlier provisional separation into a standalone context management section and a later code quality evaluation section. The working direction is to establish the potential consequences of context-related problems (including loss of retained information), explain the importance of code quality in the production trading frontend setting, review existing evaluation methods, justify the two selected measures, and delimit what the measured outcomes establish. The researcher accepted the overall direction and elected to defer detailed paragraph-level and source-by-source review. The following subsection structure serves as the working outline; final titles, detailed evidence, figure/table selection and the placement of any remaining dedicated memory retention literature are to be checked later. Do not infer that the agreed two-mechanism research scope has changed.
 
 | Proposed block | Content direction |
 | --- | --- |
@@ -182,15 +182,22 @@ The researcher proposed a consequence-to-measurement narrative rather than the e
 | Rationale for the chosen measures | Retain only E2E test pass rate and defect density (per changed KLOC) as the research outcomes. Explain their complementary evidence about checked functional behaviour and recorded defects relative to change size. Justify practical fit, availability of existing testing and defect-tracking processes, and proportionate evaluation effort in this setting, subject to verification of actual procedures. Do not equate low implementation cost with measurement validity or claim the measures are universally superior. Reserve operational definitions, eligible tests, defect attribution, observation window and statistical procedures for Chapter 3. |
 | Interpretation boundaries | The two outcomes capture selected aspects of the delivered code/change; passing tests establish only checked behaviour, and recorded defect density depends on detection, attribution and exposure. Better measured outcomes do not imply overall software quality, security, maintainability, performance, usability, reliability or financial safety. Do not claim that all requirements have been met, that improvements stem specifically from context utilisation, or that delivered code is exclusively AI-generated when developers also contribute. |
 
-Potential structure: 2.2.1 Context-related Risks to Code Quality; 2.2.2 Importance of Code Quality in Production Trading Frontend Development; 2.2.3 Code Quality Evaluation in Coding Agent Research; 2.2.4 Rationale and Boundaries of the Selected Measures. These headings are proposals, not yet confirmed.
+Working structure (overall direction accepted; details deferred):
+
+- 2.2.1 Context-related Risks to Code Quality
+- 2.2.2 Importance of Code Quality in Production Trading Frontend Development
+- 2.2.3 Code Quality Evaluation in Coding Agent Research
+- 2.2.4 Rationale and Boundaries of the Selected Measures
+
+Do not expand the outline further at this stage. Confirm detailed claims, source coverage, final wording and visual requirements during drafting.
 
 Candidate evidence already available in the repository: research gap reference index R12–R13 and R16–R20; existing Chapter 2 material on API hallucination and context continuity; the previous measurement rationale citing Duan et al. (2026) and Egashira et al. (2026). Recheck primary-source details and actual measurement definitions before drafting. Additional direct evidence on context-related code defects, domain-specific quality consequences, evaluation methods and their limitations is needed. Do not present benchmarks or generic LLM studies as direct evidence from the study setting.
 
-Proposed visuals: a table linking evidenced context/memory problems to observed code consequences with citations and evidence limitations; a comparison table of prior studies' measured constructs, metrics, tools/protocols, settings and limitations; and a concise table of the selected measures, what they capture, why they fit this project and what they do not establish. Consider an evidence-qualified conceptual figure only if it improves understanding over the tables. Retain explanatory prose. Final visual requirements will be confirmed during subsection review.
+Proposed visuals: a table linking evidenced context/memory problems to observed code consequences with citations and evidence limitations; a comparison table of prior studies' measured constructs, metrics, tools/protocols, settings and limitations; and a concise table of the selected measures, what they capture, why they fit this project and what they do not establish. Consider an evidence-qualified conceptual figure only if it improves understanding over the tables. Retain explanatory prose. Final visual requirements will be confirmed during drafting, following the thesis-wide figure and table requirements.
 
 ## Remaining chapter structure — provisional
 
-Review each section sequentially. The proposed Section 2.2 now links context-related consequences to code quality evaluation. The remaining structure, including the placement of dedicated context management and memory retention evidence and literature synthesis, is not yet agreed. Delivery efficiency and token consumption are no longer primary research outcomes.
+Review each section sequentially. The overall direction of Section 2.2 is agreed: link context-related consequences to code quality evaluation. The remaining structure, including the placement of dedicated context management and memory retention evidence and literature synthesis, is not yet agreed. Delivery efficiency and token consumption are no longer primary research outcomes.
 
 ## Evidence required
 
@@ -199,6 +206,6 @@ Use existing Chapter 2 sources and the [candidate reference index](research-gap-
 ## Open questions
 
 - Section 2.1.3 is retained with the retrieval-focused narrative; verify the evidence and final visual selection.
-- Confirm the subsection structure and content boundaries of 2.2, including the placement of memory retention evidence.
+- Section 2.2 overall direction is accepted; verify detailed evidence, visual selection and the placement of remaining memory retention evidence during subsequent review.
 - Verify the evidence and final visual requirements for 2.1.2 during drafting.
 - Confirm the remaining subsections and their content boundaries sequentially.
