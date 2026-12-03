@@ -66,9 +66,21 @@ For P1, the frontend development stages can be explained through requirement und
 
 Evidence to obtain before drafting: relevant and dated adoption statistics with clearly defined populations and measures; sources supporting coding agent capabilities across development stages and the basic agent execution mechanism; verified descriptions of the team's use of coding agents. No numerical claims or literature references are confirmed by this planning record.
 
+### 1.1.2 Agent Harness
+
+Agreed paragraph-level direction — 3 December 2026:
+
+| Paragraph | Main content | Boundary |
+| --- | --- | --- |
+| P1 | Define the agent harness as the external execution environment supporting a coding agent; briefly explain its relationship to the agent and LLM. | No extended evolution from prompt engineering to context engineering or agent harness engineering. |
+| P2 | Present the six-layer architecture in a figure and explain each layer's role in one or two sentences. | Confirm layer names, source and status of the framework before drafting; do not imply that it is an established universal architecture. Leave implementation details and comparisons to later chapters. |
+| P3 | Identify context management and memory retention as the two mechanisms studied and transition to Section 1.1.3. | Do not imply that the research evaluates the entire harness or assume that the two mechanisms improve code quality. |
+
+Keep this subsection concise. The figure should locate the focal mechanisms within the overall harness; its accompanying text must explain the layers and their relationship to the research scope. The final figure and references are pending verification.
+
 ## Section-level requirements
 
-Pending detailed discussion of Sections 1.1.2–1.1.3 and the remaining sections.
+Pending detailed discussion of Section 1.1.3 and the remaining sections.
 
 ## Changes required
 
