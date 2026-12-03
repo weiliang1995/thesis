@@ -104,9 +104,23 @@ Agreed paragraph-level direction — 3 December 2026:
 
 All visual items are planned, not yet drawn or populated with verified data. Retain explanatory prose and avoid unnecessary duplication between figures and tables. Formal numbering, captions and sources will be assigned during drafting.
 
+## 1.2 Problem Statement
+
+### Agreed section structure — 3 December 2026
+
+| Section | Working title | Purpose |
+| --- | --- | --- |
+| 1.2.1 | Context Management Limitations | Establish the specific engineering problems in acquiring, selecting, organizing and using context. |
+| 1.2.2 | Memory Retention Limitations | Establish the specific engineering problems in preserving and recovering information. |
+| 1.2.3 | Empirical Research Gap | Establish the need for empirical evaluation of the combined context management and memory retention treatment on code quality in production frontend development. |
+
+The researcher raised the question of where to discuss native Claude Code context retrieval. Proposed placement (pending confirmation): briefly identify the relevant native mechanism and concrete limitation in 1.2.1, and follow the same principle for memory in 1.2.2. Reserve detailed native mechanisms, literature comparisons and technical explanations for Chapter 2; reserve actual study configuration and version-specific treatment implementation for the experiment chapter. Section 1.2.3 should synthesize evidence and establish the research gap rather than repeat the technical mechanisms. Verify actual Claude Code behavior and version/configuration before making claims. Do not equate the absence of evidence with evidence of a limitation, or claim native Claude Code has no context or memory capabilities.
+
+Planned visuals and detailed paragraph-level requirements for Section 1.2 remain to be discussed and confirmed.
+
 ## Section-level requirements
 
-Section 1.1 paragraph-level direction is aligned. Remaining introduction sections are pending discussion.
+Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection structure is aligned; detailed content and placement of native mechanisms are under discussion. Remaining introduction sections are pending discussion.
 
 ## Changes required
 
