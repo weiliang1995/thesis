@@ -59,7 +59,7 @@ The working definitions are conceptual, not yet literature-backed operational de
 
 ### Context management versus context utilization — 3 December 2026
 
-Retain context management as the research term. The treatment operates at the external agent harness level, managing the information available during execution and its retention for subsequent use, without modifying the underlying LLM. Context utilization concerns how the agent uses the supplied information; external context design may influence utilization without changing model internals. Treat utilization as a possible explanatory mechanism rather than an independent intervention or measured outcome. Do not infer improved utilization from E2E test pass rate or defect density alone. Confirm specific treatment operations against the actual implementation.
+Retain context management as the research term. The treatment operates at the external agent harness level, managing the information available during execution and its retention for subsequent use, without modifying the underlying LLM. Context utilization concerns how the agent uses the supplied information; external context design may influence utilization without changing model internals. Do not frame the present study, its objectives, research questions, treatment, outcome measures or contribution in terms of context utilization; this could imply that utilization is directly measured. The term is not prohibited: retain it when accurately discussing prior literature or evidence of how native coding agents use available context. In discussion of results, refer to utilization only when necessary, as a literature-supported possible explanation rather than a measured outcome or established mechanism. Do not infer improved utilization from E2E test pass rate or defect density alone. Confirm specific treatment operations against the actual implementation.
 
 ## 0.3 Baseline and Experimental Environment
 
@@ -143,7 +143,8 @@ Use simple, consistent terminology. In particular, **agent harness engineering**
 | Agent harness engineering | Broader field only; use cautiously when necessary |
 | Native agent harness | Control condition |
 | Treatment agent harness | Experimental condition; working label pending final wording |
-| Context management | Focal mechanism |
+| Context management | Focal mechanism; preferred term when describing the present study |
+| Context utilization | Use when discussing relevant literature or native agent behavior; not a label for the present study, treatment or measured outcome |
 | Memory retention | Focal mechanism |
 | Production frontend development | Research scope |
 | Development workflow | Shared five-stage development process |
