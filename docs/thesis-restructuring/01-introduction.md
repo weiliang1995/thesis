@@ -206,9 +206,27 @@ Define the treatment agent harness as the environment with the combined context 
 
 Planned alignment table: objective, research question, treatment comparison, outcome measure and analysis dimension. Finalize jointly with Section 1.4 to avoid duplication.
 
+## 1.4 Research Questions — comparison-oriented wording agreed (working decision)
+
+Agreed working wording — 3 December 2026:
+
+- RQ1: How does the E2E test pass rate compare between the native and treatment agent harnesses in production frontend development?
+- RQ2: How does defect density compare between the native and treatment agent harnesses in production frontend development?
+
+Maintain a one-to-one correspondence between objectives and questions. Use direct, natural wording; "compare" is neutral and does not presuppose a difference or establish causation. Do not add separate questions about implementation, context utilization, individual mechanism effects or task complexity. Task complexity remains a stratified analysis dimension.
+
+| Objective | Research question | Outcome measure | Analysis dimension |
+| --- | --- | --- | --- |
+| RO1 | RQ1 | E2E test pass rate | Task complexity |
+| RO2 | RQ2 | Defect density (defects per KLOC of changed code) | Task complexity |
+
+Both rows compare the native agent harness with the treatment agent harness implementing the combined context management and memory retention intervention. The table is an alignment aid; include a concise manuscript alignment table where appropriate, with explanatory prose, without duplicating the complete RO/RQ text unnecessarily. Operational definitions and analytical procedures remain subject to Chapter 3 review.
+
+Retain the current title and research foundation. The causal wording question remains open in [01 — Cause and Effect](../questions/01-cause-and-effect.md); reconcile the title, objectives and questions after reviewing the actual design and clarifying the assessor feedback.
+
 ## Section-level requirements
 
-Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Section 1.3 comparison-oriented objectives are agreed as a working decision; corresponding research questions and subsequent introduction sections remain to be reviewed.
+Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Sections 1.3 and 1.4 are aligned with comparison-oriented objectives and questions as a working decision. The cause-and-effect wording question remains open. Subsequent introduction sections remain to be reviewed.
 
 ## Changes required
 
