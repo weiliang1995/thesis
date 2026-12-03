@@ -154,28 +154,30 @@ Discuss three potentially overlapping scenarios within a task: long-running sess
 
 Follow the agreed four-paragraph structure: state the concrete problems, briefly explain relevant native Claude Code capabilities and evidenced limitations, illustrate the development scenarios, and establish the potential relevance to code quality using literature. Verify the actual version/configuration and distinguish general LLM evidence from Claude Code-specific evidence. These categories are an agreed working framework, not established defects or confirmed treatment capabilities.
 
-### 1.2.3 Empirical Research Gap — structure aligned; evidence pending, 3 December 2026
+### 1.2.3 Empirical Research Gap — investigation reconciled; source verification pending
 
-The primary intended contribution is empirical evidence about the combined context management and memory retention treatment in production frontend development; the technical artifact supports that evaluation. Technical novelty is secondary and must not be claimed without evidence.
+The narrative agreed in [Research Gap Investigation](research-gap-investigation.md) is incorporated here. Use the [reference index](research-gap-references.md) for candidate sources (R01–R20). Retain the four-paragraph structure and the confirmed research foundation.
 
-Assess the literature along three dimensions: (1) mechanisms investigated, including whether the two focal mechanisms are evaluated jointly; (2) study setting, including benchmarks, isolated programming tasks and production development; and (3) evaluation measures, including the applicability of code quality measures. These dimensions are search directions, not established gaps.
+**Central argument:** problem-driven, not technology-driven. The primary contribution is additional empirical evidence about code quality in production frontend development. Context management and memory retention are selected, practically implementable means to investigate this problem; the agent harness is their execution environment. Do not claim novelty of combining the mechanisms, superiority over competing approaches, or an evaluation of agent harness engineering as a whole.
 
-| Paragraph | Agreed direction |
-| --- | --- |
-| P1 | Introduce representative studies and their actual contributions and findings. |
-| P2 | Compare mechanisms, study settings, research designs and outcome measures using a concise evidence-backed table. |
-| P3 | State only the specific research gap supported by the reviewed literature, acknowledging relevant counterexamples and the limits of the search. |
-| P4 | Explain how the present empirical comparison addresses the supported gap and transition to research objectives. |
+| Paragraph | Confirmed content direction | Candidate evidence and boundaries |
+| --- | --- | --- |
+| P1 — Existing empirical findings | Acknowledge substantial prior research and present representative positive, null, negative or mixed findings. Establish why the benefits of context management and memory retention cannot be assumed. | R01/R03 and R04/R06/R07 are candidate contrasts. R08/R09/R10 show that combined or overlapping approaches already exist. Different interventions, baselines, tasks and outcomes prevent direct comparison of effect sizes or claims of strict contradiction. |
+| P2 — Practical applicability | Compare selected approaches against the actual engineering requirements: external intervention without modifying the underlying LLM, ongoing production frontend work, the common development workflow, and relevant code quality outcomes. Consider technical feasibility, study setting, sample and measurement. | R08/R09/R10/R11 for mechanisms and practical precedents; R12–R15 for frontend, web and real development settings; R13/R16–R20 for functional and defect-related measurements. Acknowledge precedents; do not dismiss other approaches or claim that our metrics are novel or universally superior. Use a selective table, not an exhaustive review. |
+| P3 — Domain-specific motivation and empirical need | Describe the actual production trading frontend: precise order parameters, product-specific rules, real-time state and risk-related information. Explain how frontend defects may affect user-facing behavior and, in some circumstances, have financial consequences. Connect these requirements to the need for context-specific empirical code quality evidence. | Examples such as incorrect order input, misleading margin or position displays and stale market information are illustrative, not verified incidents. Support domain claims with credible sources or verified anonymized system facts. Do not claim financial loss or trading safety is measured, or that no comparable study exists. |
+| P4 — Research direction | Introduce the empirical comparison of the native agent harness and the agent harness with the combined context management and memory retention treatment. Evaluate code quality using E2E test pass rate and defect density under the shared five-stage development workflow. Transition to research objectives. | No prediction of improvement or attribution of independent effects to either mechanism. Final interpretation must match the quasi-experimental design, comparable conditions and actual measures. |
 
-Planned figure/table: representative-study comparison table and, if useful, a concise problem–gap–research direction figure. Avoid duplicating the more comprehensive Chapter 2 literature synthesis.
+**Research gap to substantiate during drafting:** existing findings across different approaches, settings and evaluation conditions do not automatically establish the practical effects of the selected joint treatment in the present development environment. The study seeks context-specific empirical evidence, not a claim of absence of prior research. The targeted investigation is not a systematic review and does not establish research scarcity or universal disagreement.
 
-Status: structural direction agreed; substantive gap pending dedicated literature investigation. Do not assert that no comparable research exists. Conduct the investigation separately from the chapter restructuring discussion; store verified sources, comparison matrix, candidate gap wording, counterevidence and remaining uncertainties in a separate research note on the same branch, then reconcile this section and Chapter 2. Continue structural review provisionally without treating the gap as established. Revisit the title, objectives, questions or methodology if the evidence requires a change.
+**Planned visuals:** include a selective table comparing representative studies with present application requirements (mechanisms, implementation constraints, setting/sample, measures, applicability). Use a concise conceptual figure linking production trading frontend characteristics to code quality concerns, the selected intervention and empirical evaluation, if it adds clarity. Accompany both with explanatory prose and cite verified sources. Reserve comprehensive literature synthesis for Chapter 2.
+
+**Handoff and verification:** The investigation and narrative alignment are complete for structural planning. Exact paper metadata, full-text methods, numerical findings, domain-risk evidence and manuscript wording remain pending. In particular, verify R18/R19 measurement definitions and distinguish E2E case pass rate from task resolution and defects per changed KLOC from differently normalized defect measures. R03/R06/R07/R11/R14 may also support 1.2.1/1.2.2 after verification; do not infer native Claude Code-specific limitations from general LLM evidence alone. The reference index is a candidate reading list, not a final bibliography. No change to the title, research variables, study scope or other confirmed decisions is required by this handoff.
 
 ### Planned figures and tables
 
 - 1.2.1: conceptual information acquisition and use diagram, distinguishing retrieval/selection/loading from utilization. Do not represent it as a verified Claude Code internal pipeline.
 - 1.2.2: figure showing information continuity within/across sessions and development stages; table mapping substantiated memory retention limitations to potential code quality implications. Verify the scenarios and avoid duplicating Section 1.1.3.
-- 1.2.3: concise representative-study comparison table covering mechanisms, study setting and quality measures; reserve comprehensive literature synthesis for Chapter 2.
+- 1.2.3: selective representative-study versus application-requirements table covering mechanisms, feasibility, study setting/sample and quality measures; conceptual research-motivation figure if useful. Reserve comprehensive literature synthesis for Chapter 2.
 
 ### Terminology decision — 3 December 2026
 
@@ -191,7 +193,7 @@ Specific problem claims, actual native behavior and supporting evidence still re
 
 ## Section-level requirements
 
-Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned; specific problem claims and research gap evidence remain pending verification. The empirical gap will be investigated separately. Remaining introduction sections are pending discussion.
+Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Remaining introduction sections are pending discussion.
 
 ## Changes required
 
