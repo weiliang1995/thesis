@@ -51,9 +51,24 @@ Introduce the overall harness before discussing the two mechanisms so that reade
 
 The section order is agreed. Paragraph-level content, evidence and exact headings remain subject to discussion.
 
+### 1.1.1 Coding Agents in Production Frontend Development
+
+Agreed paragraph-level direction — 3 December 2026:
+
+| Paragraph | Main content | Boundary |
+| --- | --- | --- |
+| P1 | Briefly introduce coding agent adoption, supported by relevant usage or frequency data where available. Move directly to frontend development stages and what coding agents can do at each stage. | Distinguish coding agent adoption from general AI tool adoption. Do not present the five-stage development workflow as a universal or exhaustive frontend SDLC. |
+| P2 | Narrow from the general industry context to the team's actual use of coding agents in production frontend development, including the relevant development activities. | Keep the setting anonymized as appropriate. Use verified team facts only; do not invent adoption rates, benefits, or observed problems. Detailed participants and experimental procedures belong in later chapters. |
+| P3 | Briefly explain the basic working mechanism of a coding agent: receiving instructions and context, reasoning about the task, using tools, observing results and continuing execution. | Keep the explanation at a conceptual level. Cite relevant sources; leave detailed agent mechanisms to Chapter 2. |
+| P4 | Briefly introduce the agent harness as the external environment supporting agent execution and transition to Section 1.1.2. | No detailed harness architecture or extended historical discussion here. |
+
+For P1, the frontend development stages can be explained through requirement understanding, technical document writing, implementation, testing and code review, consistent with the agreed study workflow, while acknowledging that other development processes may differ. A concise table or figure is optional if it helps explain the agent's role in each stage.
+
+Evidence to obtain before drafting: relevant and dated adoption statistics with clearly defined populations and measures; sources supporting coding agent capabilities across development stages and the basic agent execution mechanism; verified descriptions of the team's use of coding agents. No numerical claims or literature references are confirmed by this planning record.
+
 ## Section-level requirements
 
-Pending detailed discussion of Sections 1.1.1–1.1.3 and the remaining sections.
+Pending detailed discussion of Sections 1.1.2–1.1.3 and the remaining sections.
 
 ## Changes required
 
