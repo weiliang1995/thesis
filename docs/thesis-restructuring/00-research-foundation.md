@@ -46,7 +46,7 @@ A two-condition comparison can evaluate the combined treatment, but cannot isola
 - **Context management:** Managing the information available to a coding agent during task execution.
 - **Memory retention:** Preserving information for subsequent use by a coding agent.
 
-Context management concerns the availability of information for current execution (selection, organisation, loading and updating). Memory retention concerns the continuity of information over time (recording, preservation, persistence and recovery). Retained information can serve as an input to context management; the mechanisms can overlap when information is recovered and loaded into the current context.
+Context management concerns the availability of information for current execution (selection, organisation, loading and updating). Memory retention concerns the continuity of information over time (recording, preservation, persistence and recovery). Retained information can serve as an input to context management; the mechanisms can overlap when information is recovered and loaded into the current context. Both concern information and are not mutually exclusive categories of information. The functional and temporal distinction is consistent with the information lifecycle in [Section 2.1.3](02-literature-review.md). The researcher does not seek to isolate the two mechanisms from one another as independent treatments. Their precise functional boundaries and the control of unrelated harness mechanisms remain open for discussion.
 
 ### Relationship to RAG
 
@@ -55,7 +55,7 @@ Context management concerns the availability of information for current executio
 - Memory retention can also be implemented through explicit files, structured task state or checkpoints without semantic retrieval or a vector database.
 - A RAM/persistent-storage analogy may aid informal explanation, but it is not a technical equivalence or a claim about access speed.
 
-The working definitions are conceptual, not yet literature-backed operational definitions. Do not restrict memory retention to a particular session boundary or implementation technique at this stage. The actual intra-session, cross-session and cross-task coverage must be established from the experimental implementation. Chapter 2 should substantiate the definitions with literature and Chapter 4 should describe the actual mechanisms.
+The working definitions are conceptual, not yet literature-backed operational definitions. Do not restrict memory retention to a particular session boundary or implementation technique at this stage. The actual intra-session, cross-session and cross-task coverage must be established from the experimental implementation. Chapter 2 should substantiate the conceptual definitions with literature. The researcher confirmed that the operational definitions of the two treatment mechanisms and their actual implementation boundaries will be specified in Chapter 4 (Experiment). Chapter 3 will establish the experimental design and variable/measurement definitions, with cross-references to Chapter 4 as appropriate.
 
 ### Context management versus context utilisation — 3 December 2026
 
@@ -78,7 +78,7 @@ The development workflow is not the treatment. The difference is the agent harne
 | Element | Control condition | Treatment condition |
 | --- | --- | --- |
 | Coding agent | Claude Code CLI | Claude Code CLI |
-| Agent harness | Native agent harness (Claude Code CLI) | Agent harness with the context management and memory retention treatment, built on Claude Code CLI |
+| Agent harness | Native agent harness (Claude Code CLI) | Claude Code CLI deployed in a fully isolated sandbox with the context management and memory retention treatment configured within it |
 | Development workflow | Same five stages | Same five stages |
 | Context management and memory retention | Native capabilities | Treatment mechanisms in addition to or modifying native capabilities, as specified by the implementation |
 
@@ -86,7 +86,7 @@ Use "native agent harness" and "treatment agent harness" as working labels, defi
 
 The intended comparison holds the development workflow constant while varying the harness environment. Workflow orchestration that implements context management or memory retention may be part of the treatment; unrelated changes in tools, validation, correction, review, or other capabilities must be controlled or accounted for. Identical stage names alone do not establish that these conditions are equivalent.
 
-The two environments should be isolated to avoid treatment-specific information or configuration leaking into the baseline. Exact configuration, workflow enforcement, treatment operations, and evidence of comparability remain to be reviewed in the methodology and experiment chapters. This record describes the agreed design, not verification of historical execution.
+The researcher confirmed the intended treatment deployment: Claude Code CLI running in a fully isolated sandbox containing the treatment configuration. The baseline uses native Claude Code CLI without access to treatment-specific information or configuration. Chapter 3 will establish the conditions required for a comparable experimental comparison; Chapter 4 will document the actual isolation boundary, sandbox configuration, treatment operations and how leakage is prevented. The isolation requirement is agreed, but the implementation and effectiveness of isolation have not been verified. This record describes the agreed design, not verification of historical execution.
 
 ## 0.4 Research Variables and Attribution
 
@@ -101,7 +101,7 @@ The independent variable is the context management and memory retention treatmen
 | Dependent variable 2 | Defect density (defects per KLOC of changed code) |
 | Analysis dimension | Task complexity (simple, medium, complex) |
 
-The two-condition comparison does not estimate separate effects for context management and memory retention. Causal attribution must remain conditional on the actual design, comparability and threats to validity.
+The researcher explicitly confirmed that the study evaluates the joint use of context management and memory retention, not their separate effects or their interaction as independently varied factors. No separate mechanism-level treatment arms are required by the agreed research scope. The two-condition comparison does not estimate separate effects for either component. Attribution to the combined treatment, rather than unrelated differences between conditions, must still be justified in Chapter 3 and supported by the implementation documented in Chapter 4. Causal claims remain conditional on the actual design, comparability and threats to validity.
 
 ### Common conditions and potential confounders
 
@@ -173,12 +173,12 @@ Avoid unnecessary compound terms (e.g. harness-based context management, LLM-pow
 | Outcome measures | E2E test pass rate and defect density | Confirmed measures; operational definitions pending |
 | Research design | Quasi-experimental | Retained provisionally |
 | Baseline | Native agent harness (Claude Code CLI) | Confirmed |
-| Experimental condition | Treatment agent harness built on Claude Code CLI | Confirmed comparison; technical boundary pending |
+| Experimental condition | Treatment agent harness using Claude Code CLI in a fully isolated sandbox | Deployment direction confirmed; implementation and comparability pending |
 | Development workflow | Requirement understanding → technical document writing → implementation → testing → code review | Confirmed common workflow |
 | Independent variable | Context management and memory retention (combined treatment) | Confirmed direction |
 | Analysis dimension | Task complexity | Retained; classification and analysis pending |
 | Participants | Previously proposed nine developers, excluding the researcher | Pending review |
-| Chapter structure | Separate experimental implementation/execution chapter | Pending confirmation |
+| Chapter structure | Chapter 3: Research Methodology; Chapter 4: Experiment (implementation and execution); Chapter 5: Results and Discussion | Working structure accepted; supervisor/programme format verification pending |
 
 ## Changes required
 
@@ -193,15 +193,27 @@ Avoid unnecessary compound terms (e.g. harness-based context management, LLM-pow
 - Evidence supporting the selected mechanisms and outcome measures.
 - Justification for the actual research design and experimental comparison.
 
-## Open questions
+## Resolution of original open questions — 3 December 2026
 
-1. What are the operational definitions and actual implementation boundaries of context management and memory retention? The conceptual working definitions are agreed in Section 0.2.
-2. How should the treatment configuration isolate the two focal mechanisms, and which other mechanisms must be held constant?
-3. How will the combined treatment be operationalised and its attribution justified? The two mechanisms are evaluated jointly, not independently.
-4. How should the baseline and experimental environments be isolated while keeping other conditions comparable?
-5. What title, problem statement, objectives and research questions best match the actual design? Resolve in Chapter 1.
-6. How should task complexity be classified and analysed, and what is the final participant sample?
-7. How should both outcome measures be operationalised and analysed?
-8. Does the supervisor intend Chapter 4 to cover experimental implementation and execution separately from methodology and results? Confirm programme requirements.
+The researcher reviewed the eight original questions in this document. Record the dispositions below so that deferred decisions remain traceable in subsequent chapter reviews.
 
-Phase 0 discussion is aligned. Open implementation, measurement, and methodological questions are carried forward to the relevant chapter reviews; no final decisions on them are implied. No manuscript changes or experimental findings are asserted here.
+| Original question | Disposition | Decision or follow-up |
+| --- | --- | --- |
+| 1. Operational definitions and implementation boundaries of the two mechanisms | Deferred to Chapter 4 | Describe the operational treatment mechanisms, their actual boundaries and session/stage coverage in the Experiment chapter. Chapter 2 supplies the literature-backed conceptual definitions. |
+| 2. Isolation of focal mechanisms and control of other mechanisms | Partially resolved; discussion open | Both mechanisms concern information and can overlap in function. There is no requirement to isolate context management from memory retention as separate interventions. The distinction and the control of unrelated harness differences still require discussion. Carry implementation and control details into Chapters 3 and 4. |
+| 3. Combined treatment and attribution | Joint-treatment scope confirmed; implementation and attribution deferred | Evaluate the two mechanisms together, not their independent effects. The design justification and attribution limits belong in Chapter 3; operational implementation belongs in Chapter 4. |
+| 4. Baseline and treatment isolation | Deployment direction confirmed | Native Claude Code CLI versus Claude Code CLI configured with the treatment within a fully isolated sandbox. Actual isolation, prevention of leakage and comparability require documentation and verification in Chapters 3 and 4. |
+| 5. Title, problem statement, objectives and research questions | Addressed in Chapter 1 planning | Refer to [01-introduction.md](01-introduction.md) for the aligned structure and working wording. The outstanding cause-and-effect wording question remains open there pending review of the design. |
+| 6. Task complexity and participant sample | Deferred to Chapter 3 | Review the existing manuscript's classifications, sample and analysis rather than assume they have been finalised for the restructured study. |
+| 7. Outcome operationalisation and analysis | Deferred to Chapter 3 | Specify research design, measurement protocols, denominators, observation windows and analysis of E2E test pass rate and defect density. |
+| 8. Separate Experiment chapter | Working direction accepted | Chapter 4 covers experimental implementation and execution separately from methodology and results. The researcher's qualified agreement is not a formal confirmation of supervisor intent or programme requirements; verify these later. |
+
+## Open questions and deferred review items
+
+- **Discussion item (original Q2):** refine the functional distinction and overlap between context management and memory retention, consistent with the information lifecycle in Section 2.1.3; distinguish the lack of a requirement to separate the two treatment components from the requirement to control unrelated harness differences.
+- **Chapter 3 (original Q2–Q4, Q6–Q7):** confirm common conditions and potential confounders, justify the combined-treatment comparison and attribution limits, review existing task complexity definitions and participant sample, and specify outcome operationalisation and analysis.
+- **Chapter 4 (original Q1–Q4):** document the operational definitions, treatment configuration, actual sandbox isolation boundary and implementation of both mechanisms, with evidence of comparability and implementation fidelity as available.
+- **Chapter 1 / cross-chapter review (original Q5):** resolve the remaining cause-and-effect wording question after Chapter 3 and verify final alignment.
+- **Chapter structure / programme format (original Q8):** verify the provisional separate Experiment chapter against supervisor and programme requirements.
+
+Phase 0 discussion remains aligned. The decisions above record the agreed scope and deployment direction, not verified historical execution. Deferred methodological and implementation questions remain open until their relevant chapter reviews. No manuscript changes or experimental findings are asserted here.
