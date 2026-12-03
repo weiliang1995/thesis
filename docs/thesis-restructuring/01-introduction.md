@@ -124,6 +124,20 @@ The researcher raised the question of where to discuss native Claude Code contex
 | 1.2.2 | Specific memory retention problems | Brief native Claude Code memory mechanism and relevant limitations | Information continuity across development stages or sessions | Evidence and potential code quality implications |
 | 1.2.3 | Representative existing approaches | Study settings and evaluation measures | Evidence-supported gap in production frontend development and code quality evaluation | Introduce the empirical comparison |
 
+### 1.2.1 Context Management Limitations — agreed direction, 3 December 2026
+
+Distinguish two problem dimensions: the availability of relevant information and the use of information already available. Discuss the latter as a problem evidenced in prior research or native agent behavior, not as a measured variable or the objective of this study.
+
+| Candidate problem | Potential limitation to investigate |
+| --- | --- |
+| Context retrieval | Relevant information is not retrieved. |
+| Context selection | Required information is omitted or irrelevant information is included. |
+| Context loading | Relevant information is not made available at the appropriate development stage. |
+| Context organization | Information is structured or positioned in ways that may hinder its use. |
+| Use of available context (context utilization in relevant literature) | The agent does not correctly apply information that is already available. |
+
+For each candidate, establish the relevant native mechanism, specific limitation, concrete frontend scenario, supporting literature or verified observation, and relationship to the actual treatment. Keep only substantiated problems relevant to the research scope. Different development stages may require different context; illustrate with a stage-specific example. Do not attribute every incorrect output to context management, infer native Claude Code limitations from general LLM studies alone, or claim that this treatment directly measures or resolves context utilization. The classification is agreed as a working direction; individual claims and their evidence are not yet confirmed.
+
 ### Planned figures and tables
 
 - 1.2.1: conceptual information acquisition and use diagram, distinguishing retrieval/selection/loading from utilization. Do not represent it as a verified Claude Code internal pipeline.
