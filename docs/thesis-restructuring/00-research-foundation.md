@@ -83,6 +83,30 @@ The intended comparison holds the development workflow constant while varying th
 
 The two environments should be isolated to avoid treatment-specific information or configuration leaking into the baseline. Exact configuration, workflow enforcement, treatment operations, and evidence of comparability remain to be reviewed in the methodology and experiment chapters. This record describes the agreed design, not verification of historical execution.
 
+## 0.4 Research Variables and Attribution
+
+### Agreed direction — 3 December 2026
+
+The independent variable is the context management and memory retention treatment, not the agent harness as a whole. These two mechanisms are the focal components of one combined intervention in the two-condition design.
+
+| Variable | Operational direction |
+| --- | --- |
+| Independent variable | Context management and memory retention (native condition vs treatment condition) |
+| Dependent variable 1 | E2E test pass rate (%) |
+| Dependent variable 2 | Defect density (defects per KLOC of changed code) |
+| Analysis dimension | Task complexity (simple, medium, complex) |
+
+The two-condition comparison does not estimate separate effects for context management and memory retention. Causal attribution must remain conditional on the actual design, comparability and threats to validity.
+
+### Common conditions and potential confounders
+
+- Keep the LLM and its configuration, coding agent, development workflow, tool availability, testing procedure and evaluation criteria, and relevant development environment settings comparable across conditions.
+- Code review is performed by the agent and is a shared workflow stage, not a research outcome or a separate research focus. The researcher proposes not listing the code review procedure as a standalone control variable. Retain comparable review conditions under the common workflow; do not introduce a treatment-only review or correction mechanism unrelated to context management and memory retention. Confirm the actual review configuration and measurement timing in the methodology chapter.
+- Consider developer experience, developer familiarity with the harness, task complexity, codebase complexity, requirement clarity and LLM non-determinism as potential sources of variation or confounding. Exact handling and analysis will be specified in Chapter 3.
+- Retain task complexity as a stratification/analysis dimension rather than an experimental intervention. Classification and analysis details remain open.
+
+These are design decisions and proposed controls, not a claim that all conditions have already been verified. Operational definitions, test and defect observation timing, and the feasibility of controlling other mechanisms remain to be established.
+
 ## Proposed direction
 
 | Element | Working position | Status |
@@ -95,7 +119,8 @@ The two environments should be isolated to avoid treatment-specific information 
 | Baseline | Native agent harness (Claude Code CLI) | Confirmed |
 | Experimental condition | Treatment agent harness built on Claude Code CLI | Confirmed comparison; technical boundary pending |
 | Development workflow | Requirement understanding → technical document writing → implementation → testing → code review | Confirmed common workflow |
-| Analysis dimension | Task complexity | Pending review |
+| Independent variable | Context management and memory retention (combined treatment) | Confirmed direction |
+| Analysis dimension | Task complexity | Retained; classification and analysis pending |
 | Participants | Previously proposed nine developers, excluding the researcher | Pending review |
 | Chapter structure | Separate experimental implementation/execution chapter | Pending confirmation |
 
@@ -116,10 +141,10 @@ The two environments should be isolated to avoid treatment-specific information 
 
 1. What are the operational definitions and actual implementation boundaries of context management and memory retention? The conceptual working definitions are agreed in Section 0.2.
 2. How should the treatment configuration isolate the two focal mechanisms, and which other mechanisms must be held constant?
-3. Are the two mechanisms evaluated jointly or independently? A two-condition comparison alone cannot identify their separate effects.
+3. How will the combined treatment be operationalized and its attribution justified? The two mechanisms are evaluated jointly, not independently.
 4. How should the baseline and experimental environments be isolated while keeping other conditions comparable?
 5. What title, problem statement, objectives and research questions best match the actual design?
-6. Should task complexity remain a stratification or analysis dimension, and what is the final participant sample?
+6. How should task complexity be classified and analyzed, and what is the final participant sample?
 7. How should both outcome measures be operationalized and analyzed?
 8. Does the supervisor intend Chapter 4 to cover experimental implementation and execution separately from methodology and results? Confirm programme requirements.
 
