@@ -111,6 +111,32 @@ Use a comparison table covering primary concern, representative approaches, repo
 
 The placement of any underlying model principles and the transition to the two focal mechanisms depend on the forthcoming decision about 2.1.3.
 
+### 2.1.2 Prompt and Context Engineering — narrative direction agreed, 3 December 2026
+
+Following the definition and working mechanism of an agent harness in 2.1.1, ask why engineering the existing/native harness may be warranted rather than relying solely on improved prompts or supplying additional context. This is a rationale for investigating the treatment, not a claim of universal necessity or superiority.
+
+| Paragraph | Focus | Content direction |
+| --- | --- | --- |
+| P1 | Rationale question | Can better instructions and relevant information alone address the practical challenges within an existing coding agent harness? |
+| P2–P3 | Prompt engineering | Brief definition, representative evidence, and limitations; distinguish instruction clarity from information availability and adherence. |
+| P4–P5 | Context engineering | Define the approach; review evidence and limitations of information provision, selection, organisation and dynamic availability. Do not equate more context with better performance. |
+| P6 | Harness engineering rationale | Explain how instructions and information design can be implemented within the surrounding runtime environment. Present additional engineering as a candidate response, not proven superiority. |
+
+Reuse the login example where useful. Include a comparison table covering primary concerns, representative mechanisms, evidence, limitations and relationships among the engineering approaches. Do not draw an unsupported linear hierarchy or repeat the architecture and sequence figures in 2.1.1. Specific paragraph details and any further figures remain subject to drafting review.
+
+### Design rationale questions raised by the supervisor — open, 3 December 2026
+
+The researcher reported three related challenges: evidence that the native harness has limitations; evidence supporting a structured knowledge index as a possible response; and how adherence to the supplied references can be established. Distinguish information availability, actual retrieval/adherence, utilisation and downstream code quality. Do not claim the treatment is effective before evaluation. A map/index is guidance unless a verified external mechanism enforces retrieval or loading; even enforcement of loading does not establish correct model utilisation. Inspect actual treatment implementation and available traces before making claims. The study measures E2E test pass rate and defect density, not retrieval efficiency, context utilisation or reference adherence; any direct mechanism check must be separately justified and supported by actual evidence, not silently introduced as another research outcome.
+
+Candidate evidence for further review:
+- Liu et al. (2024), [Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/): position-dependent use of long input contexts; not direct evidence about the production Claude Code setting.
+- Shi et al. (2023), [Large Language Models Can Be Easily Distracted by Irrelevant Context](https://proceedings.mlr.press/v202/shi23a.html): distractor effects in reasoning tasks; general rationale, not proof of the treatment.
+- [Claude Code memory documentation](https://code.claude.com/docs/en/memory): instruction files provide guidance rather than enforced configuration; check the version and features actually used in the study.
+- [OpenAI harness engineering](https://openai.com/index/harness-engineering/): structured knowledge entry point and progressive disclosure as an engineering precedent, not controlled evidence of the proposed treatment's effectiveness.
+- Gloaguen et al. (2026), [Evaluating AGENTS.md, v3](https://arxiv.org/html/2602.11988v3), particularly Sections 4.2–4.3 and Figure 4: generally followed instructions do not establish improved task resolution or faster relevant-file discovery; repository overviews did not meaningfully improve the relevant-file discovery proxy in the evaluated settings. Preserve this counterevidence and distinguish the actual treatment from a static overview only if implementation evidence warrants it.
+
+Placement and structure of 2.1.3 remain open; avoid unrelated model architecture, Transformer or attention-mechanism exposition. Discuss how to allocate the evidence and design rationale between 2.1 and the focal mechanism sections before finalising the outline.
+
 ## Remaining chapter structure — provisional
 
 Review each section sequentially. Context management, memory retention, code quality evaluation and literature synthesis are candidate subsequent sections; exact structure and subsection titles are not yet agreed. Delivery efficiency and token consumption are no longer primary research outcomes.
