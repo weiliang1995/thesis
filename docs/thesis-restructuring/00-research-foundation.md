@@ -57,6 +57,10 @@ Context management concerns the availability of information for current executio
 
 The working definitions are conceptual, not yet literature-backed operational definitions. Do not restrict memory retention to a particular session boundary or implementation technique at this stage. The actual intra-session, cross-session and cross-task coverage must be established from the experimental implementation. Chapter 2 should substantiate the definitions with literature and Chapter 4 should describe the actual mechanisms.
 
+### Context management versus context utilization — 3 December 2026
+
+Retain context management as the research term. The treatment operates at the external agent harness level, managing the information available during execution and its retention for subsequent use, without modifying the underlying LLM. Context utilization concerns how the agent uses the supplied information; external context design may influence utilization without changing model internals. Treat utilization as a possible explanatory mechanism rather than an independent intervention or measured outcome. Do not infer improved utilization from E2E test pass rate or defect density alone. Confirm specific treatment operations against the actual implementation.
+
 ## 0.3 Baseline and Experimental Environment
 
 ### Confirmed decisions — 3 December 2026
