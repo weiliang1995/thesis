@@ -37,9 +37,23 @@ The exact section numbering will be reconciled with the existing manuscript befo
 - Do not use agent harness engineering as the study label or imply a positive result.
 - Effects refers to the combined treatment; interpretation must respect the quasi-experimental design and its attribution limits.
 
+## 1.1 Research Background
+
+### Agreed section order — 3 December 2026
+
+| Section | Working title | Purpose |
+| --- | --- | --- |
+| 1.1.1 | Coding Agents in Production Frontend Development | Establish the application and development context. |
+| 1.1.2 | Agent Harness | Introduce the harness as the external execution environment of a coding agent and briefly present the six-layer architecture. |
+| 1.1.3 | Context Management and Memory Retention | Narrow the discussion from the overall harness to the two focal mechanisms, explain their roles and relevance to code quality, and lead into the problem statement. |
+
+Introduce the overall harness before discussing the two mechanisms so that readers understand where they fit. Keep the architecture overview concise; other layers are background, not additional research objectives. Do not present the six-layer architecture as a universal or standardized model without a source or an explicit qualification. Verify the original layer names, their relationships to the focal mechanisms, and the source of the framework before drafting. Detailed architecture and actual treatment implementation belong in the appropriate later chapters.
+
+The section order is agreed. Paragraph-level content, evidence and exact headings remain subject to discussion.
+
 ## Section-level requirements
 
-Pending discussion of the remaining sections.
+Pending detailed discussion of Sections 1.1.1–1.1.3 and the remaining sections.
 
 ## Changes required
 
