@@ -9,7 +9,7 @@ Align Chapter 2 with the [research foundation](00-research-foundation.md), [Chap
 ## Confirmed decisions
 
 - Lead with the concepts most directly relevant to the research. Avoid a lengthy progression from LLM fundamentals through prompt engineering and context engineering before introducing the agent harness.
-- Adopt a top-down structure for Section 2.1: explain the agent harness first, then discuss prompt and context engineering in relation to it, and finally explain the relevant coding agent execution mechanisms.
+- Adopt a top-down structure for Section 2.1: explain the agent harness first, then discuss prompt and context engineering in relation to it, and finally examine information management mechanisms and their relationship to the two focal research mechanisms.
 - Keep the technical foundation proportionate to the focal research mechanisms. Do not frame the study as an evaluation of agent harness engineering as a whole.
 - Preserve useful existing literature and evidence; revise or remove material no longer relevant to the narrowed scope. Do not modify the manuscript during planning.
 
@@ -19,7 +19,7 @@ Align Chapter 2 with the [research foundation](00-research-foundation.md), [Chap
 | --- | --- | --- |
 | 2.1.1 | Agent Harness | Introduce the harness directly, its role, architecture, runtime interaction mechanism and representative engineering practices; locate context management and memory retention within it. |
 | 2.1.2 | Prompt and Context Engineering | Explain why additional harness engineering may be warranted beyond prompt design and context provision within a native harness; review their roles, evidence, limitations and relationships without presuming superiority. |
-| 2.1.3 | Information Retrieval Mechanisms in Coding Agents | Address the supervisor's questions through native retrieval, instruction-based guidance, enforcement and information utilisation; transition to context management. |
+| 2.1.3 | Information Management Mechanisms in Coding Agents | Address the supervisor's questions through native retrieval, instruction-based guidance, enforcement and information utilisation; synthesise these mechanisms using an information lifecycle and establish the relationship between context management and memory retention. |
 
 Avoid presenting these engineering approaches as mutually exclusive or as a hierarchy of guaranteed improvements. Do not repeat Chapter 1's introductory definitions at length. Replace the extended email example with concise development examples where useful. Detailed paragraph plans and visuals remain subject to subsection review.
 
@@ -109,7 +109,7 @@ The central argument is why additional harness engineering may be warranted when
 
 Use a comparison table covering primary concern, representative approaches, reported benefits, limitations and relationship to coding agent execution for prompt engineering, context engineering and harness engineering. Populate evidence from verified sources. Refer back to the sequence diagram in 2.1.1. A supplementary conceptual diagram may be considered only if it adds explanatory value beyond the existing diagrams and table; avoid a linear hierarchy implying that one approach replaces another. Final visual and source details remain pending the drafting review.
 
-The placement of any underlying model principles and the transition to the two focal mechanisms depend on the forthcoming decision about 2.1.3.
+Transition to the information management mechanisms in 2.1.3, without repeating the agent execution sequence.
 
 ### 2.1.2 Prompt and Context Engineering — narrative direction agreed, 3 December 2026
 
@@ -137,7 +137,7 @@ Candidate evidence for further review:
 
 The researcher subsequently proposed the retrieval-focused narrative below for 2.1.3. Avoid unrelated model architecture or repeated runtime exposition.
 
-### 2.1.3 Information Retrieval Mechanisms in Coding Agents — narrative agreed, 3 December 2026
+### 2.1.3 Information Management Mechanisms in Coding Agents — narrative agreed, 3 December 2026
 
 The researcher confirmed that this subsection directly addresses the supervisor's questions about the limitations of native information retrieval, the rationale for structured reference guidance, and whether agents actually follow and use the supplied references. Build an evidence-led argument rather than repeating the agent loop or introducing unrelated LLM internals.
 
@@ -148,7 +148,7 @@ The researcher confirmed that this subsection directly addresses the supervisor'
 | P3–P4 | Guidance: evidence and non-adherence | First establish empirical evidence that instruction files can influence agent behaviour, then examine evidence of incomplete adherence and the circumstances or instruction categories associated with lower compliance. Briefly note directly observed outcomes only where needed to interpret a study; reserve detailed consequences for code quality for Section 2.2. Distinguish not following a reference, following incorrect or redundant guidance, failing to locate relevant files, and following guidance without a downstream benefit. Do not infer causation or concrete defects from adherence measurements alone. |
 | P5 | Enforcement | Review existing work on externally controlled retrieval, context loading, tool restrictions and execution gates where relevant to information retrieval. Explain the intervention, measured outcomes, findings and limitations. Distinguish deterministic execution/loading from model-directed retrieval and from natural-language prohibitions. A prescribed retrieval procedure is not proof of accurate retrieval, and a loaded file is not proof of correct utilisation. |
 | P6 | Utilisation | Review empirical work on whether supplied information is correctly used, including relevance, distractors and long-context limitations. Explain how existing work measures utilisation or downstream performance, and its limitations. Distinguish direct utilisation evidence from indirect task outcomes; do not claim that our study measures utilisation. |
-| P7 | Synthesis and transition | Summarise evidence across guidance, enforcement and utilisation; establish the rationale for investigating context management, while leaving the efficacy of the actual treatment open. Transition to 2.2. |
+| P7 | Synthesis and transition | Summarise evidence across guidance, enforcement and utilisation; introduce the information lifecycle and distinguish context management from memory retention by functional responsibility and temporal scope. Leave treatment efficacy open. Transition to the consequences in 2.2. |
 
 Guidance, enforcement and utilisation are analytical perspectives, not a universally recognised taxonomy or a mandatory progression. Guidance and enforcement concern how behaviour or information availability can be influenced or controlled; utilisation concerns how the model uses the information. Do not imply all treatment mechanisms are enforced before inspecting the actual implementation. Keep this section focused on the foundation of the design rationale; detailed context management approaches and memory retention remain for later sections.
 
@@ -166,9 +166,25 @@ Guidance, enforcement and utilisation are analytical perspectives, not a univers
 
 - Figure near P1–P2: contrast agent-directed repository exploration with index-guided retrieval, showing that the model may choose to follow or bypass a pointer. Do not portray either as the actual trace of a study condition.
 - Table near P3–P6: representative empirical studies by analytical perspective (guidance, enforcement, utilisation), mechanism, measured outcome, finding and limitation. Include adverse and null findings. Consider a small chart of verified instruction adherence results if it adds interpretive value; preserve denominators and measurement caveats.
-- A brief synthesis diagram is optional only if it adds clarity beyond the comparison table and preceding figures. Avoid depicting guidance → enforcement → utilisation as guaranteed improvements.
+- Include the agreed Information Lifecycle figure near the end of the subsection. It serves a distinct purpose from the earlier guidance/retrieval comparison and provides the organising framework for Section 2.3. Avoid depicting guidance → enforcement → utilisation as guaranteed improvements.
 
-The researcher confirmed the retrieval-focused narrative and working title, with a further explicit boundary: Section 2.1.3 focuses on observed phenomena and mechanisms (retrieval, adherence, enforcement and utilisation). Do not develop the downstream code quality consequences in this subsection; reserve those for Section 2.2. Retain empirical outcomes only as necessary to interpret mechanism-level studies, and cross-refer rather than duplicate evidence. The proposed visuals remain in the plan, subject to source verification and final selection. No manuscript changes.
+The researcher confirmed the original retrieval-focused narrative and subsequently broadened the title to Information Management Mechanisms in Coding Agents, with a further explicit boundary: Section 2.1.3 focuses on observed phenomena and mechanisms (retrieval, adherence, enforcement and utilisation). Do not develop the downstream code quality consequences in this subsection; reserve those for Section 2.2. Retain empirical outcomes only as necessary to interpret mechanism-level studies, and cross-refer rather than duplicate evidence. The proposed visuals remain in the plan, subject to source verification and final selection. No manuscript changes.
+
+#### Agreed information lifecycle framework — 3 December 2026
+
+The researcher agreed to distinguish the two focal mechanisms by functional responsibility and temporal scope, rather than treating them as independent information types or a strict hierarchy. Both operate on information. Context management concerns selecting, organising and making information available for current execution; memory retention concerns preserving relevant information for subsequent execution. Recovery of retained information also involves context management when it is selected and loaded again. The same item of information may pass through both mechanisms, and the functions may overlap.
+
+Use the following lifecycle categories as an analytical organising framework, not a universally recognised taxonomy or a mandatory linear sequence:
+
+| Lifecycle function | Illustrative responsibilities |
+| --- | --- |
+| Information retrieval and selection | Discover and select relevant information from project sources, observations and retained memory. |
+| Information organisation and loading | Structure, prioritise and supply suitable information to model calls, including dynamic context updates where applicable. |
+| Information persistence and recovery | Preserve relevant findings, decisions and task state beyond the current use; support subsequent retrieval and reloading. |
+
+Include a conceptual Information Lifecycle figure at the end of 2.1.3 showing information sources, retrieval/selection, organisation/loading, active context and agent execution, persistence of relevant new information, and a feedback path from retained information to future retrieval/loading. Show that these functions may recur and overlap rather than implying a fixed pipeline. Distinguish active model context from retained information outside the current model input. Clearly label the diagram as a conceptual synthesis and support its underlying distinctions with verified literature. Do not assert that every item is saved or that recovered information is necessarily used correctly.
+
+Guidance and enforcement describe ways of influencing or controlling information-related operations; utilisation concerns how supplied information is used. These perspectives are complementary to the lifecycle functions and should not be presented as successive levels of efficacy. The lifecycle provides the organising framework for the empirical literature in 2.3; explain it here once and refer back to it there. Keep the consequences for code quality in 2.2.
 
 ## 2.2 Code Quality in Coding Agent-assisted Development — overall direction agreed, 3 December 2026
 
@@ -195,15 +211,39 @@ Candidate evidence already available in the repository: research gap reference i
 
 Proposed visuals: a table linking evidenced context/memory problems to observed code consequences with citations and evidence limitations; a comparison table of prior studies' measured constructs, metrics, tools/protocols, settings and limitations; and a concise table of the selected measures, what they capture, why they fit this project and what they do not establish. Consider an evidence-qualified conceptual figure only if it improves understanding over the tables. Retain explanatory prose. Final visual requirements will be confirmed during drafting, following the thesis-wide figure and table requirements.
 
+## 2.3 Existing Approaches to Context Management and Memory Retention — structure and empirical focus agreed, 3 December 2026
+
+The researcher agreed that context management and memory retention should be reviewed together as complementary information management functions. Organise empirical studies by the information lifecycle introduced in 2.1.3, rather than separating studies into mutually exclusive context and memory categories. A study may address multiple lifecycle functions. Do not repeat the conceptual framework, definitions, native retrieval behaviours or guidance/enforcement/utilisation discussion from 2.1.3; cross-refer to them as needed. This section focuses on concrete research designs, evaluation methods, measured results, limitations and applicability.
+
+| Subsection | Title | Empirical focus |
+| --- | --- | --- |
+| 2.3.1 | Information Retrieval and Selection | Studies of structured knowledge indexes, repository retrieval, relevance selection and filtering. Examine what was implemented, the comparison condition, metrics and empirical findings. |
+| 2.3.2 | Information Organisation and Loading | Studies of information organisation, progressive disclosure, dynamic context construction/loading and related interventions. Examine evidence of effectiveness and the conditions under which benefits or limitations were reported. |
+| 2.3.3 | Information Persistence and Recovery | Studies of persistent memory, structured task state, session handoff, context compaction and recovery, with attention to relevance, stale information and preservation across stages or sessions. |
+| 2.3.4 | Comparative Analysis | Compare the approaches across lifecycle functions, experimental settings, evidence, practical limitations and applicability to the present production frontend setting. Include combined approaches without forcing them into a separate category. |
+
+For each substantive empirical study, examine the proposed design, experimental setup (model, agent, task/data and environment as relevant), baseline/comparison, evaluation metrics, numerical results where available, limitations and applicability. Do not merely summarise papers in isolation: compare approaches and explain contrasting results, including null or adverse findings. Separate empirical evidence from provider engineering reports. Distinguish externally controlled operations from model-directed actions and distinguish behaviour measurements from downstream quality outcomes. Do not treat benchmark scores as equivalent to E2E test pass rate or defect density in production development.
+
+Use the existing reference index and literature review sources as candidate evidence, particularly R01–R11, including studies combining context management and memory retention. Verify study identities, publication status, methods, numerical findings and applicability before citation. Additional evidence may be needed to cover lifecycle functions adequately. The taxonomy is an analytical framework for the review, not a claim of research novelty or an assertion that every category has equal empirical support.
+
+### Planned figures and tables
+
+- Refer back to the Information Lifecycle figure in 2.1.3 instead of recreating it.
+- Include a comparative empirical evidence table: study, lifecycle function(s), design/intervention, model and evaluation setting, baseline, measured outcomes, reported results, limitations and applicability. Split into manageable tables if necessary for readability. Include both single-function and integrated approaches and distinguish directly comparable from heterogeneous metrics.
+- Include approach-specific architecture or information-flow figures where they materially clarify an important study's design; identify source/adaptation and avoid decorative repetition.
+- Include quantitative charts or tables only where the original measurements and comparison conditions permit meaningful interpretation; do not aggregate incomparable results. Retain explanatory prose.
+
+The section and subsection structure and empirical emphasis are agreed. Individual paper selection, paragraph-level detail, final figures/tables and source verification are deferred to the writing phase. Keep the research focus on the joint intervention and the two selected quality measures; do not introduce new research objectives.
+
 ## Agreed overall chapter structure — 3 December 2026
 
-The researcher accepted the four-section division of responsibilities. Sections 2.1 and 2.2 retain their agreed plans; Sections 2.3 and 2.4 are agreed at section level only, with detailed subsection structure and content still to be reviewed.
+The researcher accepted the four-section division of responsibilities. Sections 2.1–2.3 have agreed working structures and content directions; Section 2.4 is agreed at section level only, with its synthesis plan still to be reviewed.
 
 | Section | Title | Distinct responsibility |
 | --- | --- | --- |
-| 2.1 | Agent Harness Engineering | Explain the harness, its working mechanism, the rationale for engineering it and observed information retrieval, adherence, enforcement and utilisation phenomena. |
+| 2.1 | Agent Harness Engineering | Explain the harness, its working mechanism, the rationale for engineering it and observed information management phenomena, including retrieval, adherence, enforcement and utilisation; introduce the lifecycle framework. |
 | 2.2 | Code Quality in Coding Agent-assisted Development | Examine context-related consequences, their importance in the study setting, existing evaluation methods and the rationale and boundaries of the selected measures. |
-| 2.3 | Existing Approaches to Context Management and Memory Retention | Review concrete approaches, empirical evidence, limitations and applicability to the actual production frontend development setting. Cover both focal mechanisms and approaches that combine them. Do not repeat the mechanism-level background in 2.1.3 or the measurement rationale in 2.2. |
+| 2.3 | Existing Approaches to Context Management and Memory Retention | Review empirical research designs and results organised by information lifecycle functions; compare limitations and applicability to the actual production frontend development setting. Cover both focal mechanisms jointly, including integrated approaches. Do not repeat the mechanism-level background in 2.1.3 or the measurement rationale in 2.2. |
 | 2.4 | Literature Synthesis | Integrate findings, reconcile the empirical research gap and explain the rationale for the study's comparison and selected outcomes, leading into Chapter 3 without claiming effectiveness in advance. |
 
 Delivery efficiency and token consumption are not primary research outcomes. Discuss other reported outcomes only when needed to interpret prior evidence. Neither the new chapter structure nor the literature review changes the agreed joint-treatment scope or introduces additional research objectives.
@@ -214,7 +254,8 @@ Use existing Chapter 2 sources and the [candidate reference index](research-gap-
 
 ## Open questions
 
-- Section 2.1.3 is retained with the retrieval-focused narrative; verify the evidence and final visual selection.
-- Section 2.2 overall direction is accepted; verify detailed evidence, visual selection and the placement of remaining memory retention evidence during subsequent review.
+- Section 2.1.3 includes the agreed information lifecycle framework; verify evidence and final visual selection during drafting.
+- Section 2.2 overall direction is accepted; verify detailed evidence and visual selection during drafting.
 - Verify the evidence and final visual requirements for 2.1.2 during drafting.
-- Confirm the subsection structure, evidence and visual plan for 2.3, then the synthesis plan for 2.4.
+- Section 2.3 structure and empirical focus are agreed; verify individual studies, numerical evidence, and final visuals during drafting.
+- Confirm the synthesis plan for 2.4.
