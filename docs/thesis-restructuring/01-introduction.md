@@ -26,9 +26,20 @@ Align the title and each section of Chapter 1 with the agreed [research foundati
 
 The exact section numbering will be reconciled with the existing manuscript before reviewing individual sections.
 
+## 1.0 Research Title
+
+### Confirmed direction — 3 December 2026
+
+**Effects of Context Management and Memory Retention in an Agent Harness on Code Quality: An Empirical Study in Production Frontend Development**
+
+- Adopt option A, using singular agent harness rather than agent harnesses.
+- State the focal mechanisms, code quality, empirical approach and production frontend development scope directly.
+- Do not use agent harness engineering as the study label or imply a positive result.
+- Effects refers to the combined treatment; interpretation must respect the quasi-experimental design and its attribution limits.
+
 ## Section-level requirements
 
-Pending discussion.
+Pending discussion of the remaining sections.
 
 ## Changes required
 
@@ -40,5 +51,4 @@ Pending section-by-section review.
 
 ## Open questions
 
-- What title best expresses the focal mechanisms, code quality and production frontend development without implying a broader intervention or positive result?
 - How should the current introduction structure be revised?
