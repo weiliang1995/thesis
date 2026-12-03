@@ -8,11 +8,15 @@ Following the supervisor discussion on 2 December 2026, narrow the research scop
 
 - Work on the `thesis-restructuring` branch, based on `main`.
 - Discuss, confirm, record, then write. Do not modify manuscript chapters during the planning phase.
-- Prioritize the central research argument before secondary background.
+- Prioritise the central research argument before secondary background.
 - Distinguish confirmed decisions from proposals and unresolved questions.
 - Support substantive claims with evidence; do not assume positive experimental outcomes.
 - Treat figures and tables as a thesis-wide writing requirement, not optional decoration. Plan and include them wherever they communicate substantive information more clearly than prose alone.
 - Check cross-chapter alignment before rewriting. Do not merge into main without approval.
+
+## Thesis-wide language standard
+
+Use British English consistently throughout the thesis, including spelling, grammar, punctuation, headings, tables, figure labels and captions, and appendices. Set the proofing language to English (United Kingdom). Prefer the -ise/-isation convention (e.g. organise, organisation, analyse, behaviour, utilisation, generalisability, modelling). Preserve original spelling in direct quotations, published titles, proper names, identifiers and code. Apply this standard to planning records and subsequent drafting and revision; include a British English consistency check in the final cross-chapter review.
 
 ## Thesis-wide figure and table requirements
 
@@ -29,7 +33,7 @@ Supervisor feedback, recorded 3 December 2026: make extensive use of figures and
 | Phase | Topic | Record | Status |
 | --- | --- | --- | --- |
 | 0 | Research Foundation | [00-research-foundation.md](00-research-foundation.md) | Aligned |
-| 1 | Introduction | [01-introduction.md](01-introduction.md) | In discussion |
+| 1 | Introduction | [01-introduction.md](01-introduction.md) | Structure aligned; verification pending |
 | 2 | Literature Review | 02-literature-review.md | Pending |
 | 3 | Research Methodology | 03-research-methodology.md | Pending |
 | 4 | Experiment | 04-experiment.md | Pending |
