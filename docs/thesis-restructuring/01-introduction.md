@@ -114,13 +114,37 @@ All visual items are planned, not yet drawn or populated with verified data. Ret
 | 1.2.2 | Memory Retention Limitations | Establish the specific engineering problems in preserving and recovering information. |
 | 1.2.3 | Empirical Research Gap | Establish the need for empirical evaluation of the combined context management and memory retention treatment on code quality in production frontend development. |
 
-The researcher raised the question of where to discuss native Claude Code context retrieval. Proposed placement (pending confirmation): briefly identify the relevant native mechanism and concrete limitation in 1.2.1, and follow the same principle for memory in 1.2.2. Reserve detailed native mechanisms, literature comparisons and technical explanations for Chapter 2; reserve actual study configuration and version-specific treatment implementation for the experiment chapter. Section 1.2.3 should synthesize evidence and establish the research gap rather than repeat the technical mechanisms. Verify actual Claude Code behavior and version/configuration before making claims. Do not equate the absence of evidence with evidence of a limitation, or claim native Claude Code has no context or memory capabilities.
+The researcher raised the question of where to discuss native Claude Code context retrieval. Agreed placement: briefly identify the relevant native mechanism and concrete limitation in 1.2.1, and follow the same principle for memory in 1.2.2. Reserve detailed native mechanisms, literature comparisons and technical explanations for Chapter 2; reserve actual study configuration and version-specific treatment implementation for the experiment chapter. Section 1.2.3 should synthesize evidence and establish the research gap rather than repeat the technical mechanisms. Verify actual Claude Code behavior and version/configuration before making claims. Do not equate the absence of evidence with evidence of a limitation, or claim native Claude Code has no context or memory capabilities.
 
-Planned visuals and detailed paragraph-level requirements for Section 1.2 remain to be discussed and confirmed.
+### Agreed paragraph-level direction — 3 December 2026
+
+| Section | P1 | P2 | P3 | P4 |
+| --- | --- | --- | --- | --- |
+| 1.2.1 | Specific context management problems | Brief native Claude Code retrieval/loading mechanism and relevant limitations | Concrete production frontend scenarios | Evidence and potential code quality implications |
+| 1.2.2 | Specific memory retention problems | Brief native Claude Code memory mechanism and relevant limitations | Information continuity across development stages or sessions | Evidence and potential code quality implications |
+| 1.2.3 | Representative existing approaches | Study settings and evaluation measures | Evidence-supported gap in production frontend development and code quality evaluation | Introduce the empirical comparison |
+
+### Planned figures and tables
+
+- 1.2.1: conceptual information acquisition and use diagram, distinguishing retrieval/selection/loading from utilization. Do not represent it as a verified Claude Code internal pipeline.
+- 1.2.2: candidate diagram or table of information retention and recovery issues across stages, subject to confirmation of specific problems.
+- 1.2.3: concise representative-study comparison table covering mechanisms, study setting and quality measures; reserve comprehensive literature synthesis for Chapter 2.
+
+### Terminology question under review
+
+The researcher asked whether context utilization would better describe the study than context management. Keep the current title and variable labels unchanged until the distinction is confirmed. A proposed operational distinction is that context management concerns how information is selected, organized and made available; context utilization concerns how the agent uses the available information. Terminology overlaps in the literature. Code quality outcomes alone cannot establish improved context utilization or attribute a failure to it without direct evidence of information availability and use.
+
+Candidate readings for Chapter 2 (not yet a full literature review):
+- Anthropic, Effective context engineering for AI agents (https://www.anthropic.com/research/effective-context-engineering-for-ai-agents).
+- Liu et al., Lost in the Middle: How Language Models Use Long Contexts (https://arxiv.org/abs/2307.03172).
+- Wang et al., Towards an Understanding of Context Utilization in Code Intelligence (https://arxiv.org/abs/2504.08734).
+- Liu et al., Context as a Tool: Context Management for Long-Horizon SWE-Agents (https://arxiv.org/abs/2512.22087).
+
+Specific problem claims, actual native behavior and supporting evidence still require review.
 
 ## Section-level requirements
 
-Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection structure is aligned; detailed content and placement of native mechanisms are under discussion. Remaining introduction sections are pending discussion.
+Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned; specific problem claims, terminology and evidence remain under discussion. Remaining introduction sections are pending discussion.
 
 ## Changes required
 
