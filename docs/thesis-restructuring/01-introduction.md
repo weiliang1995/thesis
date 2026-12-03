@@ -154,6 +154,23 @@ Discuss three potentially overlapping scenarios within a task: long-running sess
 
 Follow the agreed four-paragraph structure: state the concrete problems, briefly explain relevant native Claude Code capabilities and evidenced limitations, illustrate the development scenarios, and establish the potential relevance to code quality using literature. Verify the actual version/configuration and distinguish general LLM evidence from Claude Code-specific evidence. These categories are an agreed working framework, not established defects or confirmed treatment capabilities.
 
+### 1.2.3 Empirical Research Gap — structure aligned; evidence pending, 3 December 2026
+
+The primary intended contribution is empirical evidence about the combined context management and memory retention treatment in production frontend development; the technical artifact supports that evaluation. Technical novelty is secondary and must not be claimed without evidence.
+
+Assess the literature along three dimensions: (1) mechanisms investigated, including whether the two focal mechanisms are evaluated jointly; (2) study setting, including benchmarks, isolated programming tasks and production development; and (3) evaluation measures, including the applicability of code quality measures. These dimensions are search directions, not established gaps.
+
+| Paragraph | Agreed direction |
+| --- | --- |
+| P1 | Introduce representative studies and their actual contributions and findings. |
+| P2 | Compare mechanisms, study settings, research designs and outcome measures using a concise evidence-backed table. |
+| P3 | State only the specific research gap supported by the reviewed literature, acknowledging relevant counterexamples and the limits of the search. |
+| P4 | Explain how the present empirical comparison addresses the supported gap and transition to research objectives. |
+
+Planned figure/table: representative-study comparison table and, if useful, a concise problem–gap–research direction figure. Avoid duplicating the more comprehensive Chapter 2 literature synthesis.
+
+Status: structural direction agreed; substantive gap pending dedicated literature investigation. Do not assert that no comparable research exists. Conduct the investigation separately from the chapter restructuring discussion; store verified sources, comparison matrix, candidate gap wording, counterevidence and remaining uncertainties in a separate research note on the same branch, then reconcile this section and Chapter 2. Continue structural review provisionally without treating the gap as established. Revisit the title, objectives, questions or methodology if the evidence requires a change.
+
 ### Planned figures and tables
 
 - 1.2.1: conceptual information acquisition and use diagram, distinguishing retrieval/selection/loading from utilization. Do not represent it as a verified Claude Code internal pipeline.
@@ -174,7 +191,7 @@ Specific problem claims, actual native behavior and supporting evidence still re
 
 ## Section-level requirements
 
-Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned; specific problem claims and evidence remain under discussion. Remaining introduction sections are pending discussion.
+Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned; specific problem claims and research gap evidence remain pending verification. The empirical gap will be investigated separately. Remaining introduction sections are pending discussion.
 
 ## Changes required
 
