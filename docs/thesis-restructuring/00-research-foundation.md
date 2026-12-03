@@ -56,6 +56,33 @@ Context management concerns the availability of information for current executio
 
 The working definitions are conceptual, not yet literature-backed operational definitions. Do not restrict memory retention to a particular session boundary or implementation technique at this stage. The actual intra-session, cross-session and cross-task coverage must be established from the experimental implementation. Chapter 2 should substantiate the definitions with literature and Chapter 4 should describe the actual mechanisms.
 
+## 0.3 Baseline and Experimental Environment
+
+### Confirmed decisions — 3 December 2026
+
+Both conditions follow the same development workflow:
+
+1. Requirement understanding
+2. Technical document writing
+3. Implementation
+4. Testing
+5. Code review
+
+The development workflow is not the treatment. The difference is the agent harness environment in which the workflow is executed.
+
+| Element | Control condition | Treatment condition |
+| --- | --- | --- |
+| Coding agent | Claude Code CLI | Claude Code CLI |
+| Agent harness | Native agent harness (Claude Code CLI) | Agent harness with the context management and memory retention treatment, built on Claude Code CLI |
+| Development workflow | Same five stages | Same five stages |
+| Context management and memory retention | Native capabilities | Treatment mechanisms in addition to or modifying native capabilities, as specified by the implementation |
+
+Use "native agent harness" and "treatment agent harness" as working labels, defining the latter explicitly. The baseline is not assumed to lack context or memory capabilities.
+
+The intended comparison holds the development workflow constant while varying the harness environment. Workflow orchestration that implements context management or memory retention may be part of the treatment; unrelated changes in tools, validation, correction, review, or other capabilities must be controlled or accounted for. Identical stage names alone do not establish that these conditions are equivalent.
+
+The two environments should be isolated to avoid treatment-specific information or configuration leaking into the baseline. Exact configuration, workflow enforcement, treatment operations, and evidence of comparability remain to be reviewed in the methodology and experiment chapters. This record describes the agreed design, not verification of historical execution.
+
 ## Proposed direction
 
 | Element | Working position | Status |
@@ -65,8 +92,9 @@ The working definitions are conceptual, not yet literature-backed operational de
 | Research focus | Context management and memory retention | Confirmed scope |
 | Outcome measures | E2E test pass rate and defect density | Confirmed measures; operational definitions pending |
 | Research design | Quasi-experimental | Retained provisionally |
-| Baseline | Native Claude Code CLI | Retained provisionally |
-| Experimental condition | Agent harness built on Claude Code CLI | Technical boundary pending |
+| Baseline | Native agent harness (Claude Code CLI) | Confirmed |
+| Experimental condition | Treatment agent harness built on Claude Code CLI | Confirmed comparison; technical boundary pending |
+| Development workflow | Requirement understanding → technical document writing → implementation → testing → code review | Confirmed common workflow |
 | Analysis dimension | Task complexity | Pending review |
 | Participants | Previously proposed nine developers, excluding the researcher | Pending review |
 | Chapter structure | Separate experimental implementation/execution chapter | Pending confirmation |
