@@ -11,7 +11,18 @@ Following the supervisor discussion on 2 December 2026, narrow the research scop
 - Prioritize the central research argument before secondary background.
 - Distinguish confirmed decisions from proposals and unresolved questions.
 - Support substantive claims with evidence; do not assume positive experimental outcomes.
+- Treat figures and tables as a thesis-wide writing requirement, not optional decoration. Plan and include them wherever they communicate substantive information more clearly than prose alone.
 - Check cross-chapter alignment before rewriting. Do not merge into main without approval.
+
+## Thesis-wide figure and table requirements
+
+Supervisor feedback, recorded 3 December 2026: make extensive use of figures and tables throughout the thesis. Do not omit a useful visual or table simply because its content could also be expressed in prose.
+
+- During every section review, explicitly identify suitable figures and tables, their purpose, contents, required sources/data and placement. Record them in the section plan; explain when no visual is useful.
+- Use figures for architecture, workflows, information flows, research frameworks, experimental design and quantitative patterns; use tables for definitions, comparisons, variables, literature synthesis, measurement protocols and results.
+- Retain concise explanatory prose that introduces and interprets each figure or table. Do not replace the argument with visuals or duplicate every cell in prose.
+- Number figures and tables consistently, provide descriptive captions, refer to them in the text, and cite sources or indicate adaptation where necessary. Use verified data only and preserve readability and confidentiality.
+- During final review, check each chapter for missing planned figures/tables, accuracy, legibility, consistency and alignment with the research scope.
 
 ## Review sequence
 
@@ -36,6 +47,7 @@ The chapter numbering and titles from Chapter 4 onward are provisional, subject 
 - Section-level Requirements (key arguments, content boundaries, and cross-chapter alignment)
 - Changes Required
 - Evidence Required
+- Planned Figures and Tables (purpose, contents, placement, evidence/data and status)
 - Open Questions
 
 Record decisions at subsection level where applicable. Revisit earlier records when later decisions affect them.
