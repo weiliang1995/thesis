@@ -13,6 +13,7 @@ Align the title and each section of Chapter 1 with the agreed [research foundati
 - Code quality is evaluated using E2E test pass rate and defect density.
 - Use direct and consistent terminology. Agent harness engineering may be discussed as a broader field, but must not label the study.
 - Prioritize the main research argument over secondary background.
+- Apply the [thesis-wide figure and table requirements](README.md#thesis-wide-figure-and-table-requirements). Identify and include useful figures and tables in each subsection, with supporting explanatory prose.
 
 ## Review sequence (proposed)
 
@@ -62,7 +63,7 @@ Agreed paragraph-level direction — 3 December 2026:
 | P3 | Briefly explain the basic working mechanism of a coding agent: receiving instructions and context, reasoning about the task, using tools, observing results and continuing execution. | Keep the explanation at a conceptual level. Cite relevant sources; leave detailed agent mechanisms to Chapter 2. |
 | P4 | Briefly introduce the agent harness as the external environment supporting agent execution and transition to Section 1.1.2. | No detailed harness architecture or extended historical discussion here. |
 
-For P1, the frontend development stages can be explained through requirement understanding, technical document writing, implementation, testing and code review, consistent with the agreed study workflow, while acknowledging that other development processes may differ. A concise table or figure is optional if it helps explain the agent's role in each stage.
+For P1, the frontend development stages can be explained through requirement understanding, technical document writing, implementation, testing and code review, consistent with the agreed study workflow, while acknowledging that other development processes may differ. Include a concise table mapping each development stage to coding agent applications; support the table with explanatory prose.
 
 Evidence to obtain before drafting: relevant and dated adoption statistics with clearly defined populations and measures; sources supporting coding agent capabilities across development stages and the basic agent execution mechanism; verified descriptions of the team's use of coding agents. No numerical claims or literature references are confirmed by this planning record.
 
@@ -78,9 +79,34 @@ Agreed paragraph-level direction — 3 December 2026:
 
 Keep this subsection concise. The figure should locate the focal mechanisms within the overall harness; its accompanying text must explain the layers and their relationship to the research scope. The final figure and references are pending verification.
 
+### 1.1.3 Context Management and Memory Retention
+
+Agreed paragraph-level direction — 3 December 2026:
+
+| Paragraph | Main content | Boundary |
+| --- | --- | --- |
+| P1 | Define context management; explain selection, organization, loading and updating of information such as requirements, codebase, API documentation and coding standards. Explain how information needs can vary by development stage. | Use a concise coding example; support substantive claims with literature. |
+| P2 | Define memory retention; explain preservation and recovery of information acquired during development, such as decisions, task progress and requirement clarifications, for subsequent use. | Leave detailed techniques such as RAG, vector databases, context compaction and persistence implementations to Chapter 2. |
+| P3 | Explain the relationship between the two mechanisms: retained information may become an input to context management, and relevant information is supplied to the coding agent during execution. | Include a conceptual information-flow figure; do not present it as the actual treatment architecture or evidence of an effect. |
+| P4 | Explain the potential relevance of the mechanisms to code quality, using concrete examples of incomplete context or unretained decisions and their possible consequences. Lead into the problem statement. | Support claims with evidence, avoid assuming causation or improvement, and leave formal problem justification and research gaps to later sections. |
+
+### Planned figures and tables — Section 1.1
+
+| Section | Type | Planned content | Purpose and evidence |
+| --- | --- | --- | --- |
+| 1.1.1 P1 | Table | Development stages and coding agent applications | Explain the scope of agent usage; substantiate capabilities with relevant sources. |
+| 1.1.1 P1 | Chart, where suitable data exist | Coding agent adoption or usage frequency | Visualize verified survey data with population, date, and measure; do not conflate general AI adoption with coding agent adoption. |
+| 1.1.1 P3 | Figure | Basic coding agent execution loop | Explain agent interaction with tools and feedback; cite or adapt an appropriate source. |
+| 1.1.2 P2 | Figure | Six-layer agent harness architecture, highlighting focal mechanisms | Locate the study within the harness; verify layer definitions and source. |
+| 1.1.3 P1–P2 | Table | Context management and memory retention: responsibilities, information and examples | Clarify the distinction without treating mechanisms as independent. |
+| 1.1.3 P3 | Figure | Information flow between context management, coding agent and memory retention | Explain their relationship; identify as a conceptual illustration. |
+| 1.1.3 P4 | Table | Potential context/memory issues and possible code quality consequences | Motivate the study without asserting unsupported causal relationships; substantiate examples. |
+
+All visual items are planned, not yet drawn or populated with verified data. Retain explanatory prose and avoid unnecessary duplication between figures and tables. Formal numbering, captions and sources will be assigned during drafting.
+
 ## Section-level requirements
 
-Pending detailed discussion of Section 1.1.3 and the remaining sections.
+Section 1.1 paragraph-level direction is aligned. Remaining introduction sections are pending discussion.
 
 ## Changes required
 
