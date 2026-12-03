@@ -1,6 +1,6 @@
 # Phase 2 — Literature Review
 
-Status: In discussion
+Status: Structure and narrative aligned; evidence, final visuals and cross-chapter verification pending
 
 ## Purpose
 
@@ -235,9 +235,31 @@ Use the existing reference index and literature review sources as candidate evid
 
 The section and subsection structure and empirical emphasis are agreed. Individual paper selection, paragraph-level detail, final figures/tables and source verification are deferred to the writing phase. Keep the research focus on the joint intervention and the two selected quality measures; do not introduce new research objectives.
 
+## 2.4 Literature Synthesis — direction and visual plan agreed, 3 December 2026
+
+The researcher accepted the synthesis plan. Keep this section concise and do not divide it into further subsections. Integrate the arguments and evidence already reviewed rather than introducing new technical concepts or independent research claims. The section should lead directly into Chapter 3.
+
+| Paragraph | Focus | Content direction |
+| --- | --- | --- |
+| P1 | Synthesis of mechanisms | Integrate Section 2.1: summarise the relevant challenges in information retrieval, selection, organisation, loading, preservation, recovery and utilisation; distinguish guidance, enforcement and actual utilisation. |
+| P2 | Synthesis of empirical evidence | Integrate Section 2.3: summarise reported benefits, null or adverse findings, conditions of effectiveness and limitations of existing approaches. Distinguish empirical findings from engineering recommendations and identify the unresolved evidence relevant to the present study. |
+| P3 | Research rationale | Relate these findings to production frontend development in the study setting, including the domain-specific importance of code quality discussed in Section 2.2. Justify investigating context management and memory retention jointly through a native versus treatment agent harness comparison. Reconcile the rationale with the empirical research gap in Chapter 1. Do not claim an absence of prior studies or novelty without verified evidence, and do not assume the treatment is effective. |
+| P4 | Evaluation direction | Reconnect to the measurement rationale and boundaries in Section 2.2: E2E test pass rate and defect density provide complementary evidence of selected aspects of code quality. Explain how the comparison leads into the methodology without claiming overall software quality improvement, measured information utilisation, or independent effects of the two mechanisms. |
+
+### Planned synthesis figure
+
+Place a conceptual synthesis figure near the end of Section 2.4, supported by concise explanatory prose. Show the relationship between:
+- Section 2.1: information management mechanisms and challenges, including the information lifecycle.
+- Section 2.2: potential code quality consequences, evaluation methods and measurement rationale.
+- Section 2.3: existing approaches, empirical findings and limitations.
+- Section 2.4: rationale for a context-specific empirical evaluation in production frontend development.
+- Chapter 3: the joint context management and memory retention intervention (native versus treatment agent harness), evaluated using E2E test pass rate and defect density.
+
+Use connecting lines to represent the logical synthesis of the literature and transition into research methodology, not established causal effects or a guaranteed improvement in either measure. Label the two mechanisms as components of a joint intervention, not independently evaluated treatment factors. This is an original conceptual synthesis based on the reviewed literature; cross-reference and cite the supporting sources as appropriate. Final figure rendering, numbering and source verification are deferred to the writing phase.
+
 ## Agreed overall chapter structure — 3 December 2026
 
-The researcher accepted the four-section division of responsibilities. Sections 2.1–2.3 have agreed working structures and content directions; Section 2.4 is agreed at section level only, with its synthesis plan still to be reviewed.
+The researcher accepted the four-section division of responsibilities. Sections 2.1–2.4 have agreed working structures and content directions, including the synthesis plan. Detailed source verification, final visuals and cross-chapter alignment remain pending before manuscript rewriting.
 
 | Section | Title | Distinct responsibility |
 | --- | --- | --- |
@@ -258,4 +280,4 @@ Use existing Chapter 2 sources and the [candidate reference index](research-gap-
 - Section 2.2 overall direction is accepted; verify detailed evidence and visual selection during drafting.
 - Verify the evidence and final visual requirements for 2.1.2 during drafting.
 - Section 2.3 structure and empirical focus are agreed; verify individual studies, numerical evidence, and final visuals during drafting.
-- Confirm the synthesis plan for 2.4.
+- Section 2.4 synthesis plan is agreed; verify its claims against the reviewed evidence and align its final figure and transition with Chapter 3 during drafting.
