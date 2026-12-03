@@ -14,6 +14,7 @@ Based on the researcher's account of the supervisor discussion on 2 December 202
 - Evaluate code quality using E2E test pass rate and defect density.
 - Remove delivery efficiency and token consumption from the primary research outcomes.
 - Prioritize central research arguments before secondary technical background.
+- Use figures and tables extensively across all chapters wherever they clarify substantive content, as required by the supervisor. Plan them at subsection level, retain explanatory prose, and follow the [thesis-wide visual requirements](README.md#thesis-wide-figure-and-table-requirements).
 
 ## 0.1 Research Positioning
 
@@ -157,7 +158,8 @@ Avoid unnecessary compound terms (e.g. harness-based context management, LLM-pow
 | Element | Working position | Status |
 | --- | --- | --- |
 | Research domain | Coding agent | Working terminology |
-| Engineering approach | Agent harness engineering | Confirmed role |
+| Implementation environment | Agent harness | Confirmed role |
+| Broader field | Agent harness engineering | Background discussion only |
 | Research scope | Production frontend development | Confirmed terminology |
 | Experimental context | Frontend development for a production trading system | Study setting |
 | Research focus | Context management and memory retention | Confirmed scope |
