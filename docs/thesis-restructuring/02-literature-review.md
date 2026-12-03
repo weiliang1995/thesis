@@ -17,9 +17,9 @@ Align Chapter 2 with the [research foundation](00-research-foundation.md), [Chap
 
 | Section | Working title | Purpose |
 | --- | --- | --- |
-| 2.1.1 | Agent Harness | Introduce the harness directly, its role, architecture and representative engineering practices; locate context management and memory retention within it. |
+| 2.1.1 | Agent Harness | Introduce the harness directly, its role, architecture, runtime interaction mechanism and representative engineering practices; locate context management and memory retention within it. |
 | 2.1.2 | Prompt and Context Engineering | Explain the roles of instructions and information within the harness, why the existence of a harness alone does not ensure suitable task instructions or context, and the relationships among these engineering concerns. |
-| 2.1.3 | Coding Agent Execution Model | Explain the relevant model and agent execution mechanisms behind these concerns and transition to the two focal mechanisms. |
+| 2.1.3 | Coding Agent Execution Model | Explain the relevant model-level and agent execution principles behind these concerns, referring back to the sequence diagram in 2.1.1 rather than repeating the runtime explanation; transition to the two focal mechanisms. |
 
 Avoid presenting these engineering approaches as mutually exclusive or as a hierarchy of guaranteed improvements. Do not repeat Chapter 1's introductory definitions at length. Replace the extended email example with concise development examples where useful. Detailed paragraph plans and visuals remain subject to subsection review.
 
@@ -28,9 +28,10 @@ Avoid presenting these engineering approaches as mutually exclusive or as a hier
 | Paragraph | Focus | Content direction |
 | --- | --- | --- |
 | P1 | Definition and role | Open directly with the agent harness and its relationship to the LLM and coding agent. Explain that Claude Code already provides a native harness and that its execution environment can be configured or extended. Introduce the conceptual relationship figure. |
-| P2–P3 | Existing engineering practices | Synthesise the representative accounts of Mitchell Hashimoto, Anthropic, OpenAI and LangChain, comparing design concerns, mechanisms, reported evidence and limitations. Distinguish engineering reports from peer-reviewed research and verify claims against original sources. |
-| P4–P5 | Harness architecture | Present the six-layer framework used in the existing Trade-Harness design: Information Boundary; Tool System; Execution Orchestration; Memory and State; Evaluation and Observability; Constraints, Validation and Recovery. Briefly explain each layer, with greater emphasis on Information Boundary and Memory and State and their relationship to context management and memory retention. These mechanisms may span layers. |
-| P6 | Remaining engineering challenges | Explain why the presence of a harness does not ensure that instructions are appropriate, relevant information is available or information is retained. Transition to prompt and context engineering without implying that the engineering approaches are mutually exclusive. |
+| P2 | Representative runtime interaction | Immediately after the static environment figure, introduce the sequence diagram using the illustrative task "Fix the login issue". Explain repeated model calls, tool execution, observations and context/state updates as the working mechanism of the same harness environment. |
+| P3–P4 | Existing engineering practices | Synthesise the representative accounts of Mitchell Hashimoto, Anthropic, OpenAI and LangChain, comparing design concerns, mechanisms, reported evidence and limitations. Distinguish engineering reports from peer-reviewed research and verify claims against original sources. |
+| P5–P6 | Harness architecture | Present the six-layer framework used in the existing Trade-Harness design: Information Boundary; Tool System; Execution Orchestration; Memory and State; Evaluation and Observability; Constraints, Validation and Recovery. Briefly explain each layer, with greater emphasis on Information Boundary and Memory and State and their relationship to context management and memory retention. These mechanisms may span layers. |
+| P7 | Remaining engineering challenges | Explain why the presence of a harness does not ensure that instructions are appropriate, relevant information is available or information is retained. Transition to prompt and context engineering without implying that the engineering approaches are mutually exclusive. |
 
 Keep this subsection concise and literature-led. The six-layer framework is the project's conceptual design, not a universally accepted taxonomy; verify its provenance and clearly label its status. Do not present the actual treatment implementation here; reserve implementation details for the experiment chapter. Neither the architecture nor the reported practices establish that the treatment improves code quality.
 
@@ -39,10 +40,11 @@ Keep this subsection concise and literature-led. The six-layer framework is the 
 | Placement | Type | Content and purpose |
 | --- | --- | --- |
 | P1 | Figure | **Conceptual relationship between a coding agent, its harness and the LLM.** Static environment diagram: show the harness as an enclosing execution environment around the LLM, with representative functional components. Do not use arrows, workflow lines or a middleware-style pipeline. |
-| P2–P3 | Table | **Representative agent harness engineering practices.** Compare source, engineering focus, mechanisms, reported evidence and limitations. Populate with verified original-source evidence. |
-| P4–P5 | Figure | **Six-layer agent harness architecture.** Display all six named layers and highlight the primary relationships of context management to Information Boundary and memory retention to Memory and State. Avoid implying an exclusive one-to-one mapping or a sequential execution pipeline. Identify the framework's provenance and retain concise explanatory prose. |
+| P2 | Figure | **Representative execution sequence of a coding agent within an agent harness.** Place immediately after the static architecture explanation in 2.1.1; show the iterative model–tool interaction and context/state updates. |
+| P3–P4 | Table | **Representative agent harness engineering practices.** Compare source, engineering focus, mechanisms, reported evidence and limitations. Populate with verified original-source evidence. |
+| P5–P6 | Figure | **Six-layer agent harness architecture.** Display all six named layers and highlight the primary relationships of context management to Information Boundary and memory retention to Memory and State. Avoid implying an exclusive one-to-one mapping or a sequential execution pipeline. Identify the framework's provenance and retain concise explanatory prose. |
 
-Both figures remain required: the conceptual environment diagram establishes the system boundary and the six-layer architecture diagram explains internal functional responsibilities. An additional sequence diagram is required for the runtime explanation, as agreed below. Use a consistent conceptual representation with Chapter 1 and avoid duplicating lengthy explanations. Figure numbering, source attribution and final drawings are pending the writing phase.
+All three figures and the comparison table are required in 2.1.1. Place the conceptual environment diagram and sequence diagram together so that the reader can understand the composition and working mechanism of the same system without waiting for another subsection. The six-layer architecture diagram subsequently explains functional responsibilities. Use a consistent conceptual representation with Chapter 1 and avoid duplicating lengthy explanations. Figure numbering, source attribution and final drawings are pending the writing phase.
 
 #### Confirmed visual design decision — static environment versus runtime interaction (3 December 2026)
 
@@ -56,7 +58,7 @@ The researcher explicitly rejected depicting the agent harness as a single middl
 - Distinguish the LLM from harness code, storage and execution capabilities. Only relevant instructions, selected context, tool specifications and retrieved information may enter the model input; the actual execution logic, tools, permission checks and persistence services are not themselves inserted into the prompt.
 - Ground the conceptual representation in the broad model-plus-harness framing discussed in Vivek Trivedy's [The Anatomy of an Agent Harness](https://www.langchain.com/blog/the-anatomy-of-an-agent-harness). Verify the source and attribution before finalising the figure. Do not represent the illustration as the exact internal architecture of Claude Code.
 
-**Figure B — Representative execution sequence of a coding agent within an agent harness (provisionally 2.1.3).**
+**Figure B — Representative execution sequence of a coding agent within an agent harness (2.1.1, immediately following Figure A).**
 
 - Use a UML-style sequence diagram, not a static architecture diagram or a fixed linear flowchart. Time progresses downwards, with a loop fragment for repeated model/tool interaction and an alternative or exit fragment for task completion.
 - Participants: User, Agent Harness (runtime/orchestration), LLM, and Tools/Development Environment. Memory Store may be represented by a separate lifeline if this improves clarity, otherwise show persistence and retrieval as harness operations.
@@ -90,7 +92,7 @@ sequenceDiagram
     H-->>U: Return result
 ```
 
-Treat all figure titles and numbers as provisional. The sequence diagram is provisionally assigned to 2.1.3 to distinguish the system definition in 2.1.1 from the execution-model explanation; confirm its exact placement during the subsection review. Do not omit the six-layer architecture figure or the representative practices comparison table. The figure plan is agreed; production drawings and manuscript changes are deferred until the writing phase.
+Treat all figure titles and numbers as provisional. The researcher confirmed that both the static environment diagram and the dynamic sequence diagram belong together in 2.1.1. This supersedes the earlier provisional placement in 2.1.3. Section 2.1.3 should refer back to these figures and explain underlying principles only as needed; it must not repeat the runtime walkthrough. Do not omit the six-layer architecture figure or the representative practices comparison table. The figure plan is agreed; production drawings and manuscript changes are deferred until the writing phase. Paragraph numbering is a planning guide, not a rigid manuscript requirement; keep the runtime explanation concise.
 
 ## Remaining chapter structure — provisional
 
