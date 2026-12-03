@@ -18,7 +18,7 @@ Align Chapter 2 with the [research foundation](00-research-foundation.md), [Chap
 | Section | Working title | Purpose |
 | --- | --- | --- |
 | 2.1.1 | Agent Harness | Introduce the harness directly, its role, architecture, runtime interaction mechanism and representative engineering practices; locate context management and memory retention within it. |
-| 2.1.2 | Prompt and Context Engineering | Explain the roles of instructions and information within the harness, why the existence of a harness alone does not ensure suitable task instructions or context, and the relationships among these engineering concerns. |
+| 2.1.2 | Prompt and Context Engineering | Explain why additional harness engineering may be warranted beyond prompt design and context provision within a native harness; review their roles, evidence, limitations and relationships without presuming superiority. |
 | 2.1.3 | Coding Agent Execution Model | Explain the relevant model-level and agent execution principles behind these concerns, referring back to the sequence diagram in 2.1.1 rather than repeating the runtime explanation; transition to the two focal mechanisms. |
 
 Avoid presenting these engineering approaches as mutually exclusive or as a hierarchy of guaranteed improvements. Do not repeat Chapter 1's introductory definitions at length. Replace the extended email example with concise development examples where useful. Detailed paragraph plans and visuals remain subject to subsection review.
@@ -94,6 +94,23 @@ sequenceDiagram
 
 Treat all figure titles and numbers as provisional. The researcher confirmed that both the static environment diagram and the dynamic sequence diagram belong together in 2.1.1. This supersedes the earlier provisional placement in 2.1.3. Section 2.1.3 should refer back to these figures and explain underlying principles only as needed; it must not repeat the runtime walkthrough. Do not omit the six-layer architecture figure or the representative practices comparison table. The figure plan is agreed; production drawings and manuscript changes are deferred until the writing phase. Paragraph numbering is a planning guide, not a rigid manuscript requirement; keep the runtime explanation concise.
 
+### 2.1.2 Prompt and Context Engineering — narrative and paragraph plan agreed in principle, 3 December 2026
+
+The central argument is why additional harness engineering may be warranted when developers can already formulate prompts and supply context within a native agent harness. After explaining what a harness is and how it works in 2.1.1, ask whether task instructions alone, or instructions together with relevant context, can address the practical development requirements. Do not simply reuse the previous chronological introduction to prompt and context engineering.
+
+| Paragraph | Focus | Content direction |
+| --- | --- | --- |
+| P1 | Rationale for additional harness engineering | Refer to the execution sequence in 2.1.1. Ask whether better instructions or additional context within the existing native harness may suffice; do not confuse the existence of a harness with the rationale for extending it. |
+| P2–P3 | Prompt engineering and limitations | Briefly define the approach, review representative methods and empirical findings, and explain the distinction between clear instructions and the availability of relevant task information. Use the same illustrative login issue rather than introducing an unrelated example. |
+| P4–P5 | Context engineering and limitations | Review information provision, relevance, completeness, organisation and dynamic changes during execution, using representative literature and evidence. Distinguish static context provision from runtime information management without treating all context engineering as static. Leave detailed context management and memory retention approaches for their dedicated sections. |
+| P6 | Rationale for harness engineering | Synthesise the relationship: prompt and context engineering remain important, and harness engineering can integrate these concerns with execution, tools, state and feedback. Do not assume that additional mechanisms are universally necessary or superior, or that they improve code quality before evaluation. |
+
+#### Planned table and figure
+
+Use a comparison table covering primary concern, representative approaches, reported benefits, limitations and relationship to coding agent execution for prompt engineering, context engineering and harness engineering. Populate evidence from verified sources. Refer back to the sequence diagram in 2.1.1. A supplementary conceptual diagram may be considered only if it adds explanatory value beyond the existing diagrams and table; avoid a linear hierarchy implying that one approach replaces another. Final visual and source details remain pending the drafting review.
+
+The placement of any underlying model principles and the transition to the two focal mechanisms depend on the forthcoming decision about 2.1.3.
+
 ## Remaining chapter structure — provisional
 
 Review each section sequentially. Context management, memory retention, code quality evaluation and literature synthesis are candidate subsequent sections; exact structure and subsection titles are not yet agreed. Delivery efficiency and token consumption are no longer primary research outcomes.
@@ -104,5 +121,6 @@ Use existing Chapter 2 sources and the [candidate reference index](research-gap-
 
 ## Open questions
 
-- Confirm the paragraph-level structure and visual plan for 2.1.2 and 2.1.3.
+- Review whether 2.1.3 still warrants a standalone subsection after relocating the agent execution sequence to 2.1.1; confirm the placement of any remaining model-level principles.
+- Verify the evidence and final visual requirements for 2.1.2 during drafting.
 - Confirm the remaining subsections and their content boundaries sequentially.
