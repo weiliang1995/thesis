@@ -39,7 +39,31 @@ Proposed selection principle (pending researcher confirmation): prefer experienc
 
 The two-developer sample is an accepted design direction, not an established statistically adequate sample size. Justify practical feasibility, task counts and repeated observations within developers; distinguish the task-level unit of observation from the number of independent participants. Verify actual participant identities (anonymised), selection process and historical data availability. Do not retrospectively represent a changed sample as a prospective decision if data have already been collected.
 
-Revisit the existing task selection, complexity criteria (anticipated scope, dependencies and uncertainty assessed before implementation), and allocation balancing within developer and complexity level. Confirm the actual criteria and implementation before finalising. Task complexity remains an analysis dimension, not an intervention.
+Revisit the existing task selection and allocation balancing within developer and complexity level. Task complexity remains an analysis dimension, not an intervention.
+
+### Task complexity classification — retained, 4 December 2026
+
+The researcher confirmed retaining the original classification in [the existing Section 3.1.2](../../chapters/ch03-research-methodology/3.1.2-task-selection-classification-and-developer-assignment.md), based on anticipated scope, cross-module or system dependencies, and uncertainty, assessed by the technical lead before implementation and study-condition assignment. The requirement is to strengthen the methodological justification, not introduce a new scoring algorithm or time thresholds.
+
+| Complexity level | Existing task characteristics |
+| --- | --- |
+| Simple | Clear scope, localised changes, and relatively low dependencies and uncertainty. |
+| Medium | Multiple related changes or some dependency handling. |
+| Complex | Coordination across multiple modules or systems, or high uncertainty. |
+
+These characteristics inform a holistic expert judgement rather than mandatory conjunctive conditions, numeric weights or a validated universal scale. The categories are ordinal, study-specific operational definitions. The classification should not be recalculated from realised development time, E2E results, defect density or other post-treatment observations. Retain common assessment criteria across conditions and the intended balancing within developer and complexity level, subject to confirmation of actual allocation.
+
+### Evidence supporting the classification
+
+- Wood, R. E. (1986). [Task complexity: Definition of the construct](https://doi.org/10.1016/0749-5978(86)90044-0). Organizational Behavior and Human Decision Processes, 37(1), 60–82. The component, coordinative and dynamic dimensions provide a theoretical rationale for considering the constituent parts, coordination demands and changing conditions of tasks. Relate these to scope, dependencies and relevant aspects of uncertainty without asserting that uncertainty is identical to dynamic complexity or that the paper specifies the present three categories.
+- Jørgensen, M. (2004). [A review of studies on expert estimation of software development effort](https://www.sciencedirect.com/science/article/pii/S0164121202001565). Journal of Systems and Software. Supports structured, domain-informed expert estimation, including explicit justification, checklists, historical task information and consideration of uncertainty. Effort estimation is not identical to task complexity; this is methodological support for expert judgement, not validation of the proposed scale.
+- Wang, A. I., and Arisholm, E. (2009). [The effect of task order on the maintainability of object-oriented software](https://www.sciencedirect.com/science/article/abs/pii/S0950584908000505). Information and Software Technology, 51(2), 293–305. Direct empirical software engineering precedent: task difficulty was assessed a priori using the number and complexity of affected classes and estimated task time. Their setting and difficulty classification differ from this study; do not imply adoption of their exact classification or a validated equivalence between categories.
+- Rein, P., Beckmann, T., Krebs, E., Mattis, T., and Hirschfeld, R. (2023). [Too Simple? Notions of Task Complexity used in Maintenance-based Studies of Programming Tools](https://doi.org/10.1109/ICPC58990.2023.00040). ICPC, 254–265. The authors derive factors from 23 selected and 39 surveyed programming-tool studies and adapt a task complexity model to maintenance tasks. Supports explicit multidimensional assessment and acknowledgement that complexity cannot be fully controlled.
+- Tanveer, B., Guzmán, L., and Engel, U. M. (2017). [Effort estimation in agile software development: Case study and improvement framework](https://doi.org/10.1002/smr.1862). Journal of Software: Evolution and Process, 29, e1862. Industrial case study with three SAP agile teams, two observations and eleven interviews. Reports that developer experience/knowledge and complexity and impact of changes influence estimates and their accuracy. Supplementary practical evidence for domain-aware expert assessment, including its limitations.
+
+The publication descriptions and accessible abstracts/excerpts were checked on 4 December 2026; inspect full texts and exact relevant passages before final drafting. The papers justify assessment dimensions and methodology, not empirical validation of this specific three-level rubric. 
+
+For 3.2, explain the rationale for complexity stratification, literature supporting task characteristics and expert judgement, the unchanged classification table and actual assessment procedure. Document the lead's relevant experience, timing and available Jira/requirement records supporting the classifications. Where feasible, record brief classification rationales and review consistency independently or against representative historical tasks; only report procedures actually performed. Do not invent inter-rater agreement, retrospective classifications or prospective records. Acknowledge residual within-category differences and subjective misclassification under threats to validity.
 
 ## 3.3 Research Variables and Experimental Controls — agreed initial inventory
 
@@ -99,7 +123,7 @@ Chapter 3 defines and justifies the intended design, participant/task selection,
 ## Open questions and next review
 
 - Start with 3.1: justification of quasi-experimental design and causal wording; verify the actual assignment procedure and study period.
-- 3.2: confirm the proposed participant selection principle, actual eligibility and experience/tenure, sample justification, task eligibility and complexity classification.
+- 3.2: confirm the proposed participant selection principle, actual eligibility and experience/tenure, sample justification, task eligibility and allocation. Existing complexity categories are retained; verify supporting full-text literature and evidence of actual assessment procedure and consistency.
 - 3.3: specify the five control variables, common testing/review protocol, sandbox comparability and intervention fidelity. Resolve whether differential retry enforcement or other non-treatment differences undermine attribution.
 - 3.4–3.5: measurement checkpoints agreed; confirm test-script validation, report and snapshot traceability, QA-handoff changed LOC, attributable defect counting, observation windows, data preparation, analysis and handling of repeated observations. Decide whether post-fix retesting is a mandatory common development protocol.
 - 3.6: confirm mitigation, research bias and ethics/confidentiality requirements.
