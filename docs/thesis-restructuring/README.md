@@ -35,7 +35,7 @@ Supervisor feedback, recorded 3 December 2026: make extensive use of figures and
 | 0 | Research Foundation | [00-research-foundation.md](00-research-foundation.md) | Aligned |
 | 1 | Introduction | [01-introduction.md](01-introduction.md) | Structure aligned; verification pending |
 | 2 | Literature Review | [02-literature-review.md](02-literature-review.md) | Structure aligned; verification pending |
-| 3 | Research Methodology | 03-research-methodology.md | Pending |
+| 3 | Research Methodology | [03-research-methodology.md](03-research-methodology.md) | Structure agreed; detailed review in progress |
 | 4 | Experiment | 04-experiment.md | Pending |
 | 5 | Results and Discussion | 05-results-and-discussion.md | Pending |
 | 6 | Conclusion | 06-conclusion.md | Pending |
