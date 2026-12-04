@@ -131,7 +131,7 @@ Use **production frontend development** to describe the research scope. Avoid "e
 
 The focal treatment is context management and memory retention, evaluated using E2E test pass rate and defect density. Delivery efficiency, token consumption, independent effects of other harness mechanisms, comparisons across models or coding agents, and unmeasured code quality attributes are outside the primary research scope. The two treatment components are not evaluated independently. Other mechanisms may be described when needed to explain the implementation or validity of the comparison.
 
-The participant sample, experimental duration, task complexity classification and generalisability limits remain subject to the methodology review. Findings from the actual study setting should not be generalised to all production frontend development without supporting evidence.
+The researcher confirmed two experienced participants on 4 December 2026, excluding the researcher; the earlier provisional nine-developer sample is superseded. Eligibility, actual participant selection, sample justification, experimental duration, task complexity classification and generalisability limits remain subject to the [methodology review](03-research-methodology.md). Findings from the actual study setting should not be generalised to all production frontend development without supporting evidence.
 
 ## 0.6 Terminology
 
@@ -180,7 +180,7 @@ Avoid unnecessary compound terms (e.g. harness-based context management, LLM-pow
 | Development workflow | Requirement understanding → technical document writing → implementation → testing → code review | Confirmed common workflow |
 | Independent variable | Context management and memory retention (combined treatment) | Confirmed direction |
 | Analysis dimension | Task complexity | Retained; classification and analysis pending |
-| Participants | Previously proposed nine developers, excluding the researcher | Pending review |
+| Participants | Two experienced developers, excluding the researcher | Number agreed 4 December 2026; eligibility, selection and sample justification pending |
 | Chapter structure | Chapter 3: Research Methodology; Chapter 4: Experiment (implementation and execution); Chapter 5: Results and Discussion | Working structure accepted; supervisor/programme format verification pending |
 
 ## Changes required
@@ -207,7 +207,7 @@ The researcher reviewed the eight original questions in this document. Record th
 | 3. Combined treatment and attribution | Joint-treatment scope confirmed; implementation and attribution deferred | Evaluate the two mechanisms together, not their independent effects. The design justification and attribution limits belong in Chapter 3; operational implementation belongs in Chapter 4. |
 | 4. Baseline and treatment isolation | Deployment direction confirmed | Native Claude Code CLI versus Claude Code CLI configured with the treatment within a fully isolated sandbox. Actual isolation, prevention of leakage and comparability require documentation and verification in Chapters 3 and 4. |
 | 5. Title, problem statement, objectives and research questions | Addressed in Chapter 1 planning | Refer to [01-introduction.md](01-introduction.md) for the aligned structure and working wording. The outstanding cause-and-effect wording question remains open there pending review of the design. |
-| 6. Task complexity and participant sample | Deferred to Chapter 3 | Review the existing manuscript's classifications, sample and analysis rather than assume they have been finalised for the restructured study. |
+| 6. Task complexity and participant sample | Participant number agreed; details deferred to Chapter 3 | Retain two experienced developers instead of the earlier provisional nine. Confirm eligibility, selection and sample justification, and review task classification and analysis in [Chapter 3](03-research-methodology.md). |
 | 7. Outcome operationalisation and analysis | Deferred to Chapter 3 | Specify research design, measurement protocols, denominators, observation windows and analysis of E2E test pass rate and defect density. |
 | 8. Separate Experiment chapter | Working direction accepted | Chapter 4 covers experimental implementation and execution separately from methodology and results. The researcher's qualified agreement is not a formal confirmation of supervisor intent or programme requirements; verify these later. |
 
