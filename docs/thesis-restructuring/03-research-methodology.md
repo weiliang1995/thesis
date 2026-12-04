@@ -46,8 +46,8 @@ Revisit the existing task selection, complexity criteria (anticipated scope, dep
 | Type | Variable | Direction |
 | --- | --- | --- |
 | IV | Context management and memory retention | Combined intervention; native versus treatment agent harness |
-| DV1 | E2E test pass rate | Percentage of applicable specified test cases reported as passing |
-| DV2 | Defect density | Confirmed defects per KLOC of changed code |
+| DV1 | E2E test pass rate | Percentage of applicable specified cases passing in the final valid report of initial developer E2E testing, before business-code correction |
+| DV2 | Defect density | Confirmed attributable QA-discovered defects per KLOC of the submitted change |
 | CV | Development workflow | Same five development stages; distinguish treatment-related information operations from unrelated workflow changes |
 | CV | Tools | Comparable non-treatment tool inventory, versions, permissions and rules |
 | CV | Skills | Comparable non-treatment skill inventory, versions, configuration and usage rules |
@@ -61,6 +61,27 @@ Both conditions use Claude Code CLI; confirm relevant version and runtime config
 
 Preserve the relevant existing Jira, GitLab and task-specific JSON/E2E report measurement design as a starting point, not an assertion of verified data. Revisit comparable test coverage, correctness of agent-generated test scripts, defect eligibility/attribution and observation windows, changed LOC calculation, missing records and zero denominators. Primary analysis should address both RQs by task complexity, with sample sizes and developer-level breakdown as appropriate. The choice of statistical methods and treatment of clustered observations must be justified; do not assume independence or adequate power from task count alone. Preserve valid extreme observations and raw defect counts/change sizes. Review the four validity categories, research bias, selection bias, carryover, measurement fidelity and limitations of the small participant sample.
 
+### Agreed task-level measurement checkpoints — 4 December 2026
+
+The researcher clarified that the unit of analysis is a development task, not an individual prompt, model response, session or code-edit iteration. The two dependent variables intentionally measure different stages of the same task and need not refer to the same code snapshot.
+
+1. Complete requirement understanding, technical document writing and the initial business-code implementation under the assigned condition.
+2. At the initial developer self-testing stage (not QA testing), retain the first completed business-code version. Generate and execute E2E test code from the task's specified test cases. Permit the initial execution plus at most two additional correction/re-execution loops to correct errors in the test code only. Do not change business code, test-case requirements or expected outcomes during this measurement stage. Report unresolved failures rather than weakening assertions or changing business logic to obtain a pass.
+3. Record DV1 from the final valid report of this initial testing phase, including any permitted test-script corrections, using the applicable specified cases as the denominator. This is not necessarily the first raw test run. Preserve the report and identifiable business-code snapshot where feasible. Subsequent business-code fixes and further E2E results must not replace this measured value. Define handling of invalid or unavailable reports and unexecuted cases during the measurement review.
+4. After recording DV1, allow the normal investigation and correction of business-code defects, including agent/subagent-assisted fixes based on the test report. Subsequent E2E executions after business-code changes are permitted and do not enter DV1. Re-running affected E2E tests and relevant regression tests after fixes is a recommended engineering practice; whether this is a mandatory common protocol remains to be agreed. Both conditions must have comparable post-measurement correction, review and retesting capabilities and rules, except for justified focal treatment operations. Do not impose the initial three-execution measurement cap on the entire development workflow.
+5. Complete the normal development validation and code review, then submit the resulting code to QA. Record the identifiable QA-handoff change and its attributable changed LOC for the defect density denominator. Do not silently include later QA-driven fixes in the denominator for the original handoff.
+6. Record DV2 using distinct confirmed QA-discovered defects attributable to the task's submitted change within the agreed observation window, divided by the corresponding changed KLOC. Confirm the defect counting rule, handoff/version boundary, observation duration, data availability and treatment of repeated or reopened defects during the detailed review.
+
+| Measurement | DV1: E2E test pass rate | DV2: Defect density |
+| --- | --- | --- |
+| Measured artefact | First completed business-code implementation, held unchanged during initial developer E2E testing | Code submitted to QA after normal developer testing, correction and review |
+| Observation | Final valid report of the initial testing phase, at most three executions | Confirmed attributable defects discovered by QA in the defined observation window |
+| Business-code correction | Prohibited until the initial measurement has been recorded | Permitted before QA handoff |
+| Interpretation | Functional correctness of the initial implementation against specified test cases | Observed defects relative to the size of the submitted change |
+| Unit of analysis | Task | Task |
+
+The measurements provide complementary but stage-specific quality evidence. Post-measurement repair and validation can alter the final delivered quality; a difference in DV1 need not persist in DV2. Do not interpret their difference as a direct measure of rework, repair effectiveness, development efficiency or context utilisation. Ensure comparable test-case selection, test-script validation, initial retry limits and QA defect observation across conditions. Retain protocol deviations and distinguish measured initial implementation quality from the final quality after normal development correction. Actual execution, report provenance and version traceability must be established in Chapter 4.
+
 ## Chapter 3 and Chapter 4 boundary
 
 Chapter 3 defines and justifies the intended design, participant/task selection, control and measurement protocols, and analysis. Chapter 4 describes operational treatment mechanisms, actual sandbox and common configuration, actual experimental execution, data collection implementation, and deviations from the protocol. Chapter 3 may summarise the intervention sufficiently to define the comparison and cross-refer to Chapter 4 for implementation. Do not claim prospective controls were applied without supporting evidence.
@@ -70,7 +91,7 @@ Chapter 3 defines and justifies the intended design, participant/task selection,
 - 3.1: experimental design figure distinguishing study conditions and the joint intervention, without implying a proven causal relationship.
 - 3.2: anonymised participant characteristics and task complexity/assignment criteria tables; report observed allocations separately where appropriate.
 - 3.3: variable and control-condition comparison table; include a clear distinction between the focal treatment and common capabilities.
-- 3.4: measurement/data source table, formulas and issue-to-record linkage diagram if useful.
+- 3.4: measurement/data source table, formulas, and task-level timeline showing the initial developer E2E measurement checkpoint, subsequent business-code correction/retesting, QA handoff and defect observation; issue-to-record linkage diagram if useful.
 - 3.5: analysis workflow and metric-to-RQ alignment table where useful.
 - 3.6: threat/mitigation/residual limitation table if it improves clarity.
 - Final visual selection, data and placement remain subject to subsection review.
@@ -80,7 +101,7 @@ Chapter 3 defines and justifies the intended design, participant/task selection,
 - Start with 3.1: justification of quasi-experimental design and causal wording; verify the actual assignment procedure and study period.
 - 3.2: confirm the proposed participant selection principle, actual eligibility and experience/tenure, sample justification, task eligibility and complexity classification.
 - 3.3: specify the five control variables, common testing/review protocol, sandbox comparability and intervention fidelity. Resolve whether differential retry enforcement or other non-treatment differences undermine attribution.
-- 3.4–3.5: confirm measurement definitions, data sources, observation windows, data preparation, analysis and handling of repeated observations.
+- 3.4–3.5: measurement checkpoints agreed; confirm test-script validation, report and snapshot traceability, QA-handoff changed LOC, attributable defect counting, observation windows, data preparation, analysis and handling of repeated observations. Decide whether post-fix retesting is a mandatory common development protocol.
 - 3.6: confirm mitigation, research bias and ethics/confidentiality requirements.
 
 No manuscript changes or empirical results are asserted. The agreed structure is ready for section-by-section discussion.
