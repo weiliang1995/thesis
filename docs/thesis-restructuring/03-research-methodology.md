@@ -41,20 +41,9 @@ Proposed selection principle (pending researcher confirmation): prefer experienc
 
 The two-developer sample is an accepted design direction, not an established statistically adequate sample size. Justify practical feasibility, task counts and repeated observations within developers; distinguish the task-level unit of observation from the number of independent participants. Verify actual participant identities (anonymised), selection process and historical data availability. Do not retrospectively represent a changed sample as a prospective decision if data have already been collected.
 
-Revisit the existing task selection and allocation balancing within developer and complexity level. Task complexity remains an analysis dimension, not an intervention.
+### Task selection
 
-### Task distribution — confirmed by the researcher, 4 December 2026
-
-The two participating developers account for 74 tasks in total, distributed by complexity as follows:
-
-| Task complexity | Combined task count |
-| --- | ---: |
-| Simple | 44 |
-| Medium | 21 |
-| Complex | 9 |
-| **Total** | **74** |
-
-These are aggregate counts across both developers and experimental conditions, as supplied by the researcher. The allocation by developer and condition, and the number of valid observations available for each outcome measure, remain to be confirmed against the task-level records. Do not assume an equal allocation or complete measurement coverage from these totals.
+Retain the original task selection procedure as described in the existing Section 3.1.2, subject to verification against the actual study records. Tasks originate from normal production frontend development work rather than artificial benchmark tasks. Confirm the study period, Jira inclusion criteria and development completion status; report the actual selection process and distinguish task inclusion from availability of individual outcome measurements.
 
 ### Task complexity classification — retained, 4 December 2026
 
@@ -79,6 +68,37 @@ These characteristics inform a holistic expert judgement rather than mandatory c
 The publication descriptions and accessible abstracts/excerpts were checked on 4 December 2026; inspect full texts and exact relevant passages before final drafting. The papers justify assessment dimensions and methodology, not empirical validation of this specific three-level rubric. 
 
 For 3.2, explain the rationale for complexity stratification, literature supporting task characteristics and expert judgement, the unchanged classification table and actual assessment procedure. Document the lead's relevant experience, timing and available Jira/requirement records supporting the classifications. Where feasible, record brief classification rationales and review consistency independently or against representative historical tasks; only report procedures actually performed. Do not invent inter-rater agreement, retrospective classifications or prospective records. Acknowledge residual within-category differences and subjective misclassification under threats to validity.
+
+### Task assignment to developers — agreed, 4 December 2026
+
+Retain the existing operational assignment principle: the technical lead assigns tasks to developers according to the relevant business domain, estimated workload and team availability. The rationale is to preserve the normal production development process and avoid artificial task assignment that disrupts commercial delivery. Confirm actual practice before describing it as implemented.
+
+### Experimental condition allocation and rationale — agreed, 4 December 2026
+
+Use within-developer, complexity-balanced allocation as a descriptive term for the intended non-random allocation strategy, not as the name of a randomised design or a validated allocation algorithm. Following the existing Section 3.1.2, the technical lead allocates tasks to the native or treatment condition before implementation. Both developers undertake different tasks under both conditions. Within each developer and each pre-assessed complexity category (simple, medium and complex), aim to distribute tasks between the two conditions as evenly as practical. Prioritise balance within developer-by-complexity categories rather than an equal aggregate count alone. Operational requirements may prevent exact balance. Do not use observed code quality or other post-treatment outcomes to determine or revise the assigned condition.
+
+The rationale is threefold:
+
+- **Developer-related confounding:** having each developer work under both conditions reduces the risk of confounding condition with differences in developer experience, ability or familiarity with the trading system.
+- **Complexity-related confounding:** balancing allocation within each complexity category reduces the risk that one condition receives a disproportionate share of more difficult tasks.
+- **Ecological validity and practical feasibility:** non-random allocation accommodates normal business-domain ownership, workload and delivery constraints in the production environment, rather than disrupting routine work to impose a laboratory allocation procedure.
+
+These measures aim to improve comparability, not to establish equivalent tasks, eliminate selection bias or guarantee causal attribution. Tasks in the same complexity category may differ in domain, difficulty, dependencies and requirement clarity. Non-random assignment, residual imbalance, learning and carryover remain relevant threats; address the actual evidence and residual limitations in 3.6. Report actual assignment timing, rationale and deviations from the intended balance, where records are available. Do not claim a randomised or counterbalanced design without evidence.
+
+### Task distribution — confirmed by the researcher, 4 December 2026
+
+The two participating developers account for 74 tasks in total, distributed by complexity as follows:
+
+| Task complexity | Combined task count |
+| --- | ---: |
+| Simple | 44 |
+| Medium | 21 |
+| Complex | 9 |
+| **Total** | **74** |
+
+These are aggregate counts across both developers and experimental conditions, as supplied by the researcher. The allocation by developer and condition, and the number of valid observations available for each outcome measure, remain to be confirmed against the task-level records. Do not assume an equal allocation or complete measurement coverage from these totals.
+
+For the manuscript, present Section 3.2 in this order: participant selection and justification; task selection; task complexity classification and its supporting rationale; assignment to developers; allocation to experimental conditions and its rationale; actual task distribution. Include an actual developer-by-complexity-by-condition count table once verified; do not report illustrative balanced allocations as observed data.
 
 ## 3.3 Research Variables and Experimental Controls — agreed initial inventory
 
