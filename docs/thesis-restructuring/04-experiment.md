@@ -19,7 +19,7 @@ Document how the methodology established in [Chapter 3](03-research-methodology.
 | Section | Title | Responsibility |
 | --- | --- | --- |
 | 4.1 | Experimental Environment Setup | Describe the native environment as the reference, the Docker-based treatment environment and isolation/comparability of the two conditions. |
-| 4.2 | Context Management and Memory Retention Design | Explain the actual combined intervention, its information lifecycle, operational definitions and mechanisms. |
+| 4.2 | Information Management System Design | Explain the actual combined intervention, its information lifecycle, operational definitions and mechanisms. |
 | 4.3 | Experimental Workflow and Execution | Describe how developers and agents execute each common development stage in both conditions, including measurement checkpoints and QA handoff. |
 | 4.4 | E2E Testing Procedure | Explain task-specific test cases, domain modelling as applicable, test-code generation, execution, correction and reporting. |
 
@@ -33,19 +33,43 @@ Relate the setup to the five control variables agreed in Chapter 3: workflow, to
 
 Planned visuals: native versus treatment environment diagram showing the Docker boundary, relevant access and storage, and common conditions; configuration comparison table where useful. Use verified implementation details for the final figure.
 
-## 4.2 Context Management and Memory Retention Design
+## 4.2 Information Management System Design
 
-Explain what is added or changed beyond native Claude Code capabilities, without assuming the native condition has no context or memory mechanisms. Define each mechanism operationally: purpose, inputs, information sources, selection/organisation/loading or recording/persistence/recovery operations, triggers, outputs and use by later stages. Distinguish existing project knowledge from information acquired during task execution. Specify within-session, cross-stage, cross-session and cross-task boundaries only where supported by the implementation. Describe how memory feeds subsequent context and acknowledge overlapping functions.
+### Structural direction agreed — 4 December 2026
 
-Proposed subsection structure for discussion, not yet confirmed:
+Present the system as an integrated engineering design rather than dividing the implementation into independent context management and memory retention systems. Introduce the overall information system first, then its constituent mechanisms and their interaction. Context management and memory retention are functional research concepts, not necessarily separate storage layers.
 
-- 4.2.1 Context Management: information organisation, indexing, retrieval, selection and loading, as applicable.
-- 4.2.2 Memory Retention: task information recording, persistence, maintenance and recovery, as applicable.
-- 4.2.3 Integration of Context and Memory: joint operation and information lifecycle across development stages.
+The researcher broadly agrees with the following working subsection structure:
 
-Avoid unnecessary duplication between these subsections; revise the internal structure if actual implementation is better explained through a single integrated lifecycle. Do not introduce unverified mechanisms or separate treatment arms. Trace design decisions to relevant Chapter 2 evidence and Chapter 3 requirements. Define treatment-specific tools or skills only when they implement the focal intervention.
+| Subsection | Title | Status |
+| --- | --- | --- |
+| 4.2.1 | Information System Architecture | Overall architecture to be established after the literature review |
+| 4.2.2 | Hot Memory Design | Candidate layer; implementation undecided |
+| 4.2.3 | Cold Memory Design | Candidate layer; implementation undecided |
+| 4.2.4 | Information Lifecycle Management | Information flow and lifecycle mechanisms to be established |
 
-Planned visuals: actual information lifecycle/flow diagram showing how context and retained information enter agent execution, what is recorded, and how it is recovered; mechanism-to-purpose and native-versus-treatment comparison table where useful. The actual design and sources must be reviewed before preparing final diagrams.
+### Candidate design, not a confirmed implementation
+
+A two-tier information system consisting of a hot application-level key-value store and a cold persistent knowledge store with retrieval-augmented generation (RAG) is a candidate design. The key-value store is not the model's inference-time KV cache, and RAG is a retrieval and augmentation mechanism rather than a storage system. Do not assume either tier, the storage technology, retrieval method, promotion/demotion rules, persistence boundaries or write-back policy has been selected. Reconsider the subsection names if the architecture changes.
+
+In particular, the distinction between pre-existing project knowledge and information acquired during task execution remains important. A static knowledge source primarily supports information availability; retaining newly acquired information for subsequent use is a distinct function. Whether the cold tier accepts task-acquired knowledge, how such information is validated, updated and isolated, and whether reuse extends across tasks remain open.
+
+### Literature-informed design process
+
+Finalise the implementation only after reviewing the relevant Chapter 2 literature and empirical evidence. Do not select technologies first and use the literature merely to justify a predetermined architecture. Relate the evidence to the actual production frontend setting, the native Claude Code capabilities, the combined treatment scope and the control requirements in Chapter 3.
+
+| Chapter 2 section | Design question for 4.2 |
+| --- | --- |
+| 2.3.1 Information Retrieval and Selection | How should relevant information be retrieved and selected? |
+| 2.3.2 Information Organisation and Loading | How should information be organised and loaded into agent context? |
+| 2.3.3 Information Persistence and Recovery | How should acquired information be recorded, maintained and recovered? |
+| 2.3.4 Comparative Analysis | Which design principles and implementations are appropriate for this production development setting, which require adaptation, and which introduce unnecessary complexity? |
+
+Evaluate candidate mechanisms according to demonstrated evidence, practical fit, implementation feasibility and relevance to the focal intervention. Distinguish literature findings from engineering judgement. The final design may differ from the candidate two-tier architecture.
+
+For the selected mechanisms, explain what is added or changed beyond native Claude Code capabilities, without assuming the native condition has no context or memory mechanisms. Define purpose, inputs, information sources, selection/organisation/loading or recording/persistence/recovery operations, triggers, outputs and use by later stages. Specify within-session, cross-stage, cross-session and cross-task boundaries only where supported by the implementation. Describe overlapping functions and how retained information feeds later context. Do not introduce separate treatment arms or unrelated tool capabilities.
+
+Planned visuals: overall information-system architecture and actual lifecycle/flow diagram, with mechanism-to-purpose and native-versus-treatment comparison tables where useful. The architecture and implementation evidence must be established before final diagrams are prepared.
 
 ## 4.3 Experimental Workflow and Execution
 
@@ -76,7 +100,7 @@ Planned visuals: initial E2E execution and correction-loop flowchart, distinguis
 ## Next review and open questions
 
 - Start with 4.1: confirm actual Docker deployment, native environment, repository and configuration access, persistent state and isolation controls.
-- 4.2: establish actual context and memory mechanisms, information sources, boundaries, operational details and final subsection organisation.
+- 4.2: broadly agreed system-first structure; review Chapter 2 evidence before selecting the architecture, actual context and memory mechanisms, information sources, boundaries and operational details. Revisit candidate tier names and subsections if the selected design differs.
 - 4.3: establish common workflow requirements, stage-by-stage actions for both conditions, manual intervention and common post-measurement correction rules.
 - 4.4: establish domain modelling/test case design, shared test oracle and script validation, test execution/report traceability and QA data collection details.
 
