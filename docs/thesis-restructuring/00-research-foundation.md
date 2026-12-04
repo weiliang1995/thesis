@@ -80,15 +80,19 @@ The development workflow is not the treatment. The difference is the agent harne
 | Element | Control condition | Treatment condition |
 | --- | --- | --- |
 | Coding agent | Claude Code CLI | Claude Code CLI |
-| Agent harness | Native agent harness (Claude Code CLI) | Claude Code CLI deployed in a fully isolated sandbox with the context management and memory retention treatment configured within it |
+| Agent harness | Native agent harness: Claude Code CLI with the common experimental configuration, retaining native context and memory management | Claude Code CLI in a fully isolated sandbox, with the same common experimental configuration and the additional context management and memory retention intervention |
 | Development workflow | Same five stages | Same five stages |
 | Context management and memory retention | Native capabilities | Treatment mechanisms in addition to or modifying native capabilities, as specified by the implementation |
 
-Use "native agent harness" and "treatment agent harness" as working labels, defining the latter explicitly. The baseline is not assumed to lack context or memory capabilities.
+Use "native agent harness" and "treatment agent harness" as working labels. Native refers to the absence of the additional focal information-management intervention, not to an entirely unconfigured Claude Code CLI. The native condition may use the shared tools, skills, workflow, validation hooks and native information-management capabilities; the study does not prescribe how the native harness itself constructs context or retains memory beyond the common workflow requirements.
 
-The intended comparison holds the development workflow constant while varying the harness environment. Workflow orchestration that implements context management or memory retention may be part of the treatment; unrelated changes in tools, validation, correction, review, or other capabilities must be controlled or accounted for. Identical stage names alone do not establish that these conditions are equivalent.
+### Shared workflow skill and enforcement — confirmed, 4 December 2026
 
-The researcher confirmed the intended treatment deployment: Claude Code CLI running in a fully isolated sandbox containing the treatment configuration. The baseline uses native Claude Code CLI without access to treatment-specific information or configuration. Chapter 3 will establish the conditions required for a comparable experimental comparison; Chapter 4 will document the actual isolation boundary, sandbox configuration, treatment operations and how leakage is prevented. The isolation requirement is agreed, but the implementation and effectiveness of isolation have not been verified. This record describes the agreed design, not verification of historical execution.
+Both conditions use the same workflow skill, including the five-stage sequence, required structured deliverables, stage prerequisites, validation gates, hook-based enforcement and correction/recovery rules. Shared evaluation criteria and protocols are retained. Common hooks/scripts must provide comparable actual enforcement, rather than merely identical natural-language guidance. Register and verify the executable mechanisms in the relevant runtime; a skill description alone is not proof of enforcement. The treatment may use additional information-specific operations at appropriate lifecycle points to retrieve, load, retain and recover information. Distinguish these from common workflow progression and quality gates. The same workflow contract must not expose the treatment-specific knowledge store or silently impose additional information-management mechanisms on the native condition.
+
+Both conditions have comparable access to original project information and common approved tools, skills and scripts. Treatment-specific derived knowledge, indexes and retained state remain isolated. Do not equate access to the same source information with access to the same derived artefacts. The six-layer architecture is an explanatory framework: only information boundary and memory/state receive the focal intervention; the tool system, execution orchestration, evaluation/observability, and constraints/validation/recovery remain common in their non-treatment responsibilities. No new independent variable or outcome measure is introduced. Document the architecture comparison in Chapter 4 and the control rationale in Chapter 3.
+
+The researcher confirmed the intended treatment deployment: Claude Code CLI running in a fully isolated sandbox containing the treatment configuration. The baseline uses Claude Code CLI with the common experimental configuration, without access to treatment-specific derived information, state or configuration. Chapter 3 will establish the conditions required for a comparable experimental comparison; Chapter 4 will document the actual isolation boundary, sandbox configuration, treatment operations and how leakage is prevented. The isolation requirement is agreed, but the implementation and effectiveness of isolation have not been verified. This record describes the agreed design, not verification of historical execution.
 
 ## 0.4 Research Variables and Attribution
 
@@ -175,7 +179,7 @@ Avoid unnecessary compound terms (e.g. harness-based context management, LLM-pow
 | Research focus | Context management and memory retention | Confirmed scope |
 | Outcome measures | E2E test pass rate and defect density | Confirmed measures; operational definitions pending |
 | Research design | Quasi-experimental | Retained provisionally |
-| Baseline | Native agent harness (Claude Code CLI) | Confirmed |
+| Baseline | Claude Code CLI with common workflow, tools, skills and validation mechanisms; native context and memory management | Definition confirmed 4 December 2026; actual configuration pending |
 | Experimental condition | Treatment agent harness using Claude Code CLI in a fully isolated sandbox | Deployment direction confirmed; implementation and comparability pending |
 | Development workflow | Requirement understanding → technical document writing → implementation → testing → code review | Confirmed common workflow |
 | Independent variable | Context management and memory retention (combined treatment) | Confirmed direction |
