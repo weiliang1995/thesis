@@ -43,6 +43,19 @@ The two-developer sample is an accepted design direction, not an established sta
 
 Revisit the existing task selection and allocation balancing within developer and complexity level. Task complexity remains an analysis dimension, not an intervention.
 
+### Task distribution — confirmed by the researcher, 4 December 2026
+
+The two participating developers account for 74 tasks in total, distributed by complexity as follows:
+
+| Task complexity | Combined task count |
+| --- | ---: |
+| Simple | 44 |
+| Medium | 21 |
+| Complex | 9 |
+| **Total** | **74** |
+
+These are aggregate counts across both developers and experimental conditions, as supplied by the researcher. The allocation by developer and condition, and the number of valid observations available for each outcome measure, remain to be confirmed against the task-level records. Do not assume an equal allocation or complete measurement coverage from these totals.
+
 ### Task complexity classification — retained, 4 December 2026
 
 The researcher confirmed retaining the original classification in [the existing Section 3.1.2](../../chapters/ch03-research-methodology/3.1.2-task-selection-classification-and-developer-assignment.md), based on anticipated scope, cross-module or system dependencies, and uncertainty, assessed by the technical lead before implementation and study-condition assignment. The requirement is to strengthen the methodological justification, not introduce a new scoring algorithm or time thresholds.
