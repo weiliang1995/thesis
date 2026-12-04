@@ -313,6 +313,10 @@ The structural plan is aligned, with numbering subject to format verification. P
 
 Section 1.1 paragraph-level direction is aligned. Section 1.2 subsection and paragraph-level structure is aligned. The separate research gap investigation has been reconciled into 1.2.3; specific source claims, domain evidence and final manuscript wording remain pending verification. Sections 1.3 and 1.4 are aligned with comparison-oriented objectives and questions as a working decision. The cause-and-effect wording question remains open. Research Scope and Research Limitations are aligned. Standalone significance, contribution and thesis organisation sections are omitted by agreement, subject to programme format requirements. Cross-section alignment, final causal wording and evidence verification remain open.
 
+## Cross-chapter writing boundary — confirmed, 4 December 2026
+
+Chapter 1 should present the research background, motivation, problem, purpose, objectives and scope in an accessible and concise manner. Necessary overlap with Chapter 2 is intentional: introductory definitions, the harness architecture, the two information management mechanisms, their possible code quality consequences and the research gap may be introduced here before deeper technical and empirical treatment in Chapter 2. Do not remove useful introductory content merely because the same topic appears later. Maintain consistent definitions and claims; use a level of explanation and figures/tables appropriate to each chapter, with cross-references where helpful. Reserve detailed empirical comparisons, technical mechanisms and evidence synthesis for Chapter 2. This is a division of explanatory responsibility, not a prohibition on overlap. The structural plan is unchanged.
+
 ## Changes required
 
 Implement the agreed structure during the later manuscript rewriting phase; apply British English consistently.
