@@ -17,7 +17,7 @@ A research limitation may appear in several chapters, provided each occurrence s
 
 Threats to validity should inform the discussion of the empirical findings, rather than remain an isolated methodological checklist. For example, non-random task allocation may introduce selection bias. Chapter 5 should examine the actual distribution of tasks across conditions and complexity levels, and consider whether residual differences in task characteristics or developer familiarity could plausibly influence observed differences in code quality.
 
-Discuss relevant limitations in relation to specific findings, distinguish observed evidence from plausible alternative explanations, and avoid presenting unmeasured confounding effects as established facts. Do not repeat every threat from Chapter 3 or invent explanations simply to account for unfavourable or unexpected results. Refer to [Chapter 3 planning](03-research-methodology.md) for the agreed descriptive-analysis approach and validity framework.
+Discuss relevant limitations in relation to specific findings, distinguish observed evidence from plausible alternative explanations, and avoid presenting unmeasured confounding effects as established facts. Do not repeat every threat from Chapter 3 or invent explanations simply to account for unfavourable or unexpected results. Refer to [Chapter 3 planning](03-research-methodology/index.md) for the agreed descriptive-analysis approach and validity framework.
 
 The broader chapter roles are to establish (Chapter 1), substantiate (Chapter 2), justify (Chapter 3), operationalise (Chapter 4), evaluate and interpret (Chapter 5), and conclude (Chapter 6).
 

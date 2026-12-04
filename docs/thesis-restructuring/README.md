@@ -28,15 +28,19 @@ Supervisor feedback, recorded 3 December 2026: make extensive use of figures and
 - Number figures and tables consistently, provide descriptive captions, refer to them in the text, and cite sources or indicate adaptation where necessary. Use verified data only and preserve readability and confidentiality.
 - During final review, check each chapter for missing planned figures/tables, accuracy, legibility, consistency and alignment with the research scope.
 
+## On-demand navigation
+
+Start here, open the relevant chapter index, then read only the numbered section planning file needed for the task. Each section's References lists related internal planning records to consult when relevant, not a bibliography. Do not preload every section. The foundation index is navigation only; other chapter indexes retain chapter-wide requirements and decisions. Preserve confirmed decisions, distinguish open questions, and follow existing source-verification rules.
+
 ## Review sequence
 
 | Phase | Topic | Record | Status |
 | --- | --- | --- | --- |
-| 0 | Research Foundation | [00-research-foundation.md](00-research-foundation.md) | Aligned |
-| 1 | Introduction | [01-introduction.md](01-introduction.md) | Structure aligned; verification pending |
-| 2 | Literature Review | [02-literature-review.md](02-literature-review.md) | Structure aligned; verification pending |
-| 3 | Research Methodology | [03-research-methodology.md](03-research-methodology.md) | Structure agreed; detailed review in progress |
-| 4 | Experiment | [04-experiment.md](04-experiment.md) | Four-section direction agreed; detailed design review in progress |
+| 0 | Research Foundation | [00-research-foundation.md](00-research-foundation/index.md) | Aligned |
+| 1 | Introduction | [01-introduction.md](01-introduction/index.md) | Structure aligned; verification pending |
+| 2 | Literature Review | [02-literature-review.md](02-literature-review/index.md) | Structure aligned; verification pending |
+| 3 | Research Methodology | [03-research-methodology.md](03-research-methodology/index.md) | Structure agreed; detailed review in progress |
+| 4 | Experiment | [04-experiment.md](04-experiment/index.md) | Four-section direction agreed; detailed design review in progress |
 | 5 | Results and Discussion | [05-results-and-discussion.md](05-results-and-discussion.md) | Preliminary discussion note; full review pending |
 | 6 | Conclusion | 06-conclusion.md | Pending |
 | 7 | Cross-chapter Review | 07-cross-chapter-review.md | Pending |

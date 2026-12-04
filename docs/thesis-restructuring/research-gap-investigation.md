@@ -6,7 +6,7 @@ Status: Narrative direction aligned with the researcher; individual evidence and
 
 ## Purpose and scope
 
-Follow the confirmed [Research Foundation](00-research-foundation.md) and [Introduction plan](01-introduction.md). The investigation concerns context management and memory retention as a combined intervention, implemented in an agent harness built on Claude Code CLI, evaluated against the native agent harness in production frontend development. The shared workflow has five stages. Outcomes are E2E test pass rate and defect density (defects per changed KLOC); operational definitions remain open. The two-condition study cannot estimate separate component effects.
+Follow the confirmed [Research Foundation](00-research-foundation/index.md) and [Introduction plan](01-introduction/index.md). The investigation concerns context management and memory retention as a combined intervention, implemented in an agent harness built on Claude Code CLI, evaluated against the native agent harness in production frontend development. The shared workflow has five stages. Outcomes are E2E test pass rate and defect density (defects per changed KLOC); operational definitions remain open. The two-condition study cannot estimate separate component effects.
 
 The central contribution is empirical evidence in a particular development environment, not novelty of the two mechanisms, a ranking of competing techniques, or an evaluation of agent harness engineering as a whole.
 

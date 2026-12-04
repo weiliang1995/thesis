@@ -7,6 +7,8 @@
 
 ## Project documents
 
+For work on the thesis restructuring, use the [restructuring index](docs/thesis-restructuring/README.md), then the relevant chapter index and section planning file. Follow internal References links on demand rather than loading the entire planning corpus. Confirmed restructuring decisions govern the revision; flag conflicts with earlier records.
+
 | Document | When to read it |
 | --- | --- |
 | [Thesis standards](.agents/docs/thesis.md) | Before writing, editing, reviewing or collecting sources for the thesis. |
